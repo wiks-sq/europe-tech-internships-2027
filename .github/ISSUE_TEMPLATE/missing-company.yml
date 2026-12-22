@@ -1,0 +1,9 @@
+name: Missing company
+description: A European employer with tech internships that is not in the list
+title: "Missing company: "
+labels: ["missing company"]
+body:
+  - type: input
+    id: url
+    attributes: {label: Link to the company's job page, description: "Works best for Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Personio, Recruitee, Teamtailor or Workable boards"}
+    validations: {required: true}

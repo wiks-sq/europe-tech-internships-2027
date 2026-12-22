@@ -1,0 +1,18 @@
+name: Wrong or closed role
+description: A role is closed, not tech, not early career, or in the wrong place
+title: "Wrong role: "
+labels: ["wrong role"]
+body:
+  - type: input
+    id: url
+    attributes: {label: Link to the job ad}
+    validations: {required: true}
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options: [Closed, Not an early-career role, Not a tech role, Wrong country or city, Something else]
+    validations: {required: true}
+  - type: textarea
+    id: note
+    attributes: {label: Anything else (optional)}
