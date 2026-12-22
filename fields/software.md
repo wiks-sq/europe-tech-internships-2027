@@ -2,8 +2,8 @@
 
 282 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Arista Networks** | Software Engineer Graduate 2026/2027 | Dublin, Ireland | Graduate | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/AristaNetworks/744000168259197) |
 | **Outsight** | Intrernship - Software Engineer Perception | Paris, France | Internship | 21&nbsp;Dec | [Apply](https://jobs.lever.co/outsight/89dee3ea-e9ad-4324-8c87-8843fbcd076e) |
 | **VusionGroup** | Solution Engineer (Intern) | Alcobendas, Spain | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/VusionGroupSA/744000168213263) |
@@ -127,7 +127,7 @@
 | **Project A** | Forward Deployed Intern | Berlin, Germany | Internship | 13&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/project_a_ventures_management_gmbh/jobs/8972183002) |
 | **Scalable** | Working Student IT Solutions Management | Berlin, Germany | Working student | 13&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/ScalableGmbH/744000161476969) |
 | **A11** | Forward Deployed Intern | Berlin, Germany | Internship | 13&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/projectaservicesgmbhcokg/jobs/8940832002) |
-| **HEMERIA** | Stage: Développeur Logiciel | Angoulême, France | Internship | 12&nbsp;Nov | [Apply](https://hemeriagroup.recruitee.com/o/stage-developpeur-logiciel-fh) |
+| **HEMERIA** | Stage: Développeur Logiciel | Nouvelle-Aquitaine, France | Internship | 12&nbsp;Nov | [Apply](https://hemeriagroup.recruitee.com/o/stage-developpeur-logiciel-fh) |
 | **SUPERP** | Trainee IT Security Consultant | De Meern, Netherlands | Graduate | 12&nbsp;Nov | [Apply](https://superp.recruitee.com/o/trainee-it-security-consultant) |
 | **Andercore** | Forward Deployed Intern | Berlin, Germany | Internship | 12&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/andercore/1c400aca-d835-49f7-b11c-643b829d8b03) |
 | **Scandit** | Software Engineering Internship - Tampere 2027 | Tampere, Finland | Internship | 11&nbsp;Nov | [Apply](https://www.scandit.com/careers/job-description/?gh_jid=8379482) |
@@ -245,7 +245,7 @@
 | **SMCP** | (Janvier 2027) - Stage - Assistant(e) Développeur(euse) Produit | Paris, France | Internship | 08&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/SMCP/744000148235179) |
 | **Datadog** | Software Engineering Intern | Madrid, Spain +1 more | Internship | 08&nbsp;Sep | [Apply](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) |
 | **Qube Research & Technologies** | 2027 - Internship, Software Engineering and Quantitative Development | London, United Kingdom | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002) |
-| **Artefact** | Stage Software Engineer - Paris | 9th arrondissement of Paris, France | Internship | 07&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8785349002) |
+| **Artefact** | Stage Software Engineer - Paris | Paris, France | Internship | 07&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8785349002) |
 | **Larian Studios** | Graphics Programmer Internship | Barcelona, Spain | Internship | 04&nbsp;Sep | [Apply](https://jobs.lever.co/larian/fd41bd53-fce8-4344-bc9f-ce69af80359d) |
 | **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo Retail | Paris, France | Internship | 01&nbsp;Sep | [Apply](https://jobs.lever.co/theodo/4241268b-cf40-490f-bbce-1739ea316b8f) |
 | **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo | Paris, France | Internship | 01&nbsp;Sep | [Apply](https://jobs.lever.co/theodo/1ac86dcc-0d9f-4550-aff1-8d66f087312d) |

@@ -2,8 +2,8 @@
 
 86 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Dalelven Produktutveckling AB** | Examensarbete inom elektronik | Borlänge, Sweden | Thesis | 21&nbsp;Dec | [Apply](https://jobb.dalelven.com/jobs/8920309-examensarbete-inom-elektronik) |
 | **Eurofins** | MBO Stage Mechatronica | Wageningen, Netherlands | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167893609) |
 | **Bosch** | Extracurricular Internship: Hardware Test Intern | Ovar, Portugal | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167843212) |

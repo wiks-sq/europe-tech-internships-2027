@@ -4,8 +4,8 @@
 
 ## Software engineering
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **P1 Travel** | Werkstudent IT | Leiden | Working student | 18&nbsp;Dec | [Apply](https://p1travel.recruitee.com/o/werkstudent-it) |
 | **Openclaims** | Werkstudent (QA & Test Automation) | Amsterdam | Working student | 14&nbsp;Dec | [Apply](https://careers.openclaims.com/o/werkstudent-qa-test-automation) |
 | **Lely** | Internship: Develop an End-to-End Test Automation Framework for the Lely Astronaut | Maassluis | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Lely1/744000166505800) |
@@ -28,8 +28,8 @@
 
 ## Data, AI and machine learning
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **ING** | Internship - Generative AI Product Testing | Amsterdam | Internship | 22&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Generative-AI-Product-Testing_REQ-10126496) |
 | **ING** | Internship: AI adoption consultant | Amsterdam | Internship | 18&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/ACT-Amsterdam---Acanthus/Internship--AI-adoption-consultant_REQ-10126369) |
 | **Deloitte Netherlands** | Thesis Intern Trustworthy AI | Amsterdam | Thesis | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeloitteNetherlands/744000167629812) |
@@ -59,16 +59,16 @@
 
 ## Security, cloud and IT
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **TRAXION** | Cybersecurity (IAM) Assessment Internship | Waardenburg | Internship | 23&nbsp;Oct | [Apply](https://boards.eu.greenhouse.io/workattraxion/jobs/5012000101?gh_jid=5012000101) |
 | **KPN** | ICT stagiair(e) bij KPN Onsite Servicedesk in Diemen | Diemen | Internship | 02&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/KPN/744000153163659) |
 | **ON2IT** | Traineeship Cybersecurity | Zaltbommel | Graduate | 10&nbsp;Sep | [Apply](https://on2it.recruitee.com/o/04-traineeship-cybersecurity) |
 
 ## Hardware, embedded and robotics
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Eurofins** | MBO Stage Mechatronica | Wageningen | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167893609) |
 | **Optiver** | Graduate ASIC Front-End Design Engineer | Amsterdam | Graduate | 18&nbsp;Dec | [Apply](https://www.optiver.com/join-us/jobs/8972196002/?gh_jid=8972196002) |
 | **Lely** | Meewerkstage: Robotica & Digital Twins – Bouw mee aan de toekomst van autonome landbouw | Maassluis | Internship | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Lely1/744000165012985) |
@@ -79,8 +79,8 @@
 
 ## Product and UX
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Matchlab** | Stage UX/UI & Visual Design | Utrecht | Internship | 10&nbsp;Dec | [Apply](https://careers.match-lab.nl/o/stage-uxui-visual-design) |
 | **P1 Travel** | Stage UX Designer | Leiden | Internship | 02&nbsp;Dec | [Apply](https://p1travel.recruitee.com/o/stage-ux-designer) |
 | **UNS** | Product Design Internship Jan/Feb 2027 | Amsterdam | Internship | 09&nbsp;Nov | [Apply](https://unstudio.recruitee.com/o/product-design-internship-janfeb-2027) |
@@ -90,8 +90,8 @@
 
 ## Quant and trading tech
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **ING** | MSc Internship Financial Markets \| Quantitative Analytics | Amsterdam | Internship | 19&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/TRC-Amsterdam---Treasury-Center/MSc-Internship-Financial-Markets---Quantitative-Analytics_REQ-10126414) |
 | **Graviton Research Capital** | Quantitative Researcher PhD - 2027 Internship | Amsterdam | Internship | 19&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899671002) |
 | **Graviton Research Capital** | Quantitative Researcher - 2027 Graduates | Amsterdam | Graduate | 19&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899670002) |

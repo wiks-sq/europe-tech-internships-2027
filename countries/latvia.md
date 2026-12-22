@@ -4,7 +4,7 @@
 
 ## Security, cloud and IT
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Bertelsmann** | Cyber Security Engineer Intern | Riga | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167704221) |
 | **Bertelsmann** | SOC Analyst Intern | Riga | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167743534) |

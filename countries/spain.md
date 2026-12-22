@@ -4,8 +4,8 @@
 
 ## Software engineering
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **VusionGroup** | Solution Engineer (Intern) | Alcobendas | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/VusionGroupSA/744000168213263) |
 | **HP** | Graduate Software Robotics Engineer | Sant Cugat del Valles | Graduate | 19&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Software-Robotics-Engineer_UNI2670) |
 | **Geotab** | Solutions Engineering Intern - Madrid | Madrid | Internship | 15&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/geotab/jobs/5462482008) |
@@ -17,8 +17,8 @@
 
 ## Data, AI and machine learning
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Madrid | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168270379) |
 | **HP** | Data Analytics & Automation Intern | Sant Cugat del Valles | Internship | 18&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2) |
 | **cbs Corporate Business Solutions** | Trainee SAP Data Transformation | Barcelona | Graduate | 15&nbsp;Dec | [Apply](https://cbsconsulting.recruitee.com/o/trainee-sap-data-transformation-fmd) |
@@ -32,16 +32,16 @@
 
 ## Security, cloud and IT
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Applus IDIADA** | Internship - Cybersecurity | Tarragona | Internship | 01&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ApplusIDIADA1/744000164590089) |
 | **Radisson Hotel Group** | IT Support Trainee | Madrid | Graduate | 13&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/RHG/744000155298774) |
 | **Drees & Sommer** | INTERNSHIP - Cybersecurity | Málaga | Internship | 02&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/DreesSommerSE/744000153103394) |
 
 ## Product and UX
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Radisson Hotel Group** | Digital Product Development Trainee | Madrid | Graduate | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RHG/744000166698730) |
 | **Securitize** | Product Intern | Madrid | Internship | 19&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/securitize/jobs/4514629009) |
 | **Socialpoint** | Product Manager Intern | Barcelona | Internship | 09&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/spcareers/jobs/6210674004) |

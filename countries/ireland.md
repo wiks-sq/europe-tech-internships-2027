@@ -4,8 +4,8 @@
 
 ## Software engineering
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Arista Networks** | Software Engineer Graduate 2026/2027 | Dublin | Graduate | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/AristaNetworks/744000168259197) |
 | **MongoDB** | 2027 - Summer Software Engineer Intern, Dublin | Dublin | Internship | 23&nbsp;Oct | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8267099) |
 | **Pinterest** | Software Engineering Intern 2027 (Dublin) | Dublin | Internship | 01&nbsp;Oct | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138034) |
@@ -14,13 +14,13 @@
 
 ## Data, AI and machine learning
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Pinterest** | Machine Learning Intern 2027 (Dublin) | Dublin | Internship | 05&nbsp;Oct | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8244922) |
 
 ## Security, cloud and IT
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **PwC** | 2027 Cyber (Tech Consulting) Summer Internship- Cork | Cork | Internship | 10&nbsp;Dec | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cork/XMLNAME-2027-Cyber--Tech-Consulting--Summer-Internship--Cork_775466WD) |
 | **Stripe** | Security Engineer, New Grad | Dublin | Graduate | 07&nbsp;Oct | [Apply](https://stripe.com/jobs/search?gh_jid=8257892) |

@@ -1,9 +1,9 @@
 # Roles advertised with an English title
 
-430 open roles, checked 22 December 2026. Newest first. An English title usually means an English ad, but check the language requirements before you apply. [← Back to the full list](../README.md)
+429 open roles, checked 22 December 2026. Newest first. An English title usually means an English ad, but check the language requirements before you apply. [← Back to the full list](../README.md)
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **ING** | Internship - Generative AI Product Testing | Amsterdam, Netherlands | Internship | 22&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Generative-AI-Product-Testing_REQ-10126496) |
 | **Bosch** | Paid Internship in AI Application Team | Warszawa, Poland | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168197530) |
 | **Delivery Hero** | Intern, Product Operations (Vendor) | Berlin, Germany | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168219159) |
@@ -110,11 +110,10 @@
 | **Lely** | Internship: Develop an End-to-End Test Automation Framework for the Lely Astronaut | Maassluis, Netherlands | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Lely1/744000166505800) |
 | **EPI-USE** | IT Trainee: SAP Cloud & AI | EPI-USE Labs GmbH, Czechia | Graduate | 10&nbsp;Dec | [Apply](https://epi-use.jobs.personio.de/job/2929230) |
 | **Cordes Consulting** | Trainee No-Code / Low-Code Automatisierungsexperte – Vollzeit (Zapier, Make.com, n8n… | Hamburg, Germany | Graduate | 10&nbsp;Dec | [Apply](https://karriere.cordes-consulting.de/o/trainee-no-code-low-code-automatisierungsexperte-mwd-vollzeit-zapier-makecom-n8n-airtable-etc-16) |
-| **IONOS** | Working Student 1st & 2nd Level IT Support | Revaler Straße 28-31, Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5074414101) |
+| **IONOS** | Working Student 1st & 2nd Level IT Support | Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5074414101) |
 | **PwC** | 2027 Cyber (Tech Consulting) Summer Internship- Cork | Cork, Ireland | Internship | 10&nbsp;Dec | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cork/XMLNAME-2027-Cyber--Tech-Consulting--Summer-Internship--Cork_775466WD) |
 | **Statkraft** | Internship as Quantitative Analyst in Intraday Trading | Düsseldorf, Germany | Internship | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Statkraft1/744000166292964) |
 | **DeepHealth** | Product Manager Intern X-Ray | Paris, France | Internship | 09&nbsp;Dec | [Apply](https://deephealth.recruitee.com/o/product-manager-intern-x-ray) |
-| **ResMed** | Working Student – Talent Development, AI & Learning Experiences | 2 Locations, Germany | Working student | 09&nbsp;Dec | [Apply](https://resmed.wd3.myworkdayjobs.com/resmed_external_careers/job/Munich-Germany/Talent-Development-Intern--Learning-Experiences_JR_055683) |
 | **ALTEN** | V.I.E. Mechatronics AIT | Friedrichshafen, Germany | Graduate | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000166137764) |
 | **ALTEN** | V.I.E Java Backend Engineer | Friedrichshafen (remote), Germany | Graduate | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000166137749) |
 | **Rocket Factory Augsburg** | Intern Flight Termination System Test and Hardware | Augsburg, Germany | Internship | 09&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5073574101) |
@@ -278,7 +277,7 @@
 | **Commencis** | Commencis Cloud Camp 2027 | Istanbul (remote), Turkey | Internship | 26&nbsp;Oct | [Apply](https://jobs.lever.co/commencis/a034ff92-231b-4f01-9154-57614a7804e9) |
 | **Openclaims** | QA & Test Automation Internship | Amsterdam, Netherlands | Internship | 26&nbsp;Oct | [Apply](https://careers.openclaims.com/o/qa-test-automation-internship) |
 | **Breinstein detachering** | Traineeship Data Analytics & AI (hbo) | Amsterdam, Netherlands | Graduate | 26&nbsp;Oct | [Apply](https://breinstein.recruitee.com/o/traineeship-data-analytics-ai-hbo) |
-| **IONOS** | Working Student - Technical Product Manager (hybrid) | Calea Floreasca 246c, Romania | Working student | 23&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5014906101) |
+| **IONOS** | Working Student - Technical Product Manager (hybrid) | Romania | Working student | 23&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5014906101) |
 | **TRAXION** | Cybersecurity (IAM) Assessment Internship | Waardenburg, Netherlands | Internship | 23&nbsp;Oct | [Apply](https://boards.eu.greenhouse.io/workattraxion/jobs/5012000101?gh_jid=5012000101) |
 | **MongoDB** | 2027 - Summer Software Engineer Intern, Dublin | Dublin, Ireland | Internship | 23&nbsp;Oct | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8267099) |
 | **SAP** | SAP iXp Intern Concur – ABM and AI Specialist | Prague, Czechia | Internship | 22&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000157043870) |
@@ -308,7 +307,7 @@
 | **Stripe** | Security Engineer, New Grad | Dublin, Ireland | Graduate | 07&nbsp;Oct | [Apply](https://stripe.com/jobs/search?gh_jid=8257892) |
 | **Embodied AI** | Robotics Software and Integration - Internship | Lausanne, Switzerland | Internship | 07&nbsp;Oct | [Apply](https://embodiedai.teamtailor.com/jobs/8511850-robotics-software-and-integration-internship) |
 | **Redion** | Product Management Intern | Saint-Denis, France | Internship | 06&nbsp;Oct | [Apply](https://careers.redion.com/jobs/8503936-product-management-intern) |
-| **Artefact** | R&D Intern - Fairness in Deep Learning - Paris | 9th arrondissement of Paris, France | Internship | 06&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8870460002) |
+| **Artefact** | R&D Intern - Fairness in Deep Learning - Paris | Paris, France | Internship | 06&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8870460002) |
 | **Squarepoint Capital** | Intern Software Developer - Warsaw 2027 | Warsaw, Poland | Internship | 06&nbsp;Oct | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=8045124&gh_jid=8045124) |
 | **Exponential Security Labs** | Research Intern - AI Security | Tübingen (remote), Germany | Internship | 05&nbsp;Oct | [Apply](https://jobs.ashbyhq.com/exponential/8e3653a1-c168-4926-ac21-9f2c6e2d7074) |
 | **Pinterest** | Machine Learning Intern 2027 (Dublin) | Dublin, Ireland | Internship | 05&nbsp;Oct | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8244922) |
@@ -375,14 +374,14 @@
 | **TTP** | Graduate Consultant - Electronic Engineering - 2027 | Melbourn, United Kingdom | Graduate | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/TTP1/744000149034860) |
 | **TTP** | Graduate Consultant - Cyber / AI - 2027 | Melbourn, United Kingdom | Graduate | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/TTP1/744000149036450) |
 | **ON2IT** | Traineeship Cybersecurity | Zaltbommel, Netherlands | Graduate | 10&nbsp;Sep | [Apply](https://on2it.recruitee.com/o/04-traineeship-cybersecurity) |
-| **Artefact** | Intern Data Analyst - Paris | 9th arrondissement of Paris, France | Internship | 10&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8795539002) |
+| **Artefact** | Intern Data Analyst - Paris | Paris, France | Internship | 10&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8795539002) |
 | **Qube Research & Technologies** | 2027 - Internship, Data Engineering | Paris, France | Internship | 09&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002) |
 | **Qube Research & Technologies** | 2027 – Internship, Infrastructure Engineer | London, United Kingdom | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773447002) |
 | **Datadog** | Software Engineering Intern | Madrid, Spain +1 more | Internship | 08&nbsp;Sep | [Apply](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) |
 | **Qube Research & Technologies** | 2027 - Internship, Software Engineering and Quantitative Development | London, United Kingdom | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002) |
 | **Roland Berger** | GenAI Consulting Intern | Munich, Germany | Internship | 08&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/RolandBerger/744000148171009) |
 | **Qube Research & Technologies** | 2027 – Internship or Graduate, FPGA Engineering | London, United Kingdom | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002) |
-| **Artefact** | Data Scientist Intern - Paris | 9th arrondissement of Paris, France | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8785637002) |
+| **Artefact** | Data Scientist Intern - Paris | Paris, France | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8785637002) |
 | **Qube Research & Technologies** | 2027 Internship – Security Engineer | London, United Kingdom | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002) |
 | **Roland Berger** | Consulting Intern AI & Data | Munich, Germany | Internship | 08&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/RolandBerger/744000148170417) |
 | **Qube Research & Technologies** | 2027 - Internship, Quantitative Research and Trading | Aarhus, Denmark | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002) |

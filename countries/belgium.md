@@ -4,14 +4,14 @@
 
 ## Software engineering
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **SQLI** | Software Testing & QA Internship | Diepenbeek | Internship | 10&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000160904189) |
 
 ## Data, AI and machine learning
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **REXEL** | Stage - Ingénieur(e) en automatisation des données et IA | Tournai | Internship | 27&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000164005944) |
 | **NEWPHARMA** | Internship / Master Thesis – AI & Business Process Automation | Liège | Thesis | 24&nbsp;Nov | [Apply](https://newpharmagroup.recruitee.com/o/internship-master-thesis-ai-business-process-automation) |
 | **Bosch** | Internship - Digitalization & AI for Wiper Blade Testing | Tienen | Internship | 12&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161264139) |
@@ -20,14 +20,14 @@
 
 ## Security, cloud and IT
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Wavestone** | Cybersecurity - Consultant Internship 6 months | Brussels | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167636264) |
 | **SQLI** | DevOps & Cloud Engineering Internship | Diepenbeek | Internship | 10&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000160901719) |
 
 ## Product and UX
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Match Group** | Product Design Internship | Ghent | Internship | 28&nbsp;Oct | [Apply](https://jobs.lever.co/matchgroup/de73e4f5-36d3-4b32-9474-e063aa5f585d) |
 | **Match Group** | Product Internship | Ghent | Internship | 28&nbsp;Oct | [Apply](https://jobs.lever.co/matchgroup/ea935282-60f4-4fbf-a955-32002ccc74e1) |

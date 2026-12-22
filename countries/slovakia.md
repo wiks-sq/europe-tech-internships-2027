@@ -4,6 +4,6 @@
 
 ## Software engineering
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **AUMOVIO** | IT Trainee | Zvolen | Graduate | 04&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000165247135) |

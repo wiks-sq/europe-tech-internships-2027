@@ -4,6 +4,6 @@
 
 ## Product and UX
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **INFICON** | Product Management Intern | Balzers | Internship | 22&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/INFICON2/744000151080730) |

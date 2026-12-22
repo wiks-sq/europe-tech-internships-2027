@@ -4,6 +4,6 @@
 
 ## Software engineering
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Asana** | Software Engineer Intern | Reykjavík | Internship | 10&nbsp;Dec | [Apply](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) |

@@ -2,8 +2,8 @@
 
 84 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Sky** | STAGE CURRICULARE - Junior Product Designer | Milan, Italy | Internship | 22&nbsp;Dec | [Apply](https://sky.wd3.myworkdayjobs.com/sky_careers/job/Milan-Monte-Penice/STAGE-CURRICULARE---Junior-Product-Designer_R0059739) |
 | **Delivery Hero** | Intern, Product Operations (Vendor) | Berlin, Germany | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168219159) |
 | **Bosch** | Praktikum Produktmanagement und Digitalstrategie | München, Germany | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168218061) |
@@ -65,7 +65,7 @@
 | **Match Group** | Product Design Internship | Ghent, Belgium | Internship | 28&nbsp;Oct | [Apply](https://jobs.lever.co/matchgroup/de73e4f5-36d3-4b32-9474-e063aa5f585d) |
 | **SMIGHT** | Masterarbeit: UX Design und Nutzerhilfe | Karlsruhe, Germany | Thesis | 28&nbsp;Oct | [Apply](https://smight-gmbh.jobs.personio.de/job/2864252) |
 | **Match Group** | Product Internship | Ghent, Belgium | Internship | 28&nbsp;Oct | [Apply](https://jobs.lever.co/matchgroup/ea935282-60f4-4fbf-a955-32002ccc74e1) |
-| **IONOS** | Working Student - Technical Product Manager (hybrid) | Calea Floreasca 246c, Romania | Working student | 23&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5014906101) |
+| **IONOS** | Working Student - Technical Product Manager (hybrid) | Romania | Working student | 23&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5014906101) |
 | **Flossbach von Storch** | Werkstudent Portfolio Management Systems – Product Management | Köln, Germany | Working student | 22&nbsp;Oct | [Apply](https://flossbach-von-storch-ag.jobs.personio.de/job/2855926) |
 | **Sopra Steria** | Stage - Consultant Digital Product Passport - Colomiers | Colomiers, France | Internship | 21&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000156749314) |
 | **Socialpoint** | Product Manager Intern | Barcelona, Spain | Internship | 09&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/spcareers/jobs/6210674004) |

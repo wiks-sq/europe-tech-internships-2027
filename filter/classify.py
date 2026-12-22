@@ -27,7 +27,7 @@ BAD = rx(r"""\b(senior|sr|lead|principal|staff|head|director|manager\s+of|vp|chi
   open\s+sollicitatie|register\s+(your\s+)?interest|expression\s+of\s+interest|future\s+(opportunit\w+|openings?)|
   pipeline\s+(posting|role)|evergreen|test\s?job|do\s+not\s+apply|dummy|ausbildung\w*|auszubildende\w*|azubi\w*|duales?|dualer|schüler\w*|
   lehrling\w*|lehrstelle|lehrjahr\w*|efz|apprentice(ship)?(?!\w)(?<!degree\sapprentice)|monteur\w*|technicien\w*\s+de\s+maintenance|business\s+d[ée]velop\w*|work\s+experience|bootcamp|instructor|tutor|teacher|workshop\w*|kookworkshop|career\s+(week|day|fair|event)|livestream|webinar|hackathon|mechanic|teleoperator|remote\s+operator|fachoberschul\w*|ing[ée]nieur\w*\s+d.affaires|australia|india|usa|united\s+states|canada|singapore|enseignant\w*|formateur\w*|trainer|coach|
-  recruit\w*|recrut\w*|talent\s+acquisition|sourc(er|ing)|internal|campus\s+ambassador|supervisor|coordinator)\b""")
+  recruit\w*|recrut\w*|talent\s+(acquisition|development)|sourc(er|ing)|internal|campus\s+ambassador|supervisor|coordinator)\b""")
 
 # ---- fields, first match wins ------------------------------------------------------------------
 FIELDS = [

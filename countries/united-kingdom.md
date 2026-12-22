@@ -4,8 +4,8 @@
 
 ## Software engineering
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Take-Two Interactive** | ERP Systems Analyst Intern | London | Internship | 17&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494555) |
 | **Woven by Toyota** | Software Engineer, Data Search (Internship) | London | Internship | 07&nbsp;Dec | [Apply](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587) |
 | **Acturis** | Graduate Integration Developer, Birmingham | Birmingham | Graduate | 01&nbsp;Dec | [Apply](https://careers.acturis.com/o/graduate-integration-developer-birmingham) |
@@ -47,8 +47,8 @@
 
 ## Data, AI and machine learning
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **PhysicsX** | Research Scientist Intern - Summer 2027 | London | Internship | 17&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5082903101) |
 | **Take-Two Interactive** | Player Data Analyst Intern | London | Internship | 17&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494557) |
 | **AstraZeneca** | Research and Development (R&D) Graduate programme – Data Sciences & AI – UK | Cambridge | Graduate | 16&nbsp;Dec | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Emerging-Talent/job/UK---Cambridge/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---UK_R-265259) |
@@ -74,8 +74,8 @@
 
 ## Security, cloud and IT
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Version 1** | ASPIRE Global Service Centre – Service Desk Level 1/Level 2 Analyst | Belfast | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Version1/744000167719736) |
 | **Take-Two Interactive** | IT Support Intern | London | Internship | 17&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494553) |
 | **Qube Research & Technologies** | 2027 – Placement Year Internship, Networks Site Reliability Engineer | London | Internship | 30&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002) |
@@ -90,8 +90,8 @@
 
 ## Hardware, embedded and robotics
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Optiver** | Graduate ASIC Physical Design Engineer | London | Graduate | 18&nbsp;Dec | [Apply](https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002) |
 | **Cambridge Consultants** | RF Engineering Internship – Defence & Security - 12 months (2027 start) | United Kingdom | Internship | 11&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/5031101101) |
 | **PQShield** | Internship - Hardware Engineer (Placement Year 2027) | Oxford preferred | Internship | 26&nbsp;Nov | [Apply](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) |
@@ -114,8 +114,8 @@
 
 ## Product and UX
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Native Design** | UX/UI Designer (Graduate) | London | Graduate | 18&nbsp;Dec | [Apply](https://native-design.jobs.personio.de/job/2943500) |
 | **Bosch** | Undergraduate Placement Year 2027 – Product Management Intern | Worcester | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164273439) |
 | **NBCUniversal** | Product Management UX Intern (Hayu) | London | Internship | 04&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000159681142) |
@@ -124,8 +124,8 @@
 
 ## Quant and trading tech
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Man Group** | 2027 Systematic Quant Researcher Internship (6-Month Off-Cycle) | London | Internship | 17&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101) |
 | **Winton** | Quantitative Developer/Researcher, Graduate | London | Graduate | 25&nbsp;Sep | [Apply](https://job-boards.eu.greenhouse.io/winton/jobs/4986765101) |
 | **Marshall Wace** | Quant Research Intern - London - 2027 | London | Internship | 02&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002) |

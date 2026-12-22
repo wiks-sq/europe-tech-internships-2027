@@ -1,11 +1,11 @@
 # Tech internships and graduate jobs in Germany
 
-231 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+230 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Sungrow** | IT Application & Data Support Intern - Germany | Munich | Internship | 21&nbsp;Dec | [Apply](https://sungrow-emea.jobs.personio.de/job/2946225) |
 | **Gerresheimer** | Werkstudent Backend-Entwicklung – Digital Manufacturing & IIoT | Pfreimd | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Gerresheimer/744000167860986) |
 | **ENERVIE – Südwestfalen Energie…** | Werkstudent IT-Sicherheit | Hagen-Garenfeld | Working student | 17&nbsp;Dec | [Apply](https://enerviesudwestfalenenergieundwasserag.recruitee.com/o/werkstudent-it-sicherheit-wmd) |
@@ -77,8 +77,8 @@
 
 ## Data, AI and machine learning
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Bertelsmann** | Werkstudent Prozessoptimierung mit KI | Gütersloh | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168236383) |
 | **Bosch** | Werkstudent im Bereich Agentic AI, AI Security und Developer Automation | Lollar | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168226769) |
 | **Soley** | Werkstudent – SAP Joule und KI-Agenten | München | Working student | 21&nbsp;Dec | [Apply](https://soley-gmbh.jobs.personio.de/job/2946636) |
@@ -105,7 +105,6 @@
 | **FINN** | Support Operations Intern – Automation & AI | Munich | Internship | 14&nbsp;Dec | [Apply](https://jobs.lever.co/finn/9f3e734b-b15b-441a-a2d8-5352fbb7a47e) |
 | **Bosch** | Pflichtpraktikum Künstliche Intelligenz bei Bosch eBike Systems | Reutlingen | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166436509) |
 | **OMR** | WERKSTUDENT\*IN CRM OPERATIONS – DATA & AUTOMATION | Hamburg | Working student | 10&nbsp;Dec | [Apply](https://ramp106-gmbh.jobs.personio.de/job/2930339) |
-| **ResMed** | Working Student – Talent Development, AI & Learning Experiences | 2 Locations | Working student | 09&nbsp;Dec | [Apply](https://resmed.wd3.myworkdayjobs.com/resmed_external_careers/job/Munich-Germany/Talent-Development-Intern--Learning-Experiences_JR_055683) |
 | **Bosch** | Praktikum in Data Analytics und Automation | Wernau (Neckar) | Internship | 08&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165975204) |
 | **Zvoove** | Werkstudent Produktentwicklung & Testing – AI-first | Germany | Working student | 07&nbsp;Dec | [Apply](https://zvoove.jobs.personio.de/job/2924520) |
 | **Bosch** | Praktikum im Bereich industrielle Bildverarbeitung, Datenanalyse und KI | Reutlingen | Internship | 07&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165748197) |
@@ -167,14 +166,14 @@
 
 ## Security, cloud and IT
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **SAP** | Working Student - SAP HANA Cloud Infrastructure | Berlin | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168239449) |
 | **SAP** | Working and Thesis Student: Platform Engineer - AI Foundation | Potsdam | Thesis | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167840319) |
 | **SAP** | Werk oder Abschlussstudent: Platform Engineer AI Foundation | Potsdam | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167845469) |
 | **GALVANY** | Werkstudent Cloud Monitoring | Berlin | Working student | 16&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/galvany/3489ec4b-f6f7-40f1-a579-671650e06804) |
-| **IONOS** | Werkstudent 1st & 2nd Level IT Support | Otto-Ostrowski-Straße 7 | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos/jobs/5074413101) |
-| **IONOS** | Working Student 1st & 2nd Level IT Support | Revaler Straße 28-31 | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5074414101) |
+| **IONOS** | Werkstudent 1st & 2nd Level IT Support | Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos/jobs/5074413101) |
+| **IONOS** | Working Student 1st & 2nd Level IT Support | Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5074414101) |
 | **KOSTAL Group** | Masterarbeit mit vorgeschaltetem Praktikum im Bereich DevOps / Toolentwicklung | Dortmund | Thesis | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KOSTALGroup/744000166229961) |
 | **TRUSTEQ** | Cybersecurity & AI Intern / Working Student | München | Working student | 04&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2922723) |
 | **TRUSTEQ** | Cloud & Software Engineering Working Student | Köln | Working student | 04&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2922717) |
@@ -187,8 +186,8 @@
 
 ## Hardware, embedded and robotics
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **ALTEN** | V.I.E Engineer Robotics | Stade | Graduate | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000167627049) |
 | **Bosch** | Internship IoT, Software & GenAI | München | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167179938) |
 | **Quantum-Systems** | Master Thesis Student – Unsupervised Detection and Tracking of RF Emissions for Airborne… | Gilching | Thesis | 15&nbsp;Dec | [Apply](https://career.quantum-systems.com/o/master-thesis-student-unsupervised-detection-and-tracking-of-rf-emissions-for-airborne-spectrum-monitoring-mfd) |
@@ -218,8 +217,8 @@
 
 ## Product and UX
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Delivery Hero** | Intern, Product Operations (Vendor) | Berlin | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168219159) |
 | **Bosch** | Praktikum Produktmanagement und Digitalstrategie | München | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168218061) |
 | **Scalable** | Internship Product Management | München +1 more | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ScalableGmbH/744000168186404) |
@@ -257,6 +256,6 @@
 
 ## Quant and trading tech
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Statkraft** | Internship as Quantitative Analyst in Intraday Trading | Düsseldorf | Internship | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Statkraft1/744000166292964) |

@@ -2,8 +2,8 @@
 
 91 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
 
-| Company | Role | Location | Type | Posted | |
-|---|---|---|---|---|---|
+| Company | Role | Location | Type | Posted | Link |
+|:--|:--|:--|:--|:--|:--|
 | **Outsight** | Cloud FinOps Engineering Intern | Paris, France | Internship | 21&nbsp;Dec | [Apply](https://jobs.lever.co/outsight/93e719dd-1929-4029-89f4-26c0cce9692a) |
 | **Outsight** | Platform Engineering Intern | Paris, France | Internship | 21&nbsp;Dec | [Apply](https://jobs.lever.co/outsight/1d9d062c-2bec-48fd-9c66-967ad683e468) |
 | **SAP** | Working Student - SAP HANA Cloud Infrastructure | Berlin, Germany | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168239449) |
@@ -30,9 +30,9 @@
 | **MILLIADES** | Stage logiciel: Mise en conformité Cyber Resilience Act | Lyon, France | Internship | 11&nbsp;Dec | [Apply](https://careers.milliades.com/o/stage-logiciel-mise-en-conformite-cyber-resilience-act-hf-8) |
 | **Netcompany** | Student Assistant, Netcompany IT Security | Copenhagen, Denmark | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166600144) |
 | **Sopra Steria** | Stage - Ingénieur/e Cybersécurité - Le Plessis-Robinson / Rungis | Le Plessis-Robinson, France | Internship | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000166680119) |
-| **IONOS** | Werkstudent 1st & 2nd Level IT Support | Otto-Ostrowski-Straße 7, Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos/jobs/5074413101) |
+| **IONOS** | Werkstudent 1st & 2nd Level IT Support | Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos/jobs/5074413101) |
 | **Wavestone** | Internship Wavestone Luxembourg - Cybersecurity & Artificial Intelligence Consulting | Leideleng, Luxembourg | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000166418879) |
-| **IONOS** | Working Student 1st & 2nd Level IT Support | Revaler Straße 28-31, Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5074414101) |
+| **IONOS** | Working Student 1st & 2nd Level IT Support | Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5074414101) |
 | **PwC** | 2027 Cyber (Tech Consulting) Summer Internship- Cork | Cork, Ireland | Internship | 10&nbsp;Dec | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cork/XMLNAME-2027-Cyber--Tech-Consulting--Summer-Internship--Cork_775466WD) |
 | **KOSTAL Group** | Masterarbeit mit vorgeschaltetem Praktikum im Bereich DevOps / Toolentwicklung | Dortmund, Germany | Thesis | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KOSTALGroup/744000166229961) |
 | **Wavestone** | Stage de fin d'études - Consultant.e Cybersécurité - Lyon | Villeurbanne, France | Internship | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000166140564) |
@@ -61,7 +61,7 @@
 | **SwissBorg** | Cybersecurity Intern | Lausanne, Switzerland | Internship | 16&nbsp;Nov | [Apply](https://jobs.lever.co/swissborg/00a8d5ba-8822-46d9-9581-c7a387c925bb) |
 | **SQLI** | DevOps & Cloud Engineering Internship | Diepenbeek, Belgium | Internship | 10&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000160901719) |
 | **ALTEN** | Masterarbeit: Wissen statt Cloud? Unternehmenswissen und Routing für lokale Sprachmodelle in… | Nürnberg, Germany | Thesis | 09&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000160590334) |
-| **HEMERIA** | Stage: DevOps et processus CI/CD | Angoulême, France | Internship | 09&nbsp;Nov | [Apply](https://hemeriagroup.recruitee.com/o/stage-devops-et-processus-cicd-fh) |
+| **HEMERIA** | Stage: DevOps et processus CI/CD | Nouvelle-Aquitaine, France | Internship | 09&nbsp;Nov | [Apply](https://hemeriagroup.recruitee.com/o/stage-devops-et-processus-cicd-fh) |
 | **Ekium** | Stage – Chef de projet Cybersécurité | Lyon, France | Internship | 06&nbsp;Nov | [Apply](https://jobs.ekium.eu/jobs/8683675-stage-chef-de-projet-cybersecurite-h-f) |
 | **Wavestone** | Stage de fin d'études - Consultant.e Cloud, Infrastructures, Réseaux & Workplace - Marseille | Marseille, France | Internship | 03&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000159460240) |
 | **Inetum** | Telecommunications & Cybersecurity Operations \| Internship Program | Açores, Portugal | Internship | 30&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Inetum2/744000158797217) |
