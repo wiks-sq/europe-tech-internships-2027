@@ -169,4 +169,4 @@ jobs[(jobs.country == "DE") & (jobs.field == "software")]
 
 ---
 
-Made from the same data as [hiring.marginnotes.me](https://hiring.marginnotes.me/?utm_source=github&utm_medium=readme&utm_campaign=internships2027), which shows which European companies are hiring. If the list helped you, you can [buy me a coffee](https://buymeacoffee.com/wikssq).
+Made from the same data as [hiring.marginnotes.me](https://hiring.marginnotes.me/?utm_source=github&utm_medium=readme&utm_campaign=internships2027), which shows which European companies are hiring. Looking past internships and in the Nordics? See [who hires tech people directly there](https://hiring.marginnotes.me/reports/nordic-tech-december-2026/?ref=gh-internships). If the list helped you, you can [buy me a coffee](https://buymeacoffee.com/wikssq).
