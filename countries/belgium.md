@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Belgium
 
-10 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+11 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -12,6 +12,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Sia** | VIE Data Science & AI - BRUSSELS | Brussels | Graduate | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000168515239) |
 | **REXEL** | Stage - Ingénieur(e) en automatisation des données et IA | Tournai | Internship | 27&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000164005944) |
 | **NEWPHARMA** | Internship / Master Thesis – AI & Business Process Automation | Liège | Thesis | 24&nbsp;Nov | [Apply](https://newpharmagroup.recruitee.com/o/internship-master-thesis-ai-business-process-automation) |
 | **Bosch** | Internship - Digitalization & AI for Wiper Blade Testing | Tienen | Internship | 12&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161264139) |

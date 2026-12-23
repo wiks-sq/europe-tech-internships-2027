@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in the United Kingdom
 
-102 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+102 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -34,7 +34,6 @@
 | **Deliveroo** | Software Engineer, New Grad | London | Graduate | 18&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/deliveroo/jobs/8202627) |
 | **Figma** | Software Engineer Intern (London, United Kingdom) (Summer 2027) | London | Internship | 14&nbsp;Sep | [Apply](https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004) |
 | **Fanvue** | Software Engineer (Intern) | London (remote) | Internship | 14&nbsp;Sep | [Apply](https://jobs.ashbyhq.com/fanvue.com/9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce) |
-| **TTP** | Summer Internship - Software Engineering Consultant - 2027 | Melbourn | Internship | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/TTP1/744000149038758) |
 | **Qube Research & Technologies** | 2027 - Internship, Software Engineering and Quantitative Development | London | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002) |
 | **Synack** | Graduate Software Engineer | Remote in the UK | Graduate | 01&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/synack/jobs/8165010) |
 | **Stripe** | Software Engineer, Intern | London | Internship | 31&nbsp;Aug | [Apply](https://stripe.com/jobs/search?gh_jid=8130867) |
@@ -116,6 +115,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Flagright.Com** | Product Operations Intern | London (remote) | Internship | 22&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/flagright.com/b372f2b5-71d1-462f-a63e-f54ab9992d37) |
 | **Native Design** | UX/UI Designer (Graduate) | London | Graduate | 18&nbsp;Dec | [Apply](https://native-design.jobs.personio.de/job/2943500) |
 | **Bosch** | Undergraduate Placement Year 2027 – Product Management Intern | Worcester | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164273439) |
 | **NBCUniversal** | Product Management UX Intern (Hayu) | London | Internship | 04&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000159681142) |

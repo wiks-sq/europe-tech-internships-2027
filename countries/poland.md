@@ -1,11 +1,13 @@
 # Tech internships and graduate jobs in Poland
 
-12 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+14 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Ag** | Intern System Integration Developer | Gdansk | Internship | 23&nbsp;Dec | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/Gdansk/Intern-System-Integration-Developer_JR10468096) |
+| **Bosch** | Płatny staż w dziale IT - .NET developer w obszarze PLM (k/m) | Warszawa | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168589847) |
 | **O-I** | IT Project Manager Intern | Poznań (remote) | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/O-I/744000167096659) |
 | **Asana** | Software Engineer Intern | Warsaw | Internship | 10&nbsp;Dec | [Apply](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
 | **Squarepoint Capital** | Intern Software Developer - Warsaw 2027 | Warsaw | Internship | 06&nbsp;Oct | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=8045124&gh_jid=8045124) |

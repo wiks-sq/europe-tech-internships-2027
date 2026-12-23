@@ -1,12 +1,17 @@
 # Product and UX: internships and graduate jobs in Europe
 
-84 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+87 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **Sky** | STAGE CURRICULARE - Junior Product Designer | Milan, Italy | Internship | 22&nbsp;Dec | [Apply](https://sky.wd3.myworkdayjobs.com/sky_careers/job/Milan-Monte-Penice/STAGE-CURRICULARE---Junior-Product-Designer_R0059739) |
+| **Cheerz** | Stagiaire Product Manager | Paris, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.lever.co/cheerz/7f5a1391-c676-4c65-b524-b34ec922ef68) |
+| **Decathlon Digital FR** | Stagiaire - Digital Product Manager \[Student\] | Lille - Btwin Village, France | Internship | 22&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/5087244101) |
+| **Bosch** | Pflichtpraktikum Produktmanagement und Digitalstrategie | München, Germany | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168496857) |
+| **Bosch** | Praktikum UX/UI Design | Wien, Austria | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168479372) |
+| **Flagright.Com** | Product Operations Intern | London (remote), United Kingdom | Internship | 22&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/flagright.com/b372f2b5-71d1-462f-a63e-f54ab9992d37) |
+| **Bosch** | Praktikum im internationalen Produktmanagement | Leinfelden-Echterdingen, Germany | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168520599) |
 | **Delivery Hero** | Intern, Product Operations (Vendor) | Berlin, Germany | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168219159) |
-| **Bosch** | Praktikum Produktmanagement und Digitalstrategie | München, Germany | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168218061) |
 | **Scalable** | Internship Product Management | München, Germany +1 more | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ScalableGmbH/744000168186404) |
 | **Bosch** | Werkstudent Produktmanagement MEMS-Sensoren | Reutlingen, Germany | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168181249) |
 | **Fichorga** | Alternant UX/UI Designer | Noyelles-lès-Seclin, France | Apprenticeship | 18&nbsp;Dec | [Apply](https://fichorga.teamtailor.com/jobs/8913289-alternant-ux-ui-designer-h-f) |
@@ -14,7 +19,6 @@
 | **SAP** | Working Student - User Experience (UX) Design at SAP Customer Experience (PD&XM) | Walldorf, Germany | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167883560) |
 | **AVOLT** | Product Design & Technical Intern at AVOLT | Stockholm, Sweden | Internship | 18&nbsp;Dec | [Apply](https://avolt.teamtailor.com/jobs/8909618-product-design-technical-intern-at-avolt) |
 | **Emma – The Sleep Company** | UX Design Intern | Lisbon (remote), Portugal | Internship | 17&nbsp;Dec | [Apply](https://jobs.lever.co/emma-sleep/62288105-2325-467a-b6e4-f43129de7123) |
-| **Bosch** | Praktikum UX/UI Design | Wien, Austria | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167630889) |
 | **Magellan** | Assistant Product Owner, stage de fin d'études \[Luxe-Retail\] | Paris, France | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Magellan/744000167616634) |
 | **SOMFY Group** | Stage - Chef de Produit Digital Junior | Annecy, France | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/somfygroup/744000167625777) |
 | **Scalable** | Working Student Product Management | München, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ScalableGmbH/744000167371319) |
@@ -70,7 +74,6 @@
 | **Sopra Steria** | Stage - Consultant Digital Product Passport - Colomiers | Colomiers, France | Internship | 21&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000156749314) |
 | **Socialpoint** | Product Manager Intern | Barcelona, Spain | Internship | 09&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/spcareers/jobs/6210674004) |
 | **Zynga** | Product Manager Intern - Socialpoint | Barcelona, Spain | Internship | 09&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/zyngacareers/jobs/6221172004) |
-| **Redion** | Product Management Intern | Saint-Denis, France | Internship | 06&nbsp;Oct | [Apply](https://careers.redion.com/jobs/8503936-product-management-intern) |
 | **Databricks** | Product Manager, New Grad (2027) - Belgrade | Belgrade, Serbia | Graduate | 02&nbsp;Oct | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8863326002) |
 | **Databricks** | Product Management Intern (2027) - Belgrade | Belgrade, Serbia | Internship | 02&nbsp;Oct | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002) |
 | **Cambridge Consultants** | Product Design Engineering Internship - 6 or 12 months (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4981173101) |

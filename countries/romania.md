@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Romania
 
-8 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+7 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -14,7 +14,6 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Working Student - Data Integration Analyst | Timișoara | Working student | 04&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165189311) |
 | **Bosch** | Working student Deep Learning & Data Science | Cluj-Napoca | Working student | 13&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161437030) |
 
 ## Hardware, embedded and robotics

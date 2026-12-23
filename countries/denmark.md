@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Denmark
 
-8 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+9 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -21,6 +21,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Ag** | IT Supporter Trainee | Copenhagen | Graduate | 23&nbsp;Dec | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/Copenhagen/IT-Supporter-Trainee_JR10467505) |
 | **Netcompany** | Student Assistant, Netcompany Service Desk | Copenhagen | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166607335) |
 | **Netcompany** | Student Assistant, Netcompany IT Security | Copenhagen | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166600144) |
 

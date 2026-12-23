@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in the Netherlands
 
-64 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+62 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -31,10 +31,10 @@
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **ING** | Internship - Generative AI Product Testing | Amsterdam | Internship | 22&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Generative-AI-Product-Testing_REQ-10126496) |
+| **Sia** | VIE Data Science & AI - Amsterdam | Amsterdam | Graduate | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000168513729) |
 | **ING** | Internship: AI adoption consultant | Amsterdam | Internship | 18&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/ACT-Amsterdam---Acanthus/Internship--AI-adoption-consultant_REQ-10126369) |
 | **Deloitte Netherlands** | Thesis Intern Trustworthy AI | Amsterdam | Thesis | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeloitteNetherlands/744000167629812) |
 | **Santen** | Global Product Supply Finance & Data Analytics Intern | Amsterdam | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Santen/744000167702334) |
-| **Compliance Champs** | Working Student Business Intelligence, AI & Automation | Rotterdam | Working student | 15&nbsp;Dec | [Apply](https://compliancechamps.recruitee.com/o/working-student-business-intelligence-ai-automation) |
 | **Syngenta Group** | Internship - Pipeline Data Science | Enkhuizen | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SyngentaGroup/744000167175266) |
 | **Constanter Philanthropy Services** | Prompt Engineer and AI Solutions Intern | Amsterdam | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ConstanterPhilanthropyServices/744000166934739) |
 | **Deloitte Netherlands** | Werkstudent Diversity, Equity & Inclusion – Data Analytics focus | Amsterdam | Working student | 08&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeloitteNetherlands/744000166010105) |
@@ -61,7 +61,6 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **TRAXION** | Cybersecurity (IAM) Assessment Internship | Waardenburg | Internship | 23&nbsp;Oct | [Apply](https://boards.eu.greenhouse.io/workattraxion/jobs/5012000101?gh_jid=5012000101) |
 | **KPN** | ICT stagiair(e) bij KPN Onsite Servicedesk in Diemen | Diemen | Internship | 02&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/KPN/744000153163659) |
 | **ON2IT** | Traineeship Cybersecurity | Zaltbommel | Graduate | 10&nbsp;Sep | [Apply](https://on2it.recruitee.com/o/04-traineeship-cybersecurity) |
 
@@ -92,6 +91,5 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **ING** | MSc Internship Financial Markets \| Quantitative Analytics | Amsterdam | Internship | 19&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/TRC-Amsterdam---Treasury-Center/MSc-Internship-Financial-Markets---Quantitative-Analytics_REQ-10126414) |
 | **Graviton Research Capital** | Quantitative Researcher PhD - 2027 Internship | Amsterdam | Internship | 19&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899671002) |
 | **Graviton Research Capital** | Quantitative Researcher - 2027 Graduates | Amsterdam | Graduate | 19&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899670002) |

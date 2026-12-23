@@ -1,9 +1,13 @@
 # Hardware, embedded and robotics: internships and graduate jobs in Europe
 
-86 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+89 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Sopra Steria** | Stage - Développement et intégration de modèles VLA pour la robotique autonome - Industrie… | Toulouse, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168485584) |
+| **Sopra Steria** | Stage - Développement et coordination de systèmes multi-robots - Industrie - Toulouse | Toulouse, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168486139) |
+| **Rocket Factory Augsburg** | Intern Avionics Test | Augsburg, Germany | Internship | 22&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5087221101) |
+| **Bosch** | Praktikum Hardware Erprobungsdatenverwaltung | Wien, Austria | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168477589) |
 | **Dalelven Produktutveckling AB** | Examensarbete inom elektronik | Borlänge, Sweden | Thesis | 21&nbsp;Dec | [Apply](https://jobb.dalelven.com/jobs/8920309-examensarbete-inom-elektronik) |
 | **Eurofins** | MBO Stage Mechatronica | Wageningen, Netherlands | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167893609) |
 | **Bosch** | Extracurricular Internship: Hardware Test Intern | Ovar, Portugal | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167843212) |
@@ -18,14 +22,13 @@
 | **Bosch** | Praktikum im Bereich IoT, Software & GenAI | München, Germany | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167176000) |
 | **Bosch** | Junior Managers Program (Trainee) - Starte deine Leadership Journey im Bereich R&D… | Gerlingen, Germany | Graduate | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167201065) |
 | **Agile Robots** | Working Student Robot Software Integration & Testing | Munich, Germany | Working student | 14&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/5078336101) |
+| **MILLIADES** | Stage électronique puissance: Mise en œuvre des composants GAN | Lyon, France | Internship | 11&nbsp;Dec | [Apply](https://careers.milliades.com/o/stage-electronique-puissance-mise-en-uvre-des-composants-gan-hf-7) |
 | **MILLIADES** | Stage électronique: USB-C Power Delivery | Lyon, France | Internship | 11&nbsp;Dec | [Apply](https://careers.milliades.com/o/stage-electronique-usb-c-power-delivery-hf-7) |
 | **Cambridge Consultants** | RF Engineering Internship – Defence & Security - 12 months (2027 start) | United Kingdom | Internship | 11&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/5031101101) |
 | **MILLIADES** | Stage électronique: Espion Ethernet POE | Lyon, France | Internship | 11&nbsp;Dec | [Apply](https://careers.milliades.com/o/stage-electronique-espion-ethernet-poe-hf-7) |
-| **MILLIADES** | Stage électronique puissance: Mise en œuvre des composants GAN | Lyon, France | Internship | 11&nbsp;Dec | [Apply](https://careers.milliades.com/o/stage-electronique-puissance-mise-en-uvre-des-composants-gan-hf-7) |
 | **Institut Mines-Télécom** | Offre de Stage: « Développement d’un système embarqué « wearable » pour le retour sensoriel »… | Gardanne, France | Internship | 11&nbsp;Dec | [Apply](https://institutminestelecom.recruitee.com/o/offre-de-stage-developpement-dun-systeme-embarque-wearable-pour-le-retour-sensoriel-de-4-a-6-mois) |
 | **MILLIADES** | Stage électronique puissance: Contrôle convertisseur DC/DC isolé | Lyon, France | Internship | 11&nbsp;Dec | [Apply](https://careers.milliades.com/o/stage-electronique-puissance-controle-convertisseur-dcdc-isole-hf-8) |
 | **CESI** | Stage Modernisation d’un robot Summit-XL Steel sous ROS 2, avec perception embarquée par IA… | Saint-Etienne du Rouvray, France | Internship | 10&nbsp;Dec | [Apply](https://cesi.recruitee.com/o/stage-modernisation-dun-robot-summit-xl-steel-sous-ros-2-avec-perception-embarquee-par-ia-pour-la-navigation-autonome-en-exterieur-drinea-hf) |
-| **Bosch** | Praktikum Hardware Erprobungsdatenverwaltung | Wien, Austria | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166387321) |
 | **CESI** | Stage Robotique en extérieur - Explorer les sols avec un géoradar BIOBELIX | Saint-Etienne du Rouvray, France | Internship | 10&nbsp;Dec | [Apply](https://cesi.recruitee.com/o/stage-robotique-en-exterieur-explorer-les-sols-avec-un-georadar-biobelix-hf) |
 | **CESI** | Stage Mise à jour de jumeaux numériques 3D Gaussian Splatting guidée par la cinématique d'un… | Saint-Etienne du Rouvray, France | Internship | 10&nbsp;Dec | [Apply](https://cesi.recruitee.com/o/stage-mise-a-jour-de-jumeaux-numeriques-3d-gaussian-splatting-guidee-par-la-cinematique-dun-bras-robotique-pour-le-demantelement-fusion-hf) |
 | **Harmattan AI** | RF Test & Validation Intern | Paris, France | Internship | 10&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/harmattan-ai/33575d3e-9dd9-4fe6-b58f-9e937a34a8fd) |

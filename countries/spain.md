@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Spain
 
-26 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+26 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -19,7 +19,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Madrid | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168270379) |
+| **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Madrid | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168499159) |
 | **HP** | Data Analytics & Automation Intern | Sant Cugat del Valles | Internship | 18&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2) |
 | **cbs Corporate Business Solutions** | Trainee SAP Data Transformation | Barcelona | Graduate | 15&nbsp;Dec | [Apply](https://cbsconsulting.recruitee.com/o/trainee-sap-data-transformation-fmd) |
 | **Metyis** | Data & Analytics Intern - January 2027 | Madrid +1 more | Internship | 10&nbsp;Dec | [Apply](https://metyisag.recruitee.com/o/data-analytics-intern-january-2027) |

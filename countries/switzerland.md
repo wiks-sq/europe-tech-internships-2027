@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Switzerland
 
-14 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+14 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 

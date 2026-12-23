@@ -1,10 +1,10 @@
 # Quant and trading tech: internships and graduate jobs in Europe
 
-10 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+10 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **ING** | MSc Internship Financial Markets \| Quantitative Analytics | Amsterdam, Netherlands | Internship | 19&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/TRC-Amsterdam---Treasury-Center/MSc-Internship-Financial-Markets---Quantitative-Analytics_REQ-10126414) |
+| **Scalable** | Internship Quantitative Trading (Market Making) | München, Germany | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ScalableGmbH/744000168493524) |
 | **Man Group** | 2027 Systematic Quant Researcher Internship (6-Month Off-Cycle) | London, United Kingdom | Internship | 17&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101) |
 | **Statkraft** | Internship as Quantitative Analyst in Intraday Trading | Düsseldorf, Germany | Internship | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Statkraft1/744000166292964) |
 | **Graviton Research Capital** | Quantitative Researcher PhD - 2027 Internship | Amsterdam, Netherlands | Internship | 19&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899671002) |

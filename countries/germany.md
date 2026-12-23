@@ -1,11 +1,12 @@
 # Tech internships and graduate jobs in Germany
 
-230 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+238 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Kvlgroup** | Werkstudent IT | Berlin | Working student | 22&nbsp;Dec | [Apply](https://kvlgroup.jobs.personio.de/job/2947691) |
 | **Sungrow** | IT Application & Data Support Intern - Germany | Munich | Internship | 21&nbsp;Dec | [Apply](https://sungrow-emea.jobs.personio.de/job/2946225) |
 | **Gerresheimer** | Werkstudent Backend-Entwicklung – Digital Manufacturing & IIoT | Pfreimd | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Gerresheimer/744000167860986) |
 | **ENERVIE – Südwestfalen Energie…** | Werkstudent IT-Sicherheit | Hagen-Garenfeld | Working student | 17&nbsp;Dec | [Apply](https://enerviesudwestfalenenergieundwasserag.recruitee.com/o/werkstudent-it-sicherheit-wmd) |
@@ -26,7 +27,6 @@
 | **Cordes Consulting** | Trainee No-Code / Low-Code Automatisierungsexperte – Vollzeit (Zapier, Make.com, n8n… | Hamburg | Graduate | 10&nbsp;Dec | [Apply](https://karriere.cordes-consulting.de/o/trainee-no-code-low-code-automatisierungsexperte-mwd-vollzeit-zapier-makecom-n8n-airtable-etc-16) |
 | **BarmeniaGothaer** | Werkstudent\*in Testautomatisierung | Köln | Working student | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000166458754) |
 | **Bosch** | Werkstudent im Fertigungsbereich Backend - Management Assistant | Reutlingen | Working student | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166245081) |
-| **LUMAS Art Editions** | Werkstudent IT Support mit Fokus KI & Automation | Berlin | Working student | 09&nbsp;Dec | [Apply](https://lumas.jobs.personio.de/job/2927240) |
 | **ALTEN** | V.I.E Java Backend Engineer | Friedrichshafen (remote) | Graduate | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000166137749) |
 | **Drees & Sommer** | Werkstudent IT-Support | Berlin +1 more | Working student | 08&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DreesSommerSE/744000165975209) |
 | **Bosch** | Masterarbeit Kopplung der FEM und der Peridynamik zur Korrosionssimulation in Python | Renningen | Thesis | 08&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165982940) |
@@ -79,9 +79,13 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **TRUSTEQ** | Masterarbeit AI - Evaluierung von ML-Verfahren | München | Thesis | 22&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2947878) |
+| **TRUSTEQ** | Masterarbeit AI - Closing the Frontier Gap | München | Thesis | 22&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948256) |
+| **TRUSTEQ** | Masterarbeit AI - Agent Harness Frameworks | München | Thesis | 22&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2947918) |
+| **Sopra Steria** | Werkstudent KI-Engineering im Public Sector | bundesweit | Working student | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168556809) |
 | **Bertelsmann** | Werkstudent Prozessoptimierung mit KI | Gütersloh | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168236383) |
 | **Bosch** | Werkstudent im Bereich Agentic AI, AI Security und Developer Automation | Lollar | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168226769) |
-| **Soley** | Werkstudent – SAP Joule und KI-Agenten | München | Working student | 21&nbsp;Dec | [Apply](https://soley-gmbh.jobs.personio.de/job/2946636) |
+| **Soley** | Werkstudent - SAP Joule und KI-Agenten | München | Working student | 21&nbsp;Dec | [Apply](https://soley-gmbh.jobs.personio.de/job/2946636) |
 | **SAP** | PhD Internship - AI Research – Tabular Foundation Models and Neuro-Symbolic AI | Berlin | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168175118) |
 | **Bertelsmann** | Werkstudent Data Analytics & AI | Marienfeld | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168178779) |
 | **Eurofins** | Werkstudent Datenmanagement & internationale Projektunterstützung | Hamburg (remote) | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167920819) |
@@ -105,6 +109,7 @@
 | **FINN** | Support Operations Intern – Automation & AI | Munich | Internship | 14&nbsp;Dec | [Apply](https://jobs.lever.co/finn/9f3e734b-b15b-441a-a2d8-5352fbb7a47e) |
 | **Bosch** | Pflichtpraktikum Künstliche Intelligenz bei Bosch eBike Systems | Reutlingen | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166436509) |
 | **OMR** | WERKSTUDENT\*IN CRM OPERATIONS – DATA & AUTOMATION | Hamburg | Working student | 10&nbsp;Dec | [Apply](https://ramp106-gmbh.jobs.personio.de/job/2930339) |
+| **1KOMMA5°** | Praktikant:in AI & Automation – Operations | Berlin | Internship | 10&nbsp;Dec | [Apply](https://1komma5grad.jobs.personio.de/job/2930067) |
 | **Bosch** | Praktikum in Data Analytics und Automation | Wernau (Neckar) | Internship | 08&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165975204) |
 | **Zvoove** | Werkstudent Produktentwicklung & Testing – AI-first | Germany | Working student | 07&nbsp;Dec | [Apply](https://zvoove.jobs.personio.de/job/2924520) |
 | **Bosch** | Praktikum im Bereich industrielle Bildverarbeitung, Datenanalyse und KI | Reutlingen | Internship | 07&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165748197) |
@@ -188,6 +193,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Rocket Factory Augsburg** | Intern Avionics Test | Augsburg | Internship | 22&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5087221101) |
 | **ALTEN** | V.I.E Engineer Robotics | Stade | Graduate | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000167627049) |
 | **Bosch** | Internship IoT, Software & GenAI | München | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167179938) |
 | **Quantum-Systems** | Master Thesis Student – Unsupervised Detection and Tracking of RF Emissions for Airborne… | Gilching | Thesis | 15&nbsp;Dec | [Apply](https://career.quantum-systems.com/o/master-thesis-student-unsupervised-detection-and-tracking-of-rf-emissions-for-airborne-spectrum-monitoring-mfd) |
@@ -219,8 +225,9 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Bosch** | Pflichtpraktikum Produktmanagement und Digitalstrategie | München | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168496857) |
+| **Bosch** | Praktikum im internationalen Produktmanagement | Leinfelden-Echterdingen | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168520599) |
 | **Delivery Hero** | Intern, Product Operations (Vendor) | Berlin | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168219159) |
-| **Bosch** | Praktikum Produktmanagement und Digitalstrategie | München | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168218061) |
 | **Scalable** | Internship Product Management | München +1 more | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ScalableGmbH/744000168186404) |
 | **Bosch** | Werkstudent Produktmanagement MEMS-Sensoren | Reutlingen | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168181249) |
 | **SAP** | Working Student - User Experience (UX) Design at SAP Customer Experience (PD&XM) | Walldorf | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167883560) |
@@ -258,4 +265,5 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Scalable** | Internship Quantitative Trading (Market Making) | München | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ScalableGmbH/744000168493524) |
 | **Statkraft** | Internship as Quantitative Analyst in Intraday Trading | Düsseldorf | Internship | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Statkraft1/744000166292964) |

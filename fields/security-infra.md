@@ -1,9 +1,11 @@
 # Security, cloud and IT: internships and graduate jobs in Europe
 
-91 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+91 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Ag** | IT Supporter Trainee | Copenhagen, Denmark | Graduate | 23&nbsp;Dec | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/Copenhagen/IT-Supporter-Trainee_JR10467505) |
+| **Sopra Steria** | Stage - Ingénieur(e) Cybersécurité Industrielle - Aix-en-Provence | Aix-en-Provence, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168542988) |
 | **Outsight** | Cloud FinOps Engineering Intern | Paris, France | Internship | 21&nbsp;Dec | [Apply](https://jobs.lever.co/outsight/93e719dd-1929-4029-89f4-26c0cce9692a) |
 | **Outsight** | Platform Engineering Intern | Paris, France | Internship | 21&nbsp;Dec | [Apply](https://jobs.lever.co/outsight/1d9d062c-2bec-48fd-9c66-967ad683e468) |
 | **SAP** | Working Student - SAP HANA Cloud Infrastructure | Berlin, Germany | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168239449) |
@@ -26,14 +28,13 @@
 | **GALVANY** | Werkstudent Cloud Monitoring | Berlin, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/galvany/3489ec4b-f6f7-40f1-a579-671650e06804) |
 | **Wavestone** | Comment faire du Cloud un levier de transformation du système d'information ? (Stage de fin… | Paris, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167373889) |
 | **Netcompany** | Student Assistant, Netcompany Service Desk | Copenhagen, Denmark | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166607335) |
-| **ADVENS** | STAGE PFE 2027 - Consultant Cybersécurité - GRC - Lille | Lille, France | Internship | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ADVENS/744000166631639) |
 | **MILLIADES** | Stage logiciel: Mise en conformité Cyber Resilience Act | Lyon, France | Internship | 11&nbsp;Dec | [Apply](https://careers.milliades.com/o/stage-logiciel-mise-en-conformite-cyber-resilience-act-hf-8) |
+| **ADVENS** | STAGE PFE 2027 - Consultant Cybersécurité - GRC - Lille | Lille, France | Internship | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ADVENS/744000166631639) |
 | **Netcompany** | Student Assistant, Netcompany IT Security | Copenhagen, Denmark | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166600144) |
 | **Sopra Steria** | Stage - Ingénieur/e Cybersécurité - Le Plessis-Robinson / Rungis | Le Plessis-Robinson, France | Internship | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000166680119) |
 | **IONOS** | Werkstudent 1st & 2nd Level IT Support | Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos/jobs/5074413101) |
 | **Wavestone** | Internship Wavestone Luxembourg - Cybersecurity & Artificial Intelligence Consulting | Leideleng, Luxembourg | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000166418879) |
 | **IONOS** | Working Student 1st & 2nd Level IT Support | Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5074414101) |
-| **PwC** | 2027 Cyber (Tech Consulting) Summer Internship- Cork | Cork, Ireland | Internship | 10&nbsp;Dec | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cork/XMLNAME-2027-Cyber--Tech-Consulting--Summer-Internship--Cork_775466WD) |
 | **KOSTAL Group** | Masterarbeit mit vorgeschaltetem Praktikum im Bereich DevOps / Toolentwicklung | Dortmund, Germany | Thesis | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KOSTALGroup/744000166229961) |
 | **Wavestone** | Stage de fin d'études - Consultant.e Cybersécurité - Lyon | Villeurbanne, France | Internship | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000166140564) |
 | **Sopra Steria** | Stage: Consultant/e Cybersécurité GRC - Défense & Sécurité - Le Plessis Robinson | Le Plessis-Robinson (remote), France | Internship | 07&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000165715824) |
@@ -67,7 +68,6 @@
 | **Inetum** | Telecommunications & Cybersecurity Operations \| Internship Program | Açores, Portugal | Internship | 30&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Inetum2/744000158797217) |
 | **Bosch** | Extracurricular Internship – DevOps & GenAI Engineer for Quality | Braga, Portugal | Internship | 30&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000158794999) |
 | **Commencis** | Commencis Cloud Camp 2027 | Istanbul (remote), Turkey | Internship | 26&nbsp;Oct | [Apply](https://jobs.lever.co/commencis/a034ff92-231b-4f01-9154-57614a7804e9) |
-| **TRAXION** | Cybersecurity (IAM) Assessment Internship | Waardenburg, Netherlands | Internship | 23&nbsp;Oct | [Apply](https://boards.eu.greenhouse.io/workattraxion/jobs/5012000101?gh_jid=5012000101) |
 | **SQLI** | Ingénieur DevOps - Stage de fin d'études | Lyon, France | Internship | 22&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000157072975) |
 | **Escape Technologies** | DevSecOps Engineer - Final year Internship - Stage PFE | Paris Office (remote), France | Internship | 21&nbsp;Oct | [Apply](https://jobs.ashbyhq.com/Escape/07b934bc-7468-4a04-ac8f-385f4e9f4c46) |
 | **Sopra Steria** | Stage - Ingénieur(e) DevOps - Toulon | Six-Fours-les-Plages, France | Internship | 19&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000156338996) |

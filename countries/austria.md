@@ -1,12 +1,11 @@
 # Tech internships and graduate jobs in Austria
 
-10 open roles, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+9 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **Erste Digital** | Student Part-time QA Tester #workandstudy#tester | Wien | Internship | 01&nbsp;Dec | [Apply](https://erstedigital.recruitee.com/o/student-part-time-qa-tester-all-humans-workandstudytester-1) |
 | **cbs Corporate Business Solutions** | Trainee SAP Consultant | Wien | Graduate | 26&nbsp;Nov | [Apply](https://cbsconsulting.recruitee.com/o/trainee-sap-consultant-mwd) |
 | **Bitmovin** | Software Engineer Intern - Summer 2027 (AI & Beyond Incubator) | Vienna | Internship | 26&nbsp;Oct | [Apply](https://bitmovin.com/careers/8916523002?gh_jid=8916523002) |
 
@@ -23,11 +22,11 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Praktikum Hardware Erprobungsdatenverwaltung | Wien | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166387321) |
+| **Bosch** | Praktikum Hardware Erprobungsdatenverwaltung | Wien | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168477589) |
 
 ## Product and UX
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Praktikum UX/UI Design | Wien | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167630889) |
+| **Bosch** | Praktikum UX/UI Design | Wien | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168479372) |
 | **Renesas Electronics** | Working Student: Technical Product Management Inductive Position Sensing (15h/week) | Graz | Working student | 19&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/renesaselectronics/744000162480896) |

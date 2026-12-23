@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Liechtenstein
 
-1 open role, checked 22 December 2026. Newest first. [← Back to the full list](../README.md)
+1 open role, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Product and UX
 
