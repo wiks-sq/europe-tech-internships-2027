@@ -1,6 +1,6 @@
 # Security, cloud and IT: internships and graduate jobs in Europe
 
-91 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
+89 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
@@ -41,8 +41,6 @@
 | **Sia** | Stage de fin d'études - Cybersecurity & AI Trust | Paris, France | Internship | 07&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000165772480) |
 | **Sia** | Stage de fin d'études - Cybersecurity Software Engineer | Paris, France | Internship | 07&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000165800144) |
 | **Sia** | Final year internship - DevOps / Platform Engineer | Paris, France | Internship | 04&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000165200856) |
-| **TRUSTEQ** | Cybersecurity & AI Intern / Working Student | München, Germany | Working student | 04&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2922723) |
-| **TRUSTEQ** | Cloud & Software Engineering Working Student | Köln, Germany | Working student | 04&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2922717) |
 | **SAP** | Working Student - Project Management: Sovereign Cloud Alliances | St.Leon-Rot, Germany | Working student | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164992058) |
 | **Sopra Steria** | Graduate Program Cloud Computing | bundesweit, Germany | Graduate | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000165039387) |
 | **Graphcore** | Cloud Software Engineering Intern | Gdańsk, Poland | Internship | 02&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) |

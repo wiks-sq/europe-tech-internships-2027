@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Germany
 
-238 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
+231 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -79,9 +79,6 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **TRUSTEQ** | Masterarbeit AI - Evaluierung von ML-Verfahren | München | Thesis | 22&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2947878) |
-| **TRUSTEQ** | Masterarbeit AI - Closing the Frontier Gap | München | Thesis | 22&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948256) |
-| **TRUSTEQ** | Masterarbeit AI - Agent Harness Frameworks | München | Thesis | 22&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2947918) |
 | **Sopra Steria** | Werkstudent KI-Engineering im Public Sector | bundesweit | Working student | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168556809) |
 | **Bertelsmann** | Werkstudent Prozessoptimierung mit KI | Gütersloh | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168236383) |
 | **Bosch** | Werkstudent im Bereich Agentic AI, AI Security und Developer Automation | Lollar | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168226769) |
@@ -100,10 +97,8 @@
 | **Bosch** | Praktikum als GenAI-Wissensassistent\*in im Engineering | Wernau (Neckar) | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167686517) |
 | **Focused** | Working Student - AI Enablement | Darmstadt | Working student | 16&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/focused/668e0f59-6814-49e8-b4e1-d838c695d43c) |
 | **SAP** | SAP Working Student – SAP BTP Development & AI Engineering | Walldorf | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167368618) |
-| **TRUSTEQ** | AI Engineer Intern | München | Internship | 16&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2938589) |
 | **Sinus** | Werkstudent:in KI-Entwicklung und Automatisierung | Köln | Working student | 16&nbsp;Dec | [Apply](https://sinus-bfk.jobs.personio.de/job/2939411) |
 | **SAP** | SAP Werkstudent – SAP BTP Development & AI Engineering | Walldorf | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167372460) |
-| **TRUSTEQ** | Masterarbeit AI - Organisatorischer Wandel durch KI-Agenten | München | Thesis | 15&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2936319) |
 | **Roland Berger** | AI Campus Network: Goethe-Universität x Roland Berger | Frankfurt am Main | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RolandBerger/744000166935474) |
 | **Bosch** | Praktikum im Bereich Enterprise Data & AI im Sondermaschinenbau | Stuttgart | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166901032) |
 | **FINN** | Support Operations Intern – Automation & AI | Munich | Internship | 14&nbsp;Dec | [Apply](https://jobs.lever.co/finn/9f3e734b-b15b-441a-a2d8-5352fbb7a47e) |
@@ -180,8 +175,6 @@
 | **IONOS** | Werkstudent 1st & 2nd Level IT Support | Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos/jobs/5074413101) |
 | **IONOS** | Working Student 1st & 2nd Level IT Support | Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5074414101) |
 | **KOSTAL Group** | Masterarbeit mit vorgeschaltetem Praktikum im Bereich DevOps / Toolentwicklung | Dortmund | Thesis | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KOSTALGroup/744000166229961) |
-| **TRUSTEQ** | Cybersecurity & AI Intern / Working Student | München | Working student | 04&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2922723) |
-| **TRUSTEQ** | Cloud & Software Engineering Working Student | Köln | Working student | 04&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2922717) |
 | **SAP** | Working Student - Project Management: Sovereign Cloud Alliances | St.Leon-Rot | Working student | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164992058) |
 | **Sopra Steria** | Graduate Program Cloud Computing | bundesweit | Graduate | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000165039387) |
 | **Clifford Chance** | Praktikant\*in / Werkstudent\*in im Bereich IT-Support - Düsseldorf | Düsseldorf | Working student | 26&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/CliffordChance/744000163850580) |

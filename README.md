@@ -1,6 +1,6 @@
 # Europe Tech Internships and Graduate Jobs 2027
 
-**899 open roles at 329 companies in 28 countries.** Every link goes to the employer's own application page. Links are checked once a day and closed roles are removed.
+**892 open roles at 328 companies in 28 countries.** Every link goes to the employer's own application page. Links are checked once a day and closed roles are removed.
 
 Last refresh: **23 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](data/jobs.json) · [Report a wrong or closed role](https://github.com/wiks-sq/europe-tech-internships-2027/issues/new?template=wrong-role.yml)
 
@@ -11,7 +11,7 @@ Last refresh: **23 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](d
 | Country | Open roles | Internships | Graduate | Working student | Thesis, other |
 |:--|--:|--:|--:|--:|--:|
 | 🇫🇷&nbsp;[France](countries/france.md) | **320** | 311 | 5 | · | 4 |
-| 🇩🇪&nbsp;[Germany](countries/germany.md) | **238** | 91 | 19 | 105 | 23 |
+| 🇩🇪&nbsp;[Germany](countries/germany.md) | **231** | 90 | 19 | 103 | 19 |
 | 🇬🇧&nbsp;[United&nbsp;Kingdom](countries/united-kingdom.md) | **102** | 70 | 32 | · | · |
 | 🇳🇱&nbsp;[Netherlands](countries/netherlands.md) | **62** | 42 | 11 | 5 | 4 |
 | 🇪🇸&nbsp;[Spain](countries/spain.md) | **26** | 20 | 6 | · | · |
@@ -28,12 +28,12 @@ Also: 🇦🇹&nbsp;[Austria](countries/austria.md) 9 · 🇩🇰&nbsp;[Denmark]
 | Field | Open roles |
 |:--|--:|
 | [Software engineering](fields/software.md) | **279** |
-| [Data, AI and machine learning](fields/data-ai.md) | **343** |
-| [Security, cloud and IT](fields/security-infra.md) | **91** |
+| [Data, AI and machine learning](fields/data-ai.md) | **338** |
+| [Security, cloud and IT](fields/security-infra.md) | **89** |
 | [Hardware, embedded and robotics](fields/hardware.md) | **89** |
 | [Product and UX](fields/product-design.md) | **87** |
 | [Quant and trading tech](fields/quant.md) | **10** |
-| [Everything with an English title](fields/english-titles.md) | **425** |
+| [Everything with an English title](fields/english-titles.md) | **422** |
 
 ## Newest roles
 
@@ -99,7 +99,6 @@ The 100 most recently posted roles with an English title, at most three per comp
 | **Scalable** | Working Student Product Management | München, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ScalableGmbH/744000167371319) |
 | **Focused** | Working Student - AI Enablement | Darmstadt, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/focused/668e0f59-6814-49e8-b4e1-d838c695d43c) |
 | **AstraZeneca** | Research and Development (R&D) Graduate programme – Data Sciences & AI – UK | Cambridge, United Kingdom | Graduate | 16&nbsp;Dec | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Emerging-Talent/job/UK---Cambridge/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---UK_R-265259) |
-| **TRUSTEQ** | AI Engineer Intern | München, Germany | Internship | 16&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2938589) |
 | **ALTEN** | V.I.E C++ Simulation Developer | Manching, Germany | Graduate | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000167365449) |
 | **Sia** | Final year Internship - CIO, Data & AI Advisory | Paris, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000167474419) |
 | **Wolt** | Software Engineering Summer Internship 2027 (Helsinki) | Helsinki, Finland | Internship | 16&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8414461) |
@@ -141,8 +140,9 @@ The 100 most recently posted roles with an English title, at most three per comp
 | **Rocket Factory Augsburg** | Intern Flight Termination System Test and Hardware | Augsburg, Germany | Internship | 09&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5073574101) |
 | **Continental Group Sector ContiTech** | Internship - Engineering Applications IT Consultant - CTBC | Timișoara, Romania | Internship | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000166143177) |
 | **DFDS Türkiye** | Android Developer Intern | Ataşehir, Turkey | Internship | 08&nbsp;Dec | [Apply](https://dfdsturkey.teamtailor.com/jobs/8852666-android-developer-intern) |
+| **Creative Clicks** | AI Operations Intern | Amsterdam, Netherlands | Internship | 08&nbsp;Dec | [Apply](https://creativeclicks.recruitee.com/o/ai-operations-intern) |
 
-See all [425 roles with an English title](fields/english-titles.md), or pick a [country](#by-country).
+See all [422 roles with an English title](fields/english-titles.md), or pick a [country](#by-country).
 
 ## What is covered, and what is not
 

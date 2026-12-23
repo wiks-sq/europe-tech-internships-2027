@@ -1,10 +1,9 @@
 # Data, AI and machine learning: internships and graduate jobs in Europe
 
-343 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
+338 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **TRUSTEQ** | Masterarbeit AI - Evaluierung von ML-Verfahren | München, Germany | Thesis | 22&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2947878) |
 | **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Madrid, Spain | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168499159) |
 | **Sia** | VIE Data Science & AI - BRUSSELS | Brussels, Belgium | Graduate | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000168515239) |
 | **HEMERIA** | STAGE: Machine learning appliqué à la maintenance prédictive des équipements satellite | Toulouse, France | Internship | 22&nbsp;Dec | [Apply](https://hemeriagroup.recruitee.com/o/stage-machine-learning-applique-a-la-maintenance-predictive-des-equipements-satellite) |
@@ -12,8 +11,6 @@
 | **ING** | Internship - Generative AI Product Testing | Amsterdam, Netherlands | Internship | 22&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Generative-AI-Product-Testing_REQ-10126496) |
 | **Sopra Steria** | Stage - Intelligence artificielle & pilotage de la performance en ingénierie - Industrie - Le… | Le Plessis-Robinson, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168486101) |
 | **Sia** | VIE Data Science & AI - Amsterdam | Amsterdam, Netherlands | Graduate | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000168513729) |
-| **TRUSTEQ** | Masterarbeit AI - Closing the Frontier Gap | München, Germany | Thesis | 22&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948256) |
-| **TRUSTEQ** | Masterarbeit AI - Agent Harness Frameworks | München, Germany | Thesis | 22&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2947918) |
 | **Sopra Steria** | Stage - Développement d’agents IA pour la Vérification et Validation de logiciels critiques… | Toulouse, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168486579) |
 | **Sopra Steria** | Stage - Optimisation de l’exécution de modèles d’IA pour les systèmes robotiques - Industrie… | Toulouse, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168486466) |
 | **efficy Group** | Data Engineering Intern | Paris, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.efficy.com/jobs/8933110-data-engineering-intern) |
@@ -69,7 +66,6 @@
 | **SAP** | SAP Working Student – SAP BTP Development & AI Engineering | Walldorf, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167368618) |
 | **AstraZeneca** | Research and Development (R&D) Graduate programme – Data Sciences & AI – UK | Cambridge, United Kingdom | Graduate | 16&nbsp;Dec | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Emerging-Talent/job/UK---Cambridge/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---UK_R-265259) |
 | **Sopra Steria** | Stage - Ingénieur(e) études et développement Big Data - Transport - Nantes | Nantes, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000167425819) |
-| **TRUSTEQ** | AI Engineer Intern | München, Germany | Internship | 16&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2938589) |
 | **Sinus** | Werkstudent:in KI-Entwicklung und Automatisierung | Köln, Germany | Working student | 16&nbsp;Dec | [Apply](https://sinus-bfk.jobs.personio.de/job/2939411) |
 | **Wavestone** | CTO, CIO & IA - Consultant·e Junior en Transformation Digitale – CTO/CIO Advisory - stage de… | Paris, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167374779) |
 | **Wavestone** | Comment créer de la valeur avec l'IA au sein du SI ? (Stage de fin d'études) | Paris, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167373529) |
@@ -84,7 +80,6 @@
 | **cbs Corporate Business Solutions** | Trainee SAP Data Transformation | Barcelona, Spain | Graduate | 15&nbsp;Dec | [Apply](https://cbsconsulting.recruitee.com/o/trainee-sap-data-transformation-fmd) |
 | **Sopra Steria** | Stage - Data Engineer - Services Publics - Nantes | Nantes, France | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000167104371) |
 | **Syngenta Group** | Internship - Pipeline Data Science | Enkhuizen, Netherlands | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SyngentaGroup/744000167175266) |
-| **TRUSTEQ** | Masterarbeit AI - Organisatorischer Wandel durch KI-Agenten | München, Germany | Thesis | 15&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2936319) |
 | **Roland Berger** | AI Campus Network: Goethe-Universität x Roland Berger | Frankfurt am Main, Germany | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RolandBerger/744000166935474) |
 | **Point72** | Macro Data Analyst Internship | London, United Kingdom | Internship | 14&nbsp;Dec | [Apply](https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002) |
 | **Constanter Philanthropy Services** | Prompt Engineer and AI Solutions Intern | Amsterdam, Netherlands | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ConstanterPhilanthropyServices/744000166934739) |

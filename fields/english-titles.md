@@ -1,6 +1,6 @@
 # Roles advertised with an English title
 
-425 open roles, checked 23 December 2026. Newest first. An English title usually means an English ad, but check the language requirements before you apply. [← Back to the full list](../README.md)
+422 open roles, checked 23 December 2026. Newest first. An English title usually means an English ad, but check the language requirements before you apply. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
@@ -71,7 +71,6 @@
 | **Focused** | Working Student - AI Enablement | Darmstadt, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/focused/668e0f59-6814-49e8-b4e1-d838c695d43c) |
 | **SAP** | SAP Working Student – SAP BTP Development & AI Engineering | Walldorf, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167368618) |
 | **AstraZeneca** | Research and Development (R&D) Graduate programme – Data Sciences & AI – UK | Cambridge, United Kingdom | Graduate | 16&nbsp;Dec | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Emerging-Talent/job/UK---Cambridge/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---UK_R-265259) |
-| **TRUSTEQ** | AI Engineer Intern | München, Germany | Internship | 16&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2938589) |
 | **SAP** | Working Student – Software Development in Sports Technology | St.Leon-Rot, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167418918) |
 | **ALTEN** | V.I.E C++ Simulation Developer | Manching, Germany | Graduate | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000167365449) |
 | **Sia** | Final year Internship - CIO, Data & AI Advisory | Paris, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000167474419) |
@@ -129,8 +128,6 @@
 | **ALTEN** | V.I.E Software Engineer - Aeronautics | Friedrichshafen, Germany | Graduate | 07&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000165681819) |
 | **AUMOVIO** | IT Trainee | Zvolen, Slovakia | Graduate | 04&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000165247135) |
 | **Sia** | Final year internship - DevOps / Platform Engineer | Paris, France | Internship | 04&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000165200856) |
-| **TRUSTEQ** | Cybersecurity & AI Intern / Working Student | München, Germany | Working student | 04&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2922723) |
-| **TRUSTEQ** | Cloud & Software Engineering Working Student | Köln, Germany | Working student | 04&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2922717) |
 | **Radisson Hotel Group** | Data Management Trainee | Madrid, Spain | Graduate | 04&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RHG/744000165268150) |
 | **FUTRUE Neurosciences** | Working Student Soldering & PCB Assembly | Garching, Germany | Working student | 04&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/futrue-neuroscience/dcfbd62f-0cfe-412e-882e-dec8807daa70) |
 | **Aptura** | AI Operations Intern | London, United Kingdom | Internship | 03&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/aptura/ebad3d70-496d-4e81-a790-8674b0e9d147) |
