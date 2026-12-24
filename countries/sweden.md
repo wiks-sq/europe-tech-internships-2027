@@ -1,12 +1,6 @@
 # Tech internships and graduate jobs in Sweden
 
-7 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
-
-## Software engineering
-
-| Company | Role | Location | Type | Posted | Link |
-|:--|:--|:--|:--|:--|:--|
-| **VusionGroup** | VIE - Solutions Engineer (Sweden) | Stockholm | Graduate | 09&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/VusionGroupSA/744000154725068) |
+6 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Data, AI and machine learning
 

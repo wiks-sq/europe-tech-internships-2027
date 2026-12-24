@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in the United Kingdom
 
-102 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
+101 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -117,7 +117,6 @@
 |:--|:--|:--|:--|:--|:--|
 | **Flagright.Com** | Product Operations Intern | London (remote) | Internship | 22&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/flagright.com/b372f2b5-71d1-462f-a63e-f54ab9992d37) |
 | **Native Design** | UX/UI Designer (Graduate) | London | Graduate | 18&nbsp;Dec | [Apply](https://native-design.jobs.personio.de/job/2943500) |
-| **Bosch** | Undergraduate Placement Year 2027 – Product Management Intern | Worcester | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164273439) |
 | **NBCUniversal** | Product Management UX Intern (Hayu) | London | Internship | 04&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000159681142) |
 | **Deliveroo** | Graduate Product Designer 2027 (London) | London | Graduate | 03&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/deliveroo/jobs/8331619) |
 | **Cambridge Consultants** | Product Design Engineering Internship - 6 or 12 months (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4981173101) |

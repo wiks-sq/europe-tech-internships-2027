@@ -1,9 +1,13 @@
 # Product and UX: internships and graduate jobs in Europe
 
-87 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
+89 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Bosch** | Praktikum im Bereich User Experience - UX-Design oder User Research | Stuttgart, Germany | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168684249) |
+| **Magellan** | Assistant Product Owner, stage de fin d'études \[Luxe-Retail\] | Paris, France | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Magellan/744000168760501) |
+| **SolarWinds** | User Experience Intern | Brno, Czechia | Internship | 23&nbsp;Dec | [Apply](https://jobs.solarwinds.com/job-detail/?gh_jid=4765790005&gh_jid=4765790005) |
+| **Netatmo** | Technical Product Owner | Boulogne-Billancourt, France | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netatmo/744000168712189) |
 | **Sky** | STAGE CURRICULARE - Junior Product Designer | Milan, Italy | Internship | 22&nbsp;Dec | [Apply](https://sky.wd3.myworkdayjobs.com/sky_careers/job/Milan-Monte-Penice/STAGE-CURRICULARE---Junior-Product-Designer_R0059739) |
 | **Cheerz** | Stagiaire Product Manager | Paris, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.lever.co/cheerz/7f5a1391-c676-4c65-b524-b34ec922ef68) |
 | **Decathlon Digital FR** | Stagiaire - Digital Product Manager \[Student\] | Lille - Btwin Village, France | Internship | 22&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/5087244101) |
@@ -19,7 +23,6 @@
 | **SAP** | Working Student - User Experience (UX) Design at SAP Customer Experience (PD&XM) | Walldorf, Germany | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167883560) |
 | **AVOLT** | Product Design & Technical Intern at AVOLT | Stockholm, Sweden | Internship | 18&nbsp;Dec | [Apply](https://avolt.teamtailor.com/jobs/8909618-product-design-technical-intern-at-avolt) |
 | **Emma – The Sleep Company** | UX Design Intern | Lisbon (remote), Portugal | Internship | 17&nbsp;Dec | [Apply](https://jobs.lever.co/emma-sleep/62288105-2325-467a-b6e4-f43129de7123) |
-| **Magellan** | Assistant Product Owner, stage de fin d'études \[Luxe-Retail\] | Paris, France | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Magellan/744000167616634) |
 | **SOMFY Group** | Stage - Chef de Produit Digital Junior | Annecy, France | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/somfygroup/744000167625777) |
 | **Scalable** | Working Student Product Management | München, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ScalableGmbH/744000167371319) |
 | **FUTRUE** | Werkstudent Product Management - OMFORTA / FUTRUE | Gräfelfing/Munich, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/futrue/ccb6095c-ef4d-4cb5-abf3-7690d1700ab3) |
@@ -47,7 +50,6 @@
 | **Bosch** | Pflichtpraktikum UX/UI-Design und Prototyping für vernetzte Produkte – Bosch eBike Systems | Reutlingen, Germany | Internship | 01&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164547439) |
 | **Cheerz** | Stagiaire UI/UX Designer | Paris, France | Internship | 01&nbsp;Dec | [Apply](https://jobs.lever.co/cheerz/16c6bada-9669-4172-b3bc-9315c698593d) |
 | **SYNTEGON** | Abschlussarbeit (Bachelor/Master) im Bereich Produktmanagement | Fellbach, Germany | Thesis | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SYNTEGON/744000164297131) |
-| **Bosch** | Undergraduate Placement Year 2027 – Product Management Intern | Worcester, United Kingdom | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164273439) |
 | **AUMOVIO** | UI/UX Designer - Stage | Rambouillet, France | Internship | 26&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000163877339) |
 | **Securitize** | Product Intern | Madrid, Spain | Internship | 19&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/securitize/jobs/4514629009) |
 | **Renesas Electronics** | Working Student: Technical Product Management Inductive Position Sensing (15h/week) | Graz, Austria | Working student | 19&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/renesaselectronics/744000162480896) |

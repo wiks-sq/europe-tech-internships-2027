@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Italy
 
-6 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
+6 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 

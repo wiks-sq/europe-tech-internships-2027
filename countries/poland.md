@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Poland
 
-14 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
+15 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -24,6 +24,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Bosch** | Płatny Staż w dziale Service Desk | Łódź | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168693050) |
 | **Graphcore** | Cloud Software Engineering Intern | Gdańsk | Internship | 02&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) |
 
 ## Hardware, embedded and robotics

@@ -1,11 +1,10 @@
 # Hardware, embedded and robotics: internships and graduate jobs in Europe
 
-89 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
+87 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **Sopra Steria** | Stage - Développement et intégration de modèles VLA pour la robotique autonome - Industrie… | Toulouse, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168485584) |
-| **Sopra Steria** | Stage - Développement et coordination de systèmes multi-robots - Industrie - Toulouse | Toulouse, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168486139) |
+| **Redcare Pharmacy** | Werkstudent Digital Design | Cologne, Germany | Working student | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Redcare-Pharmacy/744000168690939) |
 | **Rocket Factory Augsburg** | Intern Avionics Test | Augsburg, Germany | Internship | 22&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5087221101) |
 | **Bosch** | Praktikum Hardware Erprobungsdatenverwaltung | Wien, Austria | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168477589) |
 | **Dalelven Produktutveckling AB** | Examensarbete inom elektronik | Borlänge, Sweden | Thesis | 21&nbsp;Dec | [Apply](https://jobb.dalelven.com/jobs/8920309-examensarbete-inom-elektronik) |
@@ -90,5 +89,4 @@
 | **TTP** | Graduate Consultant - Electronic Engineering - 2027 | Melbourn, United Kingdom | Graduate | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/TTP1/744000149034860) |
 | **Qube Research & Technologies** | 2027 – Internship or Graduate, FPGA Engineering | London, United Kingdom | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002) |
 | **Solidigm** | 2027 Graduate Firmware Engineering & Validation Internships – Poland | Gdańsk, Poland | Internship | 07&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000147729888) |
-| **AUMOVIO** | Pflichtpraktikum - Automated Driving / ADAS Vehicle Integration / Radar- und Kamerasysteme | Villingen-Schwenningen, Germany | Internship | 25&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000145463874) |
 | **Optiver** | FPGA Internship (2027 Start) | Amsterdam, Netherlands | Internship | 17&nbsp;Aug | [Apply](https://www.optiver.com/join-us/jobs/8713775002/?gh_jid=8713775002) |

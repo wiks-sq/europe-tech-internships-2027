@@ -1,19 +1,32 @@
 # Data, AI and machine learning: internships and graduate jobs in Europe
 
-338 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
+347 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **ING** | Internship Model Validation, Agentic AI & Data Science Research | Amsterdam, Netherlands | Internship | 24&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship-Model-Validation--Agentic-AI---Data-Science-Research_REQ-10126686) |
+| **CRMA Aero Repair** | Stage Bac +5: Ingénieur Data & Performance Industrielle | Élancourt, France | Internship | 23&nbsp;Dec | [Apply](https://crmaaerorepair.teamtailor.com/jobs/8941132-stage-bac-5-ingenieur-data-performance-industrielle) |
+| **Wavestone** | Consultant·e Data et AI Engineer – Jeune diplômé·e - Nantes | Nantes, France | Graduate | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000168742619) |
+| **elunic** | Werkstudent:in AI Tech Consultant | München, Germany | Working student | 23&nbsp;Dec | [Apply](https://jobs.elunic.com/jobs/8940557-werkstudent-in-ai-tech-consultant-m-w-d) |
+| **BOCCARD** | Stagiaire en Développement d’un agent IA | Villeurbanne, France | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BOCCARD/744000168733979) |
+| **ASSYSTEM** | Déploiement et industrialisation d’agents IA en bureau d’études - Stage | Tours, France | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ASSYSTEM/744000168783365) |
+| **TRUSTEQ** | Masterarbeit AI - Agent Harness Frameworks | München, Germany | Thesis | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948809) |
+| **Bosch** | Praktikum - Datenerfassung | Bamberg, Germany | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168689008) |
+| **TRUSTEQ** | Masterarbeit AI - Organisatorischer Wandel durch KI-Agenten | München, Germany | Thesis | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948813) |
+| **Decathlon Digital FR** | Data Scientist - Internship - Downstream Forecast | Lille, France | Internship | 23&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/5072421101) |
+| **UFF** | Alternant - Data Analyst | Bois-Colombes, France | Apprenticeship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/UFF1/744000168715535) |
+| **TRUSTEQ** | Masterarbeit AI - Closing the Frontier Gap | München, Germany | Thesis | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948810) |
+| **KPMG Nederland** | Stagiair(e) Reporting P&C - Data Science & Pay Equity Analytics | Amstelveen, Netherlands | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KPMGNederland/744000168701859) |
+| **TRUSTEQ** | Masterarbeit AI - Governance by Design für KI-Systeme | München, Germany | Thesis | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2949552) |
+| **TRUSTEQ** | AI Engineer Intern | München, Germany | Internship | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948781) |
+| **TYTAN Technologies** | Working Student – Data Engineering & MLOps | Munich, Germany | Working student | 23&nbsp;Dec | [Apply](https://tytantechnologiesgmbh.recruitee.com/o/working-student-data-engineering-mlops-mfd) |
+| **TRUSTEQ** | Masterarbeit AI - Evaluierung von ML-Verfahren | München, Germany | Thesis | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948811) |
 | **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Madrid, Spain | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168499159) |
 | **Sia** | VIE Data Science & AI - BRUSSELS | Brussels, Belgium | Graduate | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000168515239) |
 | **HEMERIA** | STAGE: Machine learning appliqué à la maintenance prédictive des équipements satellite | Toulouse, France | Internship | 22&nbsp;Dec | [Apply](https://hemeriagroup.recruitee.com/o/stage-machine-learning-applique-a-la-maintenance-predictive-des-equipements-satellite) |
 | **ALTEN** | Stage Innovation: Ingénieur Jumeau numérique / Validation / IA / NLP | Sèvres, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000168478253) |
 | **ING** | Internship - Generative AI Product Testing | Amsterdam, Netherlands | Internship | 22&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Generative-AI-Product-Testing_REQ-10126496) |
-| **Sopra Steria** | Stage - Intelligence artificielle & pilotage de la performance en ingénierie - Industrie - Le… | Le Plessis-Robinson, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168486101) |
 | **Sia** | VIE Data Science & AI - Amsterdam | Amsterdam, Netherlands | Graduate | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000168513729) |
-| **Sopra Steria** | Stage - Développement d’agents IA pour la Vérification et Validation de logiciels critiques… | Toulouse, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168486579) |
-| **Sopra Steria** | Stage - Optimisation de l’exécution de modèles d’IA pour les systèmes robotiques - Industrie… | Toulouse, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168486466) |
-| **efficy Group** | Data Engineering Intern | Paris, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.efficy.com/jobs/8933110-data-engineering-intern) |
 | **Sopra Steria** | Werkstudent KI-Engineering im Public Sector | bundesweit, Germany | Working student | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168556809) |
 | **Bosch** | Paid Internship in AI Application Team | Warszawa, Poland | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168197530) |
 | **Bertelsmann** | Werkstudent Prozessoptimierung mit KI | Gütersloh, Germany | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168236383) |
@@ -38,7 +51,6 @@
 | **RTE** | Stage PFE - Ingénieur IT - Optimisation IA | Lyon, France | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RTE1/744000167883798) |
 | **Eurofins** | Werkstudent Datenmanagement & internationale Projektunterstützung | Hamburg (remote), Germany | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167920819) |
 | **Talan** | Stage Data Engineer | Lyon, France | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Talan/744000167832162) |
-| **HP** | Data Analytics & Automation Intern | Sant Cugat del Valles, Spain | Internship | 18&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2) |
 | **BarmeniaGothaer** | Werkstudent\*in Datenmanagement & Systeme Kapitalanlagen | Köln, Germany | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000167906531) |
 | **Santen** | Global Product Supply Finance & Data Analytics Intern | Geneva, Switzerland +1 more | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Santen/744000167823369) |
 | **Iliad - Free** | Stage - Data Engineer - Paris | Paris, France | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Iliad-Free/744000167850077) |
@@ -60,6 +72,7 @@
 | **Deloitte Netherlands** | Thesis Intern Trustworthy AI | Amsterdam, Netherlands | Thesis | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeloitteNetherlands/744000167629812) |
 | **Take-Two Interactive** | Player Data Analyst Intern | London, United Kingdom | Internship | 17&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494557) |
 | **Bosch** | Praktikum als GenAI-Wissensassistent\*in im Engineering | Wernau (Neckar), Germany | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167686517) |
+| **elunic** | Werkstudent:in AI Solutions | München, Germany | Working student | 17&nbsp;Dec | [Apply](https://jobs.elunic.com/jobs/8901801-werkstudent-in-ai-solutions-m-w-d) |
 | **Bosch** | Estagio profissional Digital Academy / IT & IA | Lisboa, Portugal | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167635391) |
 | **Sopra Steria** | Stage - Consultant/e Power Platform, IA et Data - Business Line Développement Régional - Lyon | Lyon, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000167406667) |
 | **Focused** | Working Student - AI Enablement | Darmstadt, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/focused/668e0f59-6814-49e8-b4e1-d838c695d43c) |
@@ -74,7 +87,7 @@
 | **Wavestone** | IA & SI – Consultant·e Junior - CTO Advisory - stage de fin d'études | Paris, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167373815) |
 | **SAP** | SAP Werkstudent – SAP BTP Development & AI Engineering | Walldorf, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167372460) |
 | **Sia** | Final Year Internship - Consultant - CIO, Data & AI Advisory | Lyon, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000167473989) |
-| **Equativ** | Data Analyst Intern (6 months - Internship only) | Paris, France | Internship | 15&nbsp;Dec | [Apply](https://jobs.lever.co/equativ/679fec51-4309-4e92-85d2-d5288e3191a6) |
+| **Gesis** | Studentische Hilfskraft, Team Data Science Methods (SHK-CSS-41) | Köln, Germany | Working student | 16&nbsp;Dec | [Apply](https://gesis.jobs.personio.de/job/2938673) |
 | **Harmattan AI** | Machine Learning Engineer Intern - Computer Vision | Lausanne, Switzerland | Internship | 15&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/harmattan-ai/8050180e-047d-4b10-af6f-d4a33d8ba21f) |
 | **Stäubli** | Data Analyst – Amélioration Continue - stage | Faverges-Seythenex, France | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/StaubliGroup/744000167114749) |
 | **cbs Corporate Business Solutions** | Trainee SAP Data Transformation | Barcelona, Spain | Graduate | 15&nbsp;Dec | [Apply](https://cbsconsulting.recruitee.com/o/trainee-sap-data-transformation-fmd) |
@@ -117,7 +130,6 @@
 | **Aptura** | AI Operations Intern | London, United Kingdom | Internship | 03&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/aptura/ebad3d70-496d-4e81-a790-8674b0e9d147) |
 | **SOCOTEC UK & Ireland** | Part Time AI Internship | Altrincham, United Kingdom | Internship | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000165009689) |
 | **Institut Mines-Télécom** | Master's Thesis Internship (5 months) Does AI-generated music make us move as much? | Alès, France | Thesis | 03&nbsp;Dec | [Apply](https://institutminestelecom.recruitee.com/o/stage-master-2-la-musique-generee-par-ia-nous-fait-elle-vraiment-bouger) |
-| **Bosch** | Data Engineer gyakornok | Budapest, Hungary | Internship | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165091479) |
 | **Bliro GmbH** | Internship - AI Operations & Automation | Munich, Germany | Internship | 03&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/bliro/cde341e1-8705-49d7-99cf-21bf0161bd1b) |
 | **cbs Corporate Business Solutions** | Trainee Process Mining Consultant (Signavio / Celonis) – Fokus Data & Process Analytics | Heidelberg, Germany | Graduate | 03&nbsp;Dec | [Apply](https://cbsconsulting.recruitee.com/o/trainee-process-mining-consultant-signavio-celonis-fokus-data-process-analytics-mwd) |
 | **De Brauw Blackstone Westbroek** | Werkstudent - Data, Privacy & Platform Enforcement | Amsterdam, Netherlands | Working student | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeBrauwBlackstoneWestbroek1/744000164819279) |
@@ -205,7 +217,6 @@
 | **Frasers Group** | Trainee Data Analyst - Elevation Programme | Shirebrook, United Kingdom | Graduate | 13&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/FrasersGroup/744000161518641) |
 | **Wavestone** | Consultant·e Artificial Intelligence for Business Transformation – Jeune diplômé·e - Nantes | Nantes, France | Graduate | 12&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000161329881) |
 | **Bosch** | Internship - Digitalization & AI for Wiper Blade Testing | Tienen, Belgium | Internship | 12&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161264139) |
-| **Wavestone** | Consultant·e Data et AI Engineer – Jeune diplômé·e - Nantes | Nantes, France | Graduate | 12&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000161332369) |
 | **Enpal** | Praktikum KI-Lösungen & Automatisierung im Energiemarkt | Berlin, Germany | Internship | 12&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/enpal/fdb35915-85a7-4616-bc78-c7db06e2411f) |
 | **HEMERIA** | Stage: Évaluation et intégration d’algorithmes de détection et suivi d’objets par deep learning | Nouvelle-Aquitaine, France | Internship | 12&nbsp;Nov | [Apply](https://hemeriagroup.recruitee.com/o/stage-evaluation-et-integration-dalgorithmes-de-detection-et-suivi-dobjets-par-deep-learning-fh) |
 | **TechnicAtome** | Alternance – Evaluation de l’IA en management de projet | Aix-en-Provence, France | Apprenticeship | 12&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/TechnicAtome/744000161235635) |
@@ -329,8 +340,6 @@
 | **Lesaffre** | Data Analyst Internship - 6 Months | Marcq-en-Barœul, France | Internship | 28&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/Lesaffre/744000146177729) |
 | **FUTRUE** | Trainee Digital Transformation & AI | Gräfelfing/Munich (remote), Germany | Graduate | 26&nbsp;Aug | [Apply](https://jobs.ashbyhq.com/futrue/d22812a7-c597-445d-b000-c1477193bb2d) |
 | **Bosch** | Masterarbeit Deep Learning auf multivariaten Zeitreihendaten im Motorradbereich | Renningen, Germany | Thesis | 26&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000145648679) |
-| **Statworx** | Werkstudent:in AI Support & Operations | Frankfurt am Main, Germany | Working student | 25&nbsp;Aug | [Apply](https://statworx.jobs.personio.de/job/2767043) |
-| **PHW-Gruppe** | Werkstudent Künstliche Intelligenz | Visbek-Rechterfeld, Germany | Working student | 25&nbsp;Aug | [Apply](https://karriere.phw-gruppe.de/o/werkstudent-kunstliche-intelligenz-mwd) |
 | **IMC Trading** | Deep Learning Research Intern - Summer 2027 - Amsterdam | Amsterdam, Netherlands | Internship | 06&nbsp;Jul | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4912874101) |
 | **HSO Group** | Trainee Consultant Microsoft CE & AI (maart 2027 Program) | Veenendaal, Netherlands | Graduate | 2025-12-16 | [Apply](https://job-boards.eu.greenhouse.io/hsogroupbv/jobs/4736524101) |
 | **Cambridge Consultants** | PhD AI Internship - 6 or 12 months (2026 or 2027 start) | United Kingdom | Internship | 2025-11-27 | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4700351101) |

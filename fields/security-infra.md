@@ -1,10 +1,14 @@
 # Security, cloud and IT: internships and graduate jobs in Europe
 
-89 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
+89 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **TRUSTEQ** | Cybersecurity & AI Intern / Working Student | München, Germany | Working student | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948796) |
 | **Ag** | IT Supporter Trainee | Copenhagen, Denmark | Graduate | 23&nbsp;Dec | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/Copenhagen/IT-Supporter-Trainee_JR10467505) |
+| **KPN** | ICT stagiair(e) bij KPN Onsite Servicedesk in Diemen | Diemen, Netherlands | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KPN/744000168719930) |
+| **Bosch** | Płatny Staż w dziale Service Desk | Łódź, Poland | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168693050) |
+| **TRUSTEQ** | Cloud & Software Engineering Working Student | Köln, Germany | Working student | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948791) |
 | **Sopra Steria** | Stage - Ingénieur(e) Cybersécurité Industrielle - Aix-en-Provence | Aix-en-Provence, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168542988) |
 | **Outsight** | Cloud FinOps Engineering Intern | Paris, France | Internship | 21&nbsp;Dec | [Apply](https://jobs.lever.co/outsight/93e719dd-1929-4029-89f4-26c0cce9692a) |
 | **Outsight** | Platform Engineering Intern | Paris, France | Internship | 21&nbsp;Dec | [Apply](https://jobs.lever.co/outsight/1d9d062c-2bec-48fd-9c66-967ad683e468) |
@@ -45,7 +49,6 @@
 | **Sopra Steria** | Graduate Program Cloud Computing | bundesweit, Germany | Graduate | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000165039387) |
 | **Graphcore** | Cloud Software Engineering Intern | Gdańsk, Poland | Internship | 02&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) |
 | **Meteoria** | Stage Support IT - Cybersécurité et IA | Paris, France | Internship | 02&nbsp;Dec | [Apply](https://meteoria.recruitee.com/o/stage-support-it-cybersecurite-et-ia-hf) |
-| **Applus IDIADA** | Internship - Cybersecurity | Tarragona, Spain | Internship | 01&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ApplusIDIADA1/744000164590089) |
 | **Sopra Steria** | Stage - Chef/fe de projet - Cybersécurité - Toulouse | Colomiers (remote), France | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000164384748) |
 | **Wavestone** | Cloud & IA - Consultant·e Junior en Transformation Digitale - CTO Advisory – stage de fin… | Paris, France | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000164254689) |
 | **Qube Research & Technologies** | 2027 – Placement Year Internship, Networks Site Reliability Engineer | London, United Kingdom | Internship | 30&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002) |
@@ -57,7 +60,6 @@
 | **Rydge** | Stage - Ingénieur Cybersécurité | La Défense, France | Internship | 20&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Rydge/744000162703931) |
 | **Asseco Solutions** | Praktikant\*in IT Support | Karlsruhe, Germany | Internship | 19&nbsp;Nov | [Apply](https://asseco-solutions.jobs.personio.de/job/2896282) |
 | **Avaloq** | Working Student - Service Desk Agent | Berlin, Germany | Working student | 18&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Avaloq1/744000162336739) |
-| **SwissBorg** | Cybersecurity Intern | Lausanne, Switzerland | Internship | 16&nbsp;Nov | [Apply](https://jobs.lever.co/swissborg/00a8d5ba-8822-46d9-9581-c7a387c925bb) |
 | **SQLI** | DevOps & Cloud Engineering Internship | Diepenbeek, Belgium | Internship | 10&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000160901719) |
 | **ALTEN** | Masterarbeit: Wissen statt Cloud? Unternehmenswissen und Routing für lokale Sprachmodelle in… | Nürnberg, Germany | Thesis | 09&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000160590334) |
 | **HEMERIA** | Stage: DevOps et processus CI/CD | Nouvelle-Aquitaine, France | Internship | 09&nbsp;Nov | [Apply](https://hemeriagroup.recruitee.com/o/stage-devops-et-processus-cicd-fh) |
@@ -67,13 +69,11 @@
 | **Bosch** | Extracurricular Internship – DevOps & GenAI Engineer for Quality | Braga, Portugal | Internship | 30&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000158794999) |
 | **Commencis** | Commencis Cloud Camp 2027 | Istanbul (remote), Turkey | Internship | 26&nbsp;Oct | [Apply](https://jobs.lever.co/commencis/a034ff92-231b-4f01-9154-57614a7804e9) |
 | **SQLI** | Ingénieur DevOps - Stage de fin d'études | Lyon, France | Internship | 22&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000157072975) |
-| **Escape Technologies** | DevSecOps Engineer - Final year Internship - Stage PFE | Paris Office (remote), France | Internship | 21&nbsp;Oct | [Apply](https://jobs.ashbyhq.com/Escape/07b934bc-7468-4a04-ac8f-385f4e9f4c46) |
 | **Sopra Steria** | Stage - Ingénieur(e) DevOps - Toulon | Six-Fours-les-Plages, France | Internship | 19&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000156338996) |
 | **Talan** | Ingénieur DevOps | Lyon, France | Internship | 14&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Talan/744000155493579) |
 | **KastGroup** | System Engineer / IT Support / IT Security Support 80 bis 100% | Wallisellen, Switzerland | Internship | 13&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/KastGroupGmbH/744000155234644) |
 | **Radisson Hotel Group** | IT Support Trainee | Madrid, Spain | Graduate | 13&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/RHG/744000155298774) |
 | **Stripe** | Security Engineer, New Grad | Dublin, Ireland | Graduate | 07&nbsp;Oct | [Apply](https://stripe.com/jobs/search?gh_jid=8257892) |
-| **KPN** | ICT stagiair(e) bij KPN Onsite Servicedesk in Diemen | Diemen, Netherlands | Internship | 02&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/KPN/744000153163659) |
 | **TTP** | Summer Internship - Cyber / AI Consultant - 2027 | Melbourn, United Kingdom | Internship | 02&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/TTP1/744000153148930) |
 | **Drees & Sommer** | INTERNSHIP - Cybersecurity | Málaga, Spain | Internship | 02&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/DreesSommerSE/744000153103394) |
 | **Almond** | Stage - Cyber résilience – Définir la Minimum Viable Company et concevoir son socle numérique… | Sèvres, France | Internship | 01&nbsp;Oct | [Apply](https://careers.almond.eu/jobs/8484833-stage-cyber-resilience-definir-la-minimum-viable-company-et-concevoir-son-socle-numerique-minimal-de) |

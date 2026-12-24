@@ -1,13 +1,12 @@
 # Tech internships and graduate jobs in Spain
 
-26 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
+23 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **VusionGroup** | Solution Engineer (Intern) | Alcobendas | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/VusionGroupSA/744000168213263) |
-| **HP** | Graduate Software Robotics Engineer | Sant Cugat del Valles | Graduate | 19&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Software-Robotics-Engineer_UNI2670) |
 | **Geotab** | Solutions Engineering Intern - Madrid | Madrid | Internship | 15&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/geotab/jobs/5462482008) |
 | **Esri** | R&D Internship – Developer Technology | Barcelona | Internship | 30&nbsp;Nov | [Apply](https://www.esri.com/careers/5298905007?gh_jid=5298905007) |
 | **Nexthink** | Software Engineer (Intern) | Madrid | Internship | 04&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Nexthink/744000159632929) |
@@ -20,7 +19,6 @@
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Madrid | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168499159) |
-| **HP** | Data Analytics & Automation Intern | Sant Cugat del Valles | Internship | 18&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2) |
 | **cbs Corporate Business Solutions** | Trainee SAP Data Transformation | Barcelona | Graduate | 15&nbsp;Dec | [Apply](https://cbsconsulting.recruitee.com/o/trainee-sap-data-transformation-fmd) |
 | **Metyis** | Data & Analytics Intern - January 2027 | Madrid +1 more | Internship | 10&nbsp;Dec | [Apply](https://metyisag.recruitee.com/o/data-analytics-intern-january-2027) |
 | **Radisson Hotel Group** | Data Management Trainee | Madrid | Graduate | 04&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RHG/744000165268150) |
@@ -34,7 +32,6 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **Applus IDIADA** | Internship - Cybersecurity | Tarragona | Internship | 01&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ApplusIDIADA1/744000164590089) |
 | **Radisson Hotel Group** | IT Support Trainee | Madrid | Graduate | 13&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/RHG/744000155298774) |
 | **Drees & Sommer** | INTERNSHIP - Cybersecurity | Málaga | Internship | 02&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/DreesSommerSE/744000153103394) |
 

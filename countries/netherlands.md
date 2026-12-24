@@ -1,12 +1,11 @@
 # Tech internships and graduate jobs in the Netherlands
 
-62 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
+62 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **P1 Travel** | Werkstudent IT | Leiden | Working student | 18&nbsp;Dec | [Apply](https://p1travel.recruitee.com/o/werkstudent-it) |
 | **Openclaims** | Werkstudent (QA & Test Automation) | Amsterdam | Working student | 14&nbsp;Dec | [Apply](https://careers.openclaims.com/o/werkstudent-qa-test-automation) |
 | **Lely** | Internship: Develop an End-to-End Test Automation Framework for the Lely Astronaut | Maassluis | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Lely1/744000166505800) |
 | **P1 Travel** | Stage Backend Developer | Leiden | Internship | 02&nbsp;Dec | [Apply](https://p1travel.recruitee.com/o/stage-backend-developer) |
@@ -15,7 +14,6 @@
 | **Berenschot Groep** | Stagiair(e) Backend AI Developer | Utrecht | Internship | 20&nbsp;Nov | [Apply](https://berenschot.recruitee.com/o/stagiaire-backend-ai-developer) |
 | **Kader Group** | Stagiair IT E-learning | Zeist | Internship | 16&nbsp;Nov | [Apply](https://werkenbij.kader.nl/o/stagiair-it-e-learning) |
 | **SUPERP** | Trainee IT Security Consultant | De Meern | Graduate | 12&nbsp;Nov | [Apply](https://superp.recruitee.com/o/trainee-it-security-consultant) |
-| **DEPT** | Intern Frontend Developer | Amsterdam | Internship | 10&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/dept/jobs/8364818) |
 | **DEPT** | Intern Backend Developer | Amsterdam | Internship | 10&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/dept/jobs/8364817) |
 | **Delta Electronics** | IT Intern | Hoofddorp | Internship | 05&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/DeltaElectronics/744000159827080) |
 | **Hunter Douglas** | IT Application Intern - February 2027 | Rotterdam | Internship | 02&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/talentprograms/jobs/8073875003) |
@@ -30,6 +28,8 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **ING** | Internship Model Validation, Agentic AI & Data Science Research | Amsterdam | Internship | 24&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship-Model-Validation--Agentic-AI---Data-Science-Research_REQ-10126686) |
+| **KPMG Nederland** | Stagiair(e) Reporting P&C - Data Science & Pay Equity Analytics | Amstelveen | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KPMGNederland/744000168701859) |
 | **ING** | Internship - Generative AI Product Testing | Amsterdam | Internship | 22&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Generative-AI-Product-Testing_REQ-10126496) |
 | **Sia** | VIE Data Science & AI - Amsterdam | Amsterdam | Graduate | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000168513729) |
 | **ING** | Internship: AI adoption consultant | Amsterdam | Internship | 18&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/ACT-Amsterdam---Acanthus/Internship--AI-adoption-consultant_REQ-10126369) |
@@ -61,7 +61,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **KPN** | ICT stagiair(e) bij KPN Onsite Servicedesk in Diemen | Diemen | Internship | 02&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/KPN/744000153163659) |
+| **KPN** | ICT stagiair(e) bij KPN Onsite Servicedesk in Diemen | Diemen | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KPN/744000168719930) |
 | **ON2IT** | Traineeship Cybersecurity | Zaltbommel | Graduate | 10&nbsp;Sep | [Apply](https://on2it.recruitee.com/o/04-traineeship-cybersecurity) |
 
 ## Hardware, embedded and robotics

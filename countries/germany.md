@@ -1,17 +1,17 @@
 # Tech internships and graduate jobs in Germany
 
-231 open roles, checked 23 December 2026. Newest first. [← Back to the full list](../README.md)
+243 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **HR Dpt.** | Werkstudent IT, Digitalisierung & KI | Berlin | Working student | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/HRDpt/744000168710800) |
+| **Gerresheimer** | Werkstudent Backend-Entwicklung – Digital Manufacturing & IIoT | Pfreimd | Working student | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Gerresheimer/744000168724494) |
 | **Kvlgroup** | Werkstudent IT | Berlin | Working student | 22&nbsp;Dec | [Apply](https://kvlgroup.jobs.personio.de/job/2947691) |
 | **Sungrow** | IT Application & Data Support Intern - Germany | Munich | Internship | 21&nbsp;Dec | [Apply](https://sungrow-emea.jobs.personio.de/job/2946225) |
-| **Gerresheimer** | Werkstudent Backend-Entwicklung – Digital Manufacturing & IIoT | Pfreimd | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Gerresheimer/744000167860986) |
 | **ENERVIE – Südwestfalen Energie…** | Werkstudent IT-Sicherheit | Hagen-Garenfeld | Working student | 17&nbsp;Dec | [Apply](https://enerviesudwestfalenenergieundwasserag.recruitee.com/o/werkstudent-it-sicherheit-wmd) |
 | **SAP** | Working Student – ABAP Kernel Core Development & AI Enablement | Walldorf | Working student | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167688372) |
-| **elunic** | Werkstudent:in Solution Engineering | München | Working student | 17&nbsp;Dec | [Apply](https://jobs.elunic.com/jobs/8901801-werkstudent-in-solution-engineering-m-w-d) |
 | **SAP** | Working Student – Software Development in Sports Technology | St.Leon-Rot | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167418918) |
 | **ALTEN** | V.I.E C++ Simulation Developer | Manching | Graduate | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000167365449) |
 | **SAP** | Werkstudent – Software Developer \| Customer Industry Solutions (CIS) | Walldorf | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167484607) |
@@ -79,6 +79,15 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **elunic** | Werkstudent:in AI Tech Consultant | München | Working student | 23&nbsp;Dec | [Apply](https://jobs.elunic.com/jobs/8940557-werkstudent-in-ai-tech-consultant-m-w-d) |
+| **TRUSTEQ** | Masterarbeit AI - Agent Harness Frameworks | München | Thesis | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948809) |
+| **Bosch** | Praktikum - Datenerfassung | Bamberg | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168689008) |
+| **TRUSTEQ** | Masterarbeit AI - Organisatorischer Wandel durch KI-Agenten | München | Thesis | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948813) |
+| **TRUSTEQ** | Masterarbeit AI - Closing the Frontier Gap | München | Thesis | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948810) |
+| **TRUSTEQ** | Masterarbeit AI - Governance by Design für KI-Systeme | München | Thesis | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2949552) |
+| **TRUSTEQ** | AI Engineer Intern | München | Internship | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948781) |
+| **TYTAN Technologies** | Working Student – Data Engineering & MLOps | Munich | Working student | 23&nbsp;Dec | [Apply](https://tytantechnologiesgmbh.recruitee.com/o/working-student-data-engineering-mlops-mfd) |
+| **TRUSTEQ** | Masterarbeit AI - Evaluierung von ML-Verfahren | München | Thesis | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948811) |
 | **Sopra Steria** | Werkstudent KI-Engineering im Public Sector | bundesweit | Working student | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168556809) |
 | **Bertelsmann** | Werkstudent Prozessoptimierung mit KI | Gütersloh | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168236383) |
 | **Bosch** | Werkstudent im Bereich Agentic AI, AI Security und Developer Automation | Lollar | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168226769) |
@@ -95,10 +104,12 @@
 | **SAP** | Werkstudent – Analytics & Insight Consulting (Data & AI) | St.Ingbert | Working student | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167679948) |
 | **Bosch** | Internship in GenAI Knowledge Assistant for Engineering | Wernau (Neckar) | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167685135) |
 | **Bosch** | Praktikum als GenAI-Wissensassistent\*in im Engineering | Wernau (Neckar) | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167686517) |
+| **elunic** | Werkstudent:in AI Solutions | München | Working student | 17&nbsp;Dec | [Apply](https://jobs.elunic.com/jobs/8901801-werkstudent-in-ai-solutions-m-w-d) |
 | **Focused** | Working Student - AI Enablement | Darmstadt | Working student | 16&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/focused/668e0f59-6814-49e8-b4e1-d838c695d43c) |
 | **SAP** | SAP Working Student – SAP BTP Development & AI Engineering | Walldorf | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167368618) |
 | **Sinus** | Werkstudent:in KI-Entwicklung und Automatisierung | Köln | Working student | 16&nbsp;Dec | [Apply](https://sinus-bfk.jobs.personio.de/job/2939411) |
 | **SAP** | SAP Werkstudent – SAP BTP Development & AI Engineering | Walldorf | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167372460) |
+| **Gesis** | Studentische Hilfskraft, Team Data Science Methods (SHK-CSS-41) | Köln | Working student | 16&nbsp;Dec | [Apply](https://gesis.jobs.personio.de/job/2938673) |
 | **Roland Berger** | AI Campus Network: Goethe-Universität x Roland Berger | Frankfurt am Main | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RolandBerger/744000166935474) |
 | **Bosch** | Praktikum im Bereich Enterprise Data & AI im Sondermaschinenbau | Stuttgart | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166901032) |
 | **FINN** | Support Operations Intern – Automation & AI | Munich | Internship | 14&nbsp;Dec | [Apply](https://jobs.lever.co/finn/9f3e734b-b15b-441a-a2d8-5352fbb7a47e) |
@@ -161,13 +172,13 @@
 | **Blackboat Internet** | Werkstudent:in KI-Enablement in Academy & Consulting | (MA für HH) Hamburg | Working student | 07&nbsp;Sep | [Apply](https://blackboat.jobs.personio.de/job/2785098) |
 | **FUTRUE** | Trainee Digital Transformation & AI | Gräfelfing/Munich (remote) | Graduate | 26&nbsp;Aug | [Apply](https://jobs.ashbyhq.com/futrue/d22812a7-c597-445d-b000-c1477193bb2d) |
 | **Bosch** | Masterarbeit Deep Learning auf multivariaten Zeitreihendaten im Motorradbereich | Renningen | Thesis | 26&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000145648679) |
-| **Statworx** | Werkstudent:in AI Support & Operations | Frankfurt am Main | Working student | 25&nbsp;Aug | [Apply](https://statworx.jobs.personio.de/job/2767043) |
-| **PHW-Gruppe** | Werkstudent Künstliche Intelligenz | Visbek-Rechterfeld | Working student | 25&nbsp;Aug | [Apply](https://karriere.phw-gruppe.de/o/werkstudent-kunstliche-intelligenz-mwd) |
 
 ## Security, cloud and IT
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **TRUSTEQ** | Cybersecurity & AI Intern / Working Student | München | Working student | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948796) |
+| **TRUSTEQ** | Cloud & Software Engineering Working Student | Köln | Working student | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948791) |
 | **SAP** | Working Student - SAP HANA Cloud Infrastructure | Berlin | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168239449) |
 | **SAP** | Working and Thesis Student: Platform Engineer - AI Foundation | Potsdam | Thesis | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167840319) |
 | **SAP** | Werk oder Abschlussstudent: Platform Engineer AI Foundation | Potsdam | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167845469) |
@@ -186,6 +197,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Redcare Pharmacy** | Werkstudent Digital Design | Cologne | Working student | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Redcare-Pharmacy/744000168690939) |
 | **Rocket Factory Augsburg** | Intern Avionics Test | Augsburg | Internship | 22&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5087221101) |
 | **ALTEN** | V.I.E Engineer Robotics | Stade | Graduate | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000167627049) |
 | **Bosch** | Internship IoT, Software & GenAI | München | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167179938) |
@@ -212,12 +224,12 @@
 | **Quantum-Systems** | Working Student Electronics Engineering | Gilching | Working student | 05&nbsp;Oct | [Apply](https://career.quantum-systems.com/o/working-student-electronics-engineering-mfd) |
 | **STARK** | Working Student – Hardware Engineering (UAS Propulsion & Power) | Germany | Working student | 02&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/skdse/jobs/4989459101) |
 | **Bosch** | Masterarbeit Experimentelle Untersuchung und Optimierung der akustischen Eigenschaften eines… | Renningen | Thesis | 28&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000152120930) |
-| **AUMOVIO** | Pflichtpraktikum - Automated Driving / ADAS Vehicle Integration / Radar- und Kamerasysteme | Villingen-Schwenningen | Internship | 25&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000145463874) |
 
 ## Product and UX
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Bosch** | Praktikum im Bereich User Experience - UX-Design oder User Research | Stuttgart | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168684249) |
 | **Bosch** | Pflichtpraktikum Produktmanagement und Digitalstrategie | München | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168496857) |
 | **Bosch** | Praktikum im internationalen Produktmanagement | Leinfelden-Echterdingen | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168520599) |
 | **Delivery Hero** | Intern, Product Operations (Vendor) | Berlin | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168219159) |
