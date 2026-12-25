@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Germany
 
-238 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
+237 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -162,7 +162,6 @@
 | **FIR e. V. an der RWTH Aachen** | Masterarbeit: Strategie mit KI – Status quo und Zukunftsbild | Aachen (remote) | Thesis | 30&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/FIREVAnDerRWTHAachen/744000152663339) |
 | **cbs Corporate Business Solutions** | Werkstudent - SAP Business Intelligence BI | Dortmund | Working student | 29&nbsp;Sep | [Apply](https://cbsconsulting.recruitee.com/o/werkstudent-sap-business-intelligence-bi-mwd) |
 | **1KOMMA5°** | Working Student Designer (Design System) – Heartbeat AI | Berlin | Working student | 21&nbsp;Sep | [Apply](https://1komma5grad.jobs.personio.de/job/2804894) |
-| **Smartvillage** | Werkstudent:in AI & Automation | München | Working student | 18&nbsp;Sep | [Apply](https://smartvillage.jobs.personio.de/job/2804041) |
 | **OMMAX** | Intern AI & Data Engineering | München | Internship | 16&nbsp;Sep | [Apply](https://ommax.jobs.personio.de/job/2800337) |
 | **Roland Berger** | GenAI Consulting Intern | Munich | Internship | 08&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/RolandBerger/744000148171009) |
 | **Roland Berger** | Consulting Intern AI & Data | Munich | Internship | 08&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/RolandBerger/744000148170417) |

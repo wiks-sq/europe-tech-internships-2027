@@ -1,6 +1,6 @@
 # Data, AI and machine learning: internships and graduate jobs in Europe
 
-343 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
+342 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
@@ -317,7 +317,6 @@
 | **Ekimetrics** | 2027 Summer Internship July to Dec (6 Months) - Data Science & Marketing Effectiveness, London | London, United Kingdom | Internship | 23&nbsp;Sep | [Apply](https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b) |
 | **1KOMMA5°** | Working Student Designer (Design System) – Heartbeat AI | Berlin, Germany | Working student | 21&nbsp;Sep | [Apply](https://1komma5grad.jobs.personio.de/job/2804894) |
 | **Nordeus** | Data Engineer Intern | Belgrade, Serbia | Internship | 18&nbsp;Sep | [Apply](http://www.nordeus.com/careers?gh_jid=8213095) |
-| **Smartvillage** | Werkstudent:in AI & Automation | München, Germany | Working student | 18&nbsp;Sep | [Apply](https://smartvillage.jobs.personio.de/job/2804041) |
 | **AI Builders** | Analyste IA générative et agentique - Stage | Paris, France | Internship | 17&nbsp;Sep | [Apply](https://apply.workable.com/j/6D6040BCD5) |
 | **Blenheim Chalcot** | Graduate Data Engineer | London, United Kingdom | Graduate | 16&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207802) |
 | **OMMAX** | Intern AI & Data Engineering | München, Germany | Internship | 16&nbsp;Sep | [Apply](https://ommax.jobs.personio.de/job/2800337) |

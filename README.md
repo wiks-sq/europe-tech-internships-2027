@@ -1,6 +1,6 @@
 # Europe Tech Internships and Graduate Jobs 2027
 
-**882 open roles at 323 companies in 28 countries.** Every link goes to the employer's own application page. Links are checked once a day and closed roles are removed.
+**881 open roles at 322 companies in 28 countries.** Every link goes to the employer's own application page. Links are checked once a day and closed roles are removed.
 
 Last refresh: **25 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](data/jobs.json) · [Report a wrong or closed role](https://github.com/wiks-sq/europe-tech-internships-2027/issues/new?template=wrong-role.yml)
 
@@ -11,7 +11,7 @@ Last refresh: **25 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](d
 | Country | Open roles | Internships | Graduate | Working student | Thesis, other |
 |:--|--:|--:|--:|--:|--:|
 | 🇫🇷&nbsp;[France](countries/france.md) | **310** | 300 | 5 | · | 5 |
-| 🇩🇪&nbsp;[Germany](countries/germany.md) | **238** | 89 | 18 | 108 | 23 |
+| 🇩🇪&nbsp;[Germany](countries/germany.md) | **237** | 89 | 18 | 107 | 23 |
 | 🇬🇧&nbsp;[United&nbsp;Kingdom](countries/united-kingdom.md) | **102** | 70 | 32 | · | · |
 | 🇳🇱&nbsp;[Netherlands](countries/netherlands.md) | **62** | 43 | 11 | 4 | 4 |
 | 🇪🇸&nbsp;[Spain](countries/spain.md) | **22** | 17 | 5 | · | · |
@@ -27,7 +27,7 @@ Also: 🇦🇹&nbsp;[Austria](countries/austria.md) 9 · 🇩🇰&nbsp;[Denmark]
 | Field | Open roles |
 |:--|--:|
 | [Software engineering](fields/software.md) | **269** |
-| [Data, AI and machine learning](fields/data-ai.md) | **343** |
+| [Data, AI and machine learning](fields/data-ai.md) | **342** |
 | [Security, cloud and IT](fields/security-infra.md) | **88** |
 | [Hardware, embedded and robotics](fields/hardware.md) | **83** |
 | [Product and UX](fields/product-design.md) | **88** |
