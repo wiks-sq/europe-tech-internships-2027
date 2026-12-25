@@ -1,9 +1,10 @@
 # Quant and trading tech: internships and graduate jobs in Europe
 
-10 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
+11 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Point72** | Quantitative Researcher Intern | London, United Kingdom | Internship | 24&nbsp;Dec | [Apply](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) |
 | **Scalable** | Internship Quantitative Trading (Market Making) | München, Germany | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ScalableGmbH/744000168493524) |
 | **Man Group** | 2027 Systematic Quant Researcher Internship (6-Month Off-Cycle) | London, United Kingdom | Internship | 17&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101) |
 | **Statkraft** | Internship as Quantitative Analyst in Intraday Trading | Düsseldorf, Germany | Internship | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Statkraft1/744000166292964) |

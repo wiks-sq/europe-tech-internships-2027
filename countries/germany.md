@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Germany
 
-243 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
+238 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -71,8 +71,6 @@
 | **ALL IN GROUP** | Werkstudent Softwareentwicklung Frontend | München | Working student | 31&nbsp;Aug | [Apply](https://jobs.myposter.de/o/werkstudent-softwareentwicklung-frontend-muenchen) |
 | **DCF Verlag** | Trainee Developer / Programmierer für KI-Agenten | Koblenz | Graduate | 28&nbsp;Aug | [Apply](https://karriere.dcfverlag.de/o/trainee-developer-programmierer-fur-ki-agenten-mwd-15) |
 | **SMAI Solutions** | Trainee im Bereich No-Code/Low-Code Automatisierung - Vollzeit | Neu-Ulm | Graduate | 28&nbsp;Aug | [Apply](https://karriere.stefanmueller.ai/o/trainee-im-bereich-no-codelow-code-automatisierung-vollzeit-mwd-8) |
-| **montamo** | Pflichtpraktikum Fullstack Engineer | Stuttgart | Internship | 26&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/MontamoGmbH/744000145761669) |
-| **Rocket Factory Augsburg** | Intern Redundant Flight Software Development | Augsburg | Internship | 26&nbsp;Aug | [Apply](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/4960401101) |
 | **Databricks** | Software Engineering Intern (2027 Start) - Berlin | Berlin | Internship | 2023-09-01 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002) |
 
 ## Data, AI and machine learning
@@ -100,7 +98,6 @@
 | **Bosch** | Abschlussarbeit Datengetriebene Modellierung zur Regelung von Wärmepumpen – Kombination… | Renningen | Thesis | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167856960) |
 | **SAP** | Working Student – AI Insights (PX Engineering) | Walldorf | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167840439) |
 | **Eurofins** | Working Student Data Management & International Project Support | Hamburg (remote) | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167918906) |
-| **Clera** | AI Engineering Intern | Munich | Internship | 17&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/Clera/8ac1ca93-b14d-4005-b7ae-a530a328a0b7) |
 | **SAP** | Werkstudent – Analytics & Insight Consulting (Data & AI) | St.Ingbert | Working student | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167679948) |
 | **Bosch** | Internship in GenAI Knowledge Assistant for Engineering | Wernau (Neckar) | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167685135) |
 | **Bosch** | Praktikum als GenAI-Wissensassistent\*in im Engineering | Wernau (Neckar) | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167686517) |
@@ -170,8 +167,6 @@
 | **Roland Berger** | GenAI Consulting Intern | Munich | Internship | 08&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/RolandBerger/744000148171009) |
 | **Roland Berger** | Consulting Intern AI & Data | Munich | Internship | 08&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/RolandBerger/744000148170417) |
 | **Blackboat Internet** | Werkstudent:in KI-Enablement in Academy & Consulting | (MA für HH) Hamburg | Working student | 07&nbsp;Sep | [Apply](https://blackboat.jobs.personio.de/job/2785098) |
-| **FUTRUE** | Trainee Digital Transformation & AI | Gräfelfing/Munich (remote) | Graduate | 26&nbsp;Aug | [Apply](https://jobs.ashbyhq.com/futrue/d22812a7-c597-445d-b000-c1477193bb2d) |
-| **Bosch** | Masterarbeit Deep Learning auf multivariaten Zeitreihendaten im Motorradbereich | Renningen | Thesis | 26&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000145648679) |
 
 ## Security, cloud and IT
 

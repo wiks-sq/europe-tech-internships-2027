@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Hungary
 
-9 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
+9 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 

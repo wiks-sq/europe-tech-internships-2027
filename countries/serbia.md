@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Serbia
 
-5 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
+6 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -12,6 +12,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Bosch** | Digital Projects & Analytics Intern | Beograd | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168893289) |
 | **Bosch** | Data Engineer Intern | Šimanovci | Internship | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164734959) |
 | **Nordeus** | Data Engineer Intern | Belgrade | Internship | 18&nbsp;Sep | [Apply](http://www.nordeus.com/careers?gh_jid=8213095) |
 

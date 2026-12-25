@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Spain
 
-23 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
+22 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -42,4 +42,3 @@
 | **Radisson Hotel Group** | Digital Product Development Trainee | Madrid | Graduate | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RHG/744000166698730) |
 | **Securitize** | Product Intern | Madrid | Internship | 19&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/securitize/jobs/4514629009) |
 | **Socialpoint** | Product Manager Intern | Barcelona | Internship | 09&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/spcareers/jobs/6210674004) |
-| **Zynga** | Product Manager Intern - Socialpoint | Barcelona | Internship | 09&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/zyngacareers/jobs/6221172004) |

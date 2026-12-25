@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Norway
 
-3 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
+3 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Data, AI and machine learning
 

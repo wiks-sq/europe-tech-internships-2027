@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Switzerland
 
-13 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
+13 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -24,8 +24,8 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **KastGroup** | System Engineer / IT Support / IT Security Support 80 bis 100% | Wallisellen | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KastGroupGmbH/744000168877389) |
 | **KastGroup** | Praktikum im Bereich Cyber Security 60% - 100% | Wallisellen | Internship | 19&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KastGroupGmbH/744000168000799) |
-| **KastGroup** | System Engineer / IT Support / IT Security Support 80 bis 100% | Wallisellen | Internship | 13&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/KastGroupGmbH/744000155234644) |
 
 ## Hardware, embedded and robotics
 

@@ -1,12 +1,6 @@
 # Tech internships and graduate jobs in Turkey
 
-5 open roles, checked 24 December 2026. Newest first. [← Back to the full list](../README.md)
-
-## Software engineering
-
-| Company | Role | Location | Type | Posted | Link |
-|:--|:--|:--|:--|:--|:--|
-| **DFDS Türkiye** | Android Developer Intern | Ataşehir | Internship | 08&nbsp;Dec | [Apply](https://dfdsturkey.teamtailor.com/jobs/8852666-android-developer-intern) |
+4 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Data, AI and machine learning
 
