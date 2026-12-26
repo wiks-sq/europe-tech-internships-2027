@@ -1,9 +1,10 @@
 # Data, AI and machine learning: internships and graduate jobs in Europe
 
-342 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
+342 open roles, checked 26 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Clera** | AI Engineering Intern | Munich, Germany | Internship | 25&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48) |
 | **Eurofins** | Stage - Ingénieur Chef de Projets en Intelligence Artificielle - Nantes (44) | Nantes, France | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000168896089) |
 | **Wavestone** | Comment créer de la valeur avec l'IA au sein du SI ? (Stage de fin d'études) | Paris, France | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000168898299) |
 | **Bosch** | Digital Projects & Analytics Intern | Beograd, Serbia | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168893289) |
@@ -195,7 +196,6 @@
 | **Safran.AI** | Stage - Data Analyst | Paris, France | Internship | 23&nbsp;Nov | [Apply](https://jobs.lever.co/safran-ai/c98cb767-d788-4278-b971-e5de8b8e0c0b) |
 | **Bosch** | Werkstudent Agentic AI & Microsoft Copilot Studio | Waltenhofen, Germany | Working student | 23&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163210699) |
 | **Eurofins** | Stage - Ingénieur Microbiologie & Intelligence Artificielle - Vénissieux (69) | Vénissieux, France | Internship | 23&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000163162820) |
-| **Upfront** | Stagiair MSc Computer Vision | Rotterdam, Netherlands | Internship | 21&nbsp;Nov | [Apply](https://upfront.recruitee.com/o/stagiair-msc-computer-vision) |
 | **Sopra Steria** | Stage - IA/Maitrise Technique Système - Défense et Sécurité - Le Plessis Robinson / Rungis | Le Plessis-Robinson, France | Internship | 20&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000162684729) |
 | **KI group** | Working Student – Data & AI | Cologne, Germany | Working student | 20&nbsp;Nov | [Apply](https://kigroup.recruitee.com/o/working-student-data-ai-mfd) |
 | **Theodo** | AI Engineer - Stage de fin d'études Paris - Theodo Data & AI | Paris, France | Internship | 20&nbsp;Nov | [Apply](https://jobs.lever.co/theodo/ea95e0c9-5760-4c3c-847c-79752fec198f) |

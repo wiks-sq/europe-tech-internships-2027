@@ -1,6 +1,6 @@
 # Software engineering: internships and graduate jobs in Europe
 
-269 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
+264 open roles, checked 26 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
@@ -130,7 +130,6 @@
 | **Addepar** | Software Engineering Intern - Summer 2027 | Edinburgh, United Kingdom | Internship | 10&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8927507002) |
 | **SQLI** | Software Testing & QA Internship | Diepenbeek, Belgium | Internship | 10&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000160904189) |
 | **ee technik** | Werkstudent SPS-Programmierung | Norderstedt, Germany | Working student | 10&nbsp;Nov | [Apply](https://karriere.eetechnik.de/o/werkstudent-mwd-sps-programmierung) |
-| **DEPT** | Intern Backend Developer | Amsterdam, Netherlands | Internship | 10&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/dept/jobs/8364817) |
 | **Sopra Steria** | Stage - Développeur(se) Java/Angular - Services Publics - Toulouse | Colomiers, France | Internship | 09&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000160611110) |
 | **OTTO FUCHS KG** | Werkstudent IT Workplace Services | Meinerzhagen, Germany | Working student | 09&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/OTTOFUCHSKG/744000160566794) |
 | **Sopra Steria** | Stage - Concepteur(trice) / Développeur(se) GMAO Maximo - Business Line Solutions et… | Colomiers, France | Internship | 09&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000160611298) |
@@ -248,10 +247,6 @@
 | **OCTO Technology** | Stage - Développeur·euse·x - Java & Compilation Native/N | Paris, France | Internship | 31&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/OCTOTechnology/744000146517369) |
 | **Stripe** | Software Engineer, New Grad | Bucharest, Romania +1 more | Graduate | 31&nbsp;Aug | [Apply](https://stripe.com/jobs/search?gh_jid=8130922) |
 | **DCF Verlag** | Trainee Developer / Programmierer für KI-Agenten | Koblenz, Germany | Graduate | 28&nbsp;Aug | [Apply](https://karriere.dcfverlag.de/o/trainee-developer-programmierer-fur-ki-agenten-mwd-15) |
-| **SMAI Solutions** | Trainee im Bereich No-Code/Low-Code Automatisierung - Vollzeit | Neu-Ulm, Germany | Graduate | 28&nbsp;Aug | [Apply](https://karriere.stefanmueller.ai/o/trainee-im-bereich-no-codelow-code-automatisierung-vollzeit-mwd-8) |
-| **Sopra Steria** | Stage Développeur.se C# - Services Financiers - Strasbourg | Strasbourg (remote), France | Internship | 27&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000145940698) |
-| **Sopra Steria** | Stage - Développeur(se) Java / Cobol - Services Financiers - Rodez | Rodez, France | Internship | 27&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000145927008) |
-| **Winamax** | STAGE Fullstack - Moteur d'agrégation de statistiques joueur | France | Internship | 27&nbsp;Aug | [Apply](https://jobs.lever.co/winamax/40626eb9-a640-43d8-8e59-5bb960a4f6ad) |
 | **Optiver** | Software Engineer Internship (2027 Start) | London, United Kingdom +1 more | Internship | 17&nbsp;Aug | [Apply](https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002) |
 | **DV Trading** | Software Engineer Intern - Summer 2027 (DV Commodities) | London, United Kingdom | Internship | 10&nbsp;Aug | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4719125005) |
 | **IMC Trading** | Graduate Software Engineer (2027) | Aarhus, Denmark | Graduate | 31&nbsp;Jul | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4667814101) |

@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in the Netherlands
 
-62 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
+59 open roles, checked 26 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -14,7 +14,6 @@
 | **Berenschot Groep** | Stagiair(e) Backend AI Developer | Utrecht | Internship | 20&nbsp;Nov | [Apply](https://berenschot.recruitee.com/o/stagiaire-backend-ai-developer) |
 | **Kader Group** | Stagiair IT E-learning | Zeist | Internship | 16&nbsp;Nov | [Apply](https://werkenbij.kader.nl/o/stagiair-it-e-learning) |
 | **SUPERP** | Trainee IT Security Consultant | De Meern | Graduate | 12&nbsp;Nov | [Apply](https://superp.recruitee.com/o/trainee-it-security-consultant) |
-| **DEPT** | Intern Backend Developer | Amsterdam | Internship | 10&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/dept/jobs/8364817) |
 | **Delta Electronics** | IT Intern | Hoofddorp | Internship | 05&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/DeltaElectronics/744000159827080) |
 | **Hunter Douglas** | IT Application Intern - February 2027 | Rotterdam | Internship | 02&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/talentprograms/jobs/8073875003) |
 | **Qbuzz** | Stage IT Service Desk | Utrecht | Internship | 02&nbsp;Nov | [Apply](https://werkenbijqbuzz.nl/o/stage-it-service-desk) |
@@ -44,7 +43,6 @@
 | **Metyis** | Data Engineering Intern | Amsterdam | Internship | 02&nbsp;Dec | [Apply](https://metyisag.recruitee.com/o/data-engineering-intern-3) |
 | **Metyis** | Data Science Intern | Amsterdam | Internship | 30&nbsp;Nov | [Apply](https://metyisag.recruitee.com/o/data-science-intern-2-3) |
 | **DEPT** | AI Engineer Traineeship | Netherlands | Graduate | 26&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/dept/jobs/8414501) |
-| **Upfront** | Stagiair MSc Computer Vision | Rotterdam | Internship | 21&nbsp;Nov | [Apply](https://upfront.recruitee.com/o/stagiair-msc-computer-vision) |
 | **AT Osborne** | Afstudeeropdracht van data naar betere projectbesluiten | Hilversum | Thesis | 19&nbsp;Nov | [Apply](https://atosborne.recruitee.com/o/afstudeeropdracht-van-data-naar-betere-projectbesluiten) |
 | **Metyis** | Business Intelligence Intern | Amsterdam | Internship | 19&nbsp;Nov | [Apply](https://metyisag.recruitee.com/o/data-visualization-intern-2) |
 | **AT Osborne** | Afstudeeropdracht AI in het openbaar bestuur | Hilversum | Thesis | 19&nbsp;Nov | [Apply](https://atosborne.recruitee.com/o/afstudeeropdracht-ai-in-het-openbaar-bestuur-1) |
@@ -62,7 +60,6 @@
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **KPN** | ICT stagiair(e) bij KPN Onsite Servicedesk in Diemen | Diemen | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KPN/744000168719930) |
-| **ON2IT** | Traineeship Cybersecurity | Zaltbommel | Graduate | 10&nbsp;Sep | [Apply](https://on2it.recruitee.com/o/04-traineeship-cybersecurity) |
 
 ## Hardware, embedded and robotics
 

@@ -1,6 +1,6 @@
 # Quant and trading tech: internships and graduate jobs in Europe
 
-11 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
+11 open roles, checked 26 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|

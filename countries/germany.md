@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Germany
 
-237 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
+237 open roles, checked 26 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -70,13 +70,13 @@
 | **Welectron** | Werkstudent:in Fullstack Developer - ERP & Prozessautomatisierung | Karlsruhe | Working student | 15&nbsp;Sep | [Apply](https://welectron.jobs.personio.de/job/2798250) |
 | **ALL IN GROUP** | Werkstudent Softwareentwicklung Frontend | München | Working student | 31&nbsp;Aug | [Apply](https://jobs.myposter.de/o/werkstudent-softwareentwicklung-frontend-muenchen) |
 | **DCF Verlag** | Trainee Developer / Programmierer für KI-Agenten | Koblenz | Graduate | 28&nbsp;Aug | [Apply](https://karriere.dcfverlag.de/o/trainee-developer-programmierer-fur-ki-agenten-mwd-15) |
-| **SMAI Solutions** | Trainee im Bereich No-Code/Low-Code Automatisierung - Vollzeit | Neu-Ulm | Graduate | 28&nbsp;Aug | [Apply](https://karriere.stefanmueller.ai/o/trainee-im-bereich-no-codelow-code-automatisierung-vollzeit-mwd-8) |
 | **Databricks** | Software Engineering Intern (2027 Start) - Berlin | Berlin | Internship | 2023-09-01 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002) |
 
 ## Data, AI and machine learning
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Clera** | AI Engineering Intern | Munich | Internship | 25&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48) |
 | **elunic** | Werkstudent:in AI Tech Consultant | München | Working student | 23&nbsp;Dec | [Apply](https://jobs.elunic.com/jobs/8940557-werkstudent-in-ai-tech-consultant-m-w-d) |
 | **TRUSTEQ** | Masterarbeit AI - Agent Harness Frameworks | München | Thesis | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948809) |
 | **Bosch** | Praktikum - Datenerfassung | Bamberg | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168689008) |

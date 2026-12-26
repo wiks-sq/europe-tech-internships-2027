@@ -1,8 +1,8 @@
 # Europe Tech Internships and Graduate Jobs 2027
 
-**881 open roles at 322 companies in 28 countries.** Every link goes to the employer's own application page. Links are checked once a day and closed roles are removed.
+**876 open roles at 321 companies in 28 countries.** Every link goes to the employer's own application page. Links are checked once a day and closed roles are removed.
 
-Last refresh: **25 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](data/jobs.json) · [Report a wrong or closed role](https://github.com/wiks-sq/europe-tech-internships-2027/issues/new?template=wrong-role.yml)
+Last refresh: **26 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](data/jobs.json) · [Report a wrong or closed role](https://github.com/wiks-sq/europe-tech-internships-2027/issues/new?template=wrong-role.yml)
 
 **Jump to:** [By country](#by-country) · [By field](#by-field) · [Newest roles](#newest-roles) · [What is covered](#what-is-covered-and-what-is-not)
 
@@ -10,11 +10,11 @@ Last refresh: **25 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](d
 
 | Country | Open roles | Internships | Graduate | Working student | Thesis, other |
 |:--|--:|--:|--:|--:|--:|
-| 🇫🇷&nbsp;[France](countries/france.md) | **310** | 300 | 5 | · | 5 |
-| 🇩🇪&nbsp;[Germany](countries/germany.md) | **237** | 89 | 18 | 107 | 23 |
+| 🇫🇷&nbsp;[France](countries/france.md) | **307** | 297 | 5 | · | 5 |
+| 🇩🇪&nbsp;[Germany](countries/germany.md) | **237** | 90 | 17 | 107 | 23 |
 | 🇬🇧&nbsp;[United&nbsp;Kingdom](countries/united-kingdom.md) | **102** | 70 | 32 | · | · |
-| 🇳🇱&nbsp;[Netherlands](countries/netherlands.md) | **62** | 43 | 11 | 4 | 4 |
-| 🇪🇸&nbsp;[Spain](countries/spain.md) | **22** | 17 | 5 | · | · |
+| 🇳🇱&nbsp;[Netherlands](countries/netherlands.md) | **59** | 41 | 10 | 4 | 4 |
+| 🇪🇸&nbsp;[Spain](countries/spain.md) | **23** | 18 | 5 | · | · |
 | 🇵🇱&nbsp;[Poland](countries/poland.md) | **15** | 9 | 6 | · | · |
 | 🇵🇹&nbsp;[Portugal](countries/portugal.md) | **13** | 13 | · | · | · |
 | 🇨🇭&nbsp;[Switzerland](countries/switzerland.md) | **13** | 13 | · | · | · |
@@ -26,11 +26,11 @@ Also: 🇦🇹&nbsp;[Austria](countries/austria.md) 9 · 🇩🇰&nbsp;[Denmark]
 
 | Field | Open roles |
 |:--|--:|
-| [Software engineering](fields/software.md) | **269** |
+| [Software engineering](fields/software.md) | **264** |
 | [Data, AI and machine learning](fields/data-ai.md) | **342** |
-| [Security, cloud and IT](fields/security-infra.md) | **88** |
+| [Security, cloud and IT](fields/security-infra.md) | **87** |
 | [Hardware, embedded and robotics](fields/hardware.md) | **83** |
-| [Product and UX](fields/product-design.md) | **88** |
+| [Product and UX](fields/product-design.md) | **89** |
 | [Quant and trading tech](fields/quant.md) | **11** |
 | [Everything with an English title](fields/english-titles.md) | **418** |
 
@@ -40,6 +40,7 @@ The 100 most recently posted roles with an English title, at most three per comp
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Clera** | AI Engineering Intern | Munich, Germany | Internship | 25&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48) |
 | **KastGroup** | System Engineer / IT Support / IT Security Support 80 bis 100% | Wallisellen, Switzerland | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KastGroupGmbH/744000168877389) |
 | **Bosch** | Digital Projects & Analytics Intern | Beograd, Serbia | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168893289) |
 | **Point72** | Quantitative Researcher Intern | London, United Kingdom | Internship | 24&nbsp;Dec | [Apply](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) |
@@ -139,13 +140,12 @@ The 100 most recently posted roles with an English title, at most three per comp
 | **Cordes Consulting** | Trainee No-Code / Low-Code Automatisierungsexperte – Vollzeit (Zapier, Make.com, n8n… | Hamburg, Germany | Graduate | 10&nbsp;Dec | [Apply](https://karriere.cordes-consulting.de/o/trainee-no-code-low-code-automatisierungsexperte-mwd-vollzeit-zapier-makecom-n8n-airtable-etc-16) |
 | **IONOS** | Working Student 1st & 2nd Level IT Support | Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5074414101) |
 | **DeepHealth** | Product Manager Intern X-Ray | Paris, France | Internship | 09&nbsp;Dec | [Apply](https://deephealth.recruitee.com/o/product-manager-intern-x-ray) |
-| **ALTEN** | V.I.E. Mechatronics AIT | Friedrichshafen, Germany | Graduate | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000166137764) |
 
 See all [418 roles with an English title](fields/english-titles.md), or pick a [country](#by-country).
 
 ## What is covered, and what is not
 
-The list is built every morning from about 193,000 open jobs on 8,039 public company job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Personio, Recruitee, Teamtailor and Workable).
+The list is built every morning from about 191,000 open jobs on 7,941 public company job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Personio, Recruitee, Teamtailor and Workable).
 
 - **Included:** internships, working student jobs, thesis projects, new grad and graduate or trainee programmes, and French *alternance*, in software, data and AI, security and IT, hardware, product and UX, and quant.
 - **Left out:** senior jobs, ordinary "junior" jobs (many ask for experience), titles that say unpaid or volunteer, talent pools, school-leaver apprenticeships, titles that name only earlier years, and ads older than 120 days unless the title says 2027.

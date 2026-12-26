@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in France
 
-310 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
+307 open roles, checked 26 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -95,9 +95,6 @@
 | **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo Retail | Paris | Internship | 01&nbsp;Sep | [Apply](https://jobs.lever.co/theodo/4241268b-cf40-490f-bbce-1739ea316b8f) |
 | **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo | Paris | Internship | 01&nbsp;Sep | [Apply](https://jobs.lever.co/theodo/1ac86dcc-0d9f-4550-aff1-8d66f087312d) |
 | **OCTO Technology** | Stage - Développeur·euse·x - Java & Compilation Native/N | Paris | Internship | 31&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/OCTOTechnology/744000146517369) |
-| **Sopra Steria** | Stage Développeur.se C# - Services Financiers - Strasbourg | Strasbourg (remote) | Internship | 27&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000145940698) |
-| **Sopra Steria** | Stage - Développeur(se) Java / Cobol - Services Financiers - Rodez | Rodez | Internship | 27&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000145927008) |
-| **Winamax** | STAGE Fullstack - Moteur d'agrégation de statistiques joueur | France | Internship | 27&nbsp;Aug | [Apply](https://jobs.lever.co/winamax/40626eb9-a640-43d8-8e59-5bb960a4f6ad) |
 
 ## Data, AI and machine learning
 

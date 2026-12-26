@@ -1,6 +1,6 @@
 # Security, cloud and IT: internships and graduate jobs in Europe
 
-88 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
+87 open roles, checked 26 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
@@ -87,7 +87,6 @@
 | **DV Trading** | Security Engineer Intern - Summer 2027 | London, United Kingdom | Internship | 22&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4736603005) |
 | **Wavestone** | Consultant.e.s en Cybersécurité – Nantes - Stage de fin d'études | Nantes, France | Internship | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000148988599) |
 | **TTP** | Graduate Consultant - Cyber / AI - 2027 | Melbourn, United Kingdom | Graduate | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/TTP1/744000149036450) |
-| **ON2IT** | Traineeship Cybersecurity | Zaltbommel, Netherlands | Graduate | 10&nbsp;Sep | [Apply](https://on2it.recruitee.com/o/04-traineeship-cybersecurity) |
 | **Qube Research & Technologies** | 2027 – Internship, Infrastructure Engineer | London, United Kingdom | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773447002) |
 | **Qube Research & Technologies** | 2027 Internship – Security Engineer | London, United Kingdom | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002) |
 | **Wavestone** | Stage - Consultant·e Cybersécurité & Confiance Numérique | Puteaux, France | Internship | 03&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000147239559) |

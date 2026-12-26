@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Latvia
 
-2 open roles, checked 25 December 2026. Newest first. [← Back to the full list](../README.md)
+2 open roles, checked 26 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Security, cloud and IT
 
