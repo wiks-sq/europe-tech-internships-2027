@@ -1,11 +1,13 @@
 # Tech internships and graduate jobs in the United Kingdom
 
-102 open roles, checked 26 December 2026. Newest first. [← Back to the full list](../README.md)
+104 open roles, checked 27 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Ciena** | Software Engineering Internship (Summer 2027) | United Kingdom | Internship | 22&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineering-Internship--Summer-2027-_R032286) |
+| **Ciena** | Software Engineer - New Grad (UK) | United Kingdom | Graduate | 18&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineer---New-Grad--UK-_R032270) |
 | **Take-Two Interactive** | ERP Systems Analyst Intern | London | Internship | 17&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494555) |
 | **Woven by Toyota** | Software Engineer, Data Search (Internship) | London | Internship | 07&nbsp;Dec | [Apply](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587) |
 | **Acturis** | Graduate Integration Developer, Birmingham | Birmingham | Graduate | 01&nbsp;Dec | [Apply](https://careers.acturis.com/o/graduate-integration-developer-birmingham) |

@@ -1,6 +1,6 @@
 # Security, cloud and IT: internships and graduate jobs in Europe
 
-87 open roles, checked 26 December 2026. Newest first. [← Back to the full list](../README.md)
+89 open roles, checked 27 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
@@ -32,6 +32,7 @@
 | **Wavestone** | Évolution des infrastructures réseau: quels enjeux pour les organisations ? (Stage de fin… | Paris, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167372573) |
 | **Wavestone** | Comment moderniser les infrastructures cloud face aux défis technologiques et… | Paris, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167373774) |
 | **GALVANY** | Werkstudent Cloud Monitoring | Berlin, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/galvany/3489ec4b-f6f7-40f1-a579-671650e06804) |
+| **Ciena** | EMEA Network Engineer - New Grad | Several cities, Poland | Graduate | 12&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Remote-Poland/EMEA-Network-Engineer---New-Grad_R032021) |
 | **Netcompany** | Student Assistant, Netcompany Service Desk | Copenhagen, Denmark | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166607335) |
 | **ADVENS** | STAGE PFE 2027 - Consultant Cybersécurité - GRC - Lille | Lille, France | Internship | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ADVENS/744000166631639) |
 | **Netcompany** | Student Assistant, Netcompany IT Security | Copenhagen, Denmark | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166600144) |
@@ -87,6 +88,7 @@
 | **DV Trading** | Security Engineer Intern - Summer 2027 | London, United Kingdom | Internship | 22&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4736603005) |
 | **Wavestone** | Consultant.e.s en Cybersécurité – Nantes - Stage de fin d'études | Nantes, France | Internship | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000148988599) |
 | **TTP** | Graduate Consultant - Cyber / AI - 2027 | Melbourn, United Kingdom | Graduate | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/TTP1/744000149036450) |
+| **ON2IT** | Traineeship Cybersecurity | Zaltbommel, Netherlands | Graduate | 10&nbsp;Sep | [Apply](https://on2it.recruitee.com/o/04-traineeship-cybersecurity) |
 | **Qube Research & Technologies** | 2027 – Internship, Infrastructure Engineer | London, United Kingdom | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773447002) |
 | **Qube Research & Technologies** | 2027 Internship – Security Engineer | London, United Kingdom | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002) |
 | **Wavestone** | Stage - Consultant·e Cybersécurité & Confiance Numérique | Puteaux, France | Internship | 03&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000147239559) |

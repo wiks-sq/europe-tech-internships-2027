@@ -1,6 +1,6 @@
 # Data, AI and machine learning: internships and graduate jobs in Europe
 
-342 open roles, checked 26 December 2026. Newest first. [← Back to the full list](../README.md)
+340 open roles, checked 27 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
@@ -196,6 +196,7 @@
 | **Safran.AI** | Stage - Data Analyst | Paris, France | Internship | 23&nbsp;Nov | [Apply](https://jobs.lever.co/safran-ai/c98cb767-d788-4278-b971-e5de8b8e0c0b) |
 | **Bosch** | Werkstudent Agentic AI & Microsoft Copilot Studio | Waltenhofen, Germany | Working student | 23&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163210699) |
 | **Eurofins** | Stage - Ingénieur Microbiologie & Intelligence Artificielle - Vénissieux (69) | Vénissieux, France | Internship | 23&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000163162820) |
+| **Upfront** | Stagiair MSc Computer Vision | Rotterdam, Netherlands | Internship | 21&nbsp;Nov | [Apply](https://upfront.recruitee.com/o/stagiair-msc-computer-vision) |
 | **Sopra Steria** | Stage - IA/Maitrise Technique Système - Défense et Sécurité - Le Plessis Robinson / Rungis | Le Plessis-Robinson, France | Internship | 20&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000162684729) |
 | **KI group** | Working Student – Data & AI | Cologne, Germany | Working student | 20&nbsp;Nov | [Apply](https://kigroup.recruitee.com/o/working-student-data-ai-mfd) |
 | **Theodo** | AI Engineer - Stage de fin d'études Paris - Theodo Data & AI | Paris, France | Internship | 20&nbsp;Nov | [Apply](https://jobs.lever.co/theodo/ea95e0c9-5760-4c3c-847c-79752fec198f) |
@@ -209,7 +210,6 @@
 | **Lautsprecher Teufel** | Pflichtpraktikant Data & Reporting | Berlin, Germany | Internship | 18&nbsp;Nov | [Apply](https://lautsprecherteufel.jobs.personio.de/job/2895204) |
 | **BOCCARD** | Stage - Développement d'Outils Data & Indicateurs HSE | Villeurbanne, France | Internship | 17&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BOCCARD/744000162043400) |
 | **RENEWA** | Praktikum Data Management | RENEWA - Hamburg, Germany | Internship | 17&nbsp;Nov | [Apply](https://renewa.jobs.personio.de/job/2892431) |
-| **Conclusion Services** | IT afstudeerstage data in de zorg | Amsterdam, Netherlands | Thesis | 17&nbsp;Nov | [Apply](https://conclusion.recruitee.com/o/it-afstudeerstage-data-in-de-zorg) |
 | **Theras** | Business Intelligence Intern - Stage | Milano, Italy | Internship | 17&nbsp;Nov | [Apply](https://theras.recruitee.com/o/business-intelligence-intern-stage) |
 | **Bosch** | Working student Deep Learning & Data Science | Cluj-Napoca, Romania | Working student | 13&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161437030) |
 | **Adjoe** | Working Student - Data Science | Hamburg (remote), Germany | Working student | 13&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/adjoe/2fefdfde-0c43-4c56-b572-4775aba10257) |
@@ -297,7 +297,6 @@
 | **Wavestone** | AI Analytics & Data Visualization - Stage de fin d'études | Puteaux, France | Internship | 07&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000154094559) |
 | **AVISIA** | Stage de fin d'études - Consultant Data & IA - Régions | Nantes, France | Internship | 06&nbsp;Oct | [Apply](https://avisia.recruitee.com/o/stage-de-fin-detudes-consultant-data-ia-hf-regions) |
 | **Artefact** | R&D Intern - Fairness in Deep Learning - Paris | Paris, France | Internship | 06&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8870460002) |
-| **Exponential Security Labs** | Research Intern - AI Security | Tübingen (remote), Germany | Internship | 05&nbsp;Oct | [Apply](https://jobs.ashbyhq.com/exponential/8e3653a1-c168-4926-ac21-9f2c6e2d7074) |
 | **Pinterest** | Machine Learning Intern 2027 (Dublin) | Dublin, Ireland | Internship | 05&nbsp;Oct | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8244922) |
 | **Wavestone** | Business Analytics, Data Visualization & BI - Stage de fin d'étude | Paris, France | Internship | 05&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000153550645) |
 | **Wavestone** | Data Gouvernance & Data Management - Stage de fin d'étude | Paris (remote), France | Internship | 05&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000153551869) |
@@ -334,7 +333,6 @@
 | **Blackboat Internet** | Werkstudent:in KI-Enablement in Academy & Consulting | (MA für HH) Hamburg, Germany | Working student | 07&nbsp;Sep | [Apply](https://blackboat.jobs.personio.de/job/2785098) |
 | **Artefact** | Stage Data Consultant - Paris | Paris, France | Internship | 07&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8785410002) |
 | **École M** | Stage Ingénieur IA & Automatisation | Paris, France | Internship | 31&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/ecolem/744000146493192) |
-| **Lesaffre** | Data Analyst Internship - 6 Months | Marcq-en-Barœul, France | Internship | 28&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/Lesaffre/744000146177729) |
 | **IMC Trading** | Deep Learning Research Intern - Summer 2027 - Amsterdam | Amsterdam, Netherlands | Internship | 06&nbsp;Jul | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4912874101) |
 | **HSO Group** | Trainee Consultant Microsoft CE & AI (maart 2027 Program) | Veenendaal, Netherlands | Graduate | 2025-12-16 | [Apply](https://job-boards.eu.greenhouse.io/hsogroupbv/jobs/4736524101) |
 | **Cambridge Consultants** | PhD AI Internship - 6 or 12 months (2026 or 2027 start) | United Kingdom | Internship | 2025-11-27 | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4700351101) |

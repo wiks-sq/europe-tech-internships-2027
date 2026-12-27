@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in the Netherlands
 
-59 open roles, checked 26 December 2026. Newest first. [← Back to the full list](../README.md)
+60 open roles, checked 27 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -43,10 +43,10 @@
 | **Metyis** | Data Engineering Intern | Amsterdam | Internship | 02&nbsp;Dec | [Apply](https://metyisag.recruitee.com/o/data-engineering-intern-3) |
 | **Metyis** | Data Science Intern | Amsterdam | Internship | 30&nbsp;Nov | [Apply](https://metyisag.recruitee.com/o/data-science-intern-2-3) |
 | **DEPT** | AI Engineer Traineeship | Netherlands | Graduate | 26&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/dept/jobs/8414501) |
+| **Upfront** | Stagiair MSc Computer Vision | Rotterdam | Internship | 21&nbsp;Nov | [Apply](https://upfront.recruitee.com/o/stagiair-msc-computer-vision) |
 | **AT Osborne** | Afstudeeropdracht van data naar betere projectbesluiten | Hilversum | Thesis | 19&nbsp;Nov | [Apply](https://atosborne.recruitee.com/o/afstudeeropdracht-van-data-naar-betere-projectbesluiten) |
 | **Metyis** | Business Intelligence Intern | Amsterdam | Internship | 19&nbsp;Nov | [Apply](https://metyisag.recruitee.com/o/data-visualization-intern-2) |
 | **AT Osborne** | Afstudeeropdracht AI in het openbaar bestuur | Hilversum | Thesis | 19&nbsp;Nov | [Apply](https://atosborne.recruitee.com/o/afstudeeropdracht-ai-in-het-openbaar-bestuur-1) |
-| **Conclusion Services** | IT afstudeerstage data in de zorg | Amsterdam | Thesis | 17&nbsp;Nov | [Apply](https://conclusion.recruitee.com/o/it-afstudeerstage-data-in-de-zorg) |
 | **Ennatuurlijk** | Stage Operationeel Datamanagement | Eindhoven | Internship | 04&nbsp;Nov | [Apply](https://ennatuurlijkbv.recruitee.com/o/stage-operationeel-datamanagement) |
 | **Hunter Douglas** | Data Engineering Intern - February 2027 | Rotterdam | Internship | 02&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/talentprograms/jobs/8160267003) |
 | **Breinstein detachering** | Traineeship Data Analytics & AI (hbo) | Amsterdam | Graduate | 26&nbsp;Oct | [Apply](https://breinstein.recruitee.com/o/traineeship-data-analytics-ai-hbo) |
@@ -60,6 +60,7 @@
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **KPN** | ICT stagiair(e) bij KPN Onsite Servicedesk in Diemen | Diemen | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KPN/744000168719930) |
+| **ON2IT** | Traineeship Cybersecurity | Zaltbommel | Graduate | 10&nbsp;Sep | [Apply](https://on2it.recruitee.com/o/04-traineeship-cybersecurity) |
 
 ## Hardware, embedded and robotics
 

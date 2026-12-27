@@ -1,8 +1,8 @@
 # Europe Tech Internships and Graduate Jobs 2027
 
-**876 open roles at 321 companies in 28 countries.** Every link goes to the employer's own application page. Links are checked once a day and closed roles are removed.
+**877 open roles at 320 companies in 28 countries.** Every link goes to the employer's own application page. Links are checked once a day and closed roles are removed.
 
-Last refresh: **26 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](data/jobs.json) · [Report a wrong or closed role](https://github.com/wiks-sq/europe-tech-internships-2027/issues/new?template=wrong-role.yml)
+Last refresh: **27 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](data/jobs.json) · [Report a wrong or closed role](https://github.com/wiks-sq/europe-tech-internships-2027/issues/new?template=wrong-role.yml)
 
 **Jump to:** [By country](#by-country) · [By field](#by-field) · [Newest roles](#newest-roles) · [What is covered](#what-is-covered-and-what-is-not)
 
@@ -10,12 +10,12 @@ Last refresh: **26 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](d
 
 | Country | Open roles | Internships | Graduate | Working student | Thesis, other |
 |:--|--:|--:|--:|--:|--:|
-| 🇫🇷&nbsp;[France](countries/france.md) | **307** | 297 | 5 | · | 5 |
-| 🇩🇪&nbsp;[Germany](countries/germany.md) | **237** | 90 | 17 | 107 | 23 |
-| 🇬🇧&nbsp;[United&nbsp;Kingdom](countries/united-kingdom.md) | **102** | 70 | 32 | · | · |
-| 🇳🇱&nbsp;[Netherlands](countries/netherlands.md) | **59** | 41 | 10 | 4 | 4 |
+| 🇫🇷&nbsp;[France](countries/france.md) | **306** | 296 | 5 | · | 5 |
+| 🇩🇪&nbsp;[Germany](countries/germany.md) | **235** | 89 | 16 | 107 | 23 |
+| 🇬🇧&nbsp;[United&nbsp;Kingdom](countries/united-kingdom.md) | **104** | 71 | 33 | · | · |
+| 🇳🇱&nbsp;[Netherlands](countries/netherlands.md) | **60** | 42 | 11 | 4 | 3 |
 | 🇪🇸&nbsp;[Spain](countries/spain.md) | **23** | 18 | 5 | · | · |
-| 🇵🇱&nbsp;[Poland](countries/poland.md) | **15** | 9 | 6 | · | · |
+| 🇵🇱&nbsp;[Poland](countries/poland.md) | **16** | 9 | 7 | · | · |
 | 🇵🇹&nbsp;[Portugal](countries/portugal.md) | **13** | 13 | · | · | · |
 | 🇨🇭&nbsp;[Switzerland](countries/switzerland.md) | **13** | 13 | · | · | · |
 | 🇧🇪&nbsp;[Belgium](countries/belgium.md) | **11** | 8 | 2 | · | 1 |
@@ -26,13 +26,13 @@ Also: 🇦🇹&nbsp;[Austria](countries/austria.md) 9 · 🇩🇰&nbsp;[Denmark]
 
 | Field | Open roles |
 |:--|--:|
-| [Software engineering](fields/software.md) | **264** |
-| [Data, AI and machine learning](fields/data-ai.md) | **342** |
-| [Security, cloud and IT](fields/security-infra.md) | **87** |
+| [Software engineering](fields/software.md) | **265** |
+| [Data, AI and machine learning](fields/data-ai.md) | **340** |
+| [Security, cloud and IT](fields/security-infra.md) | **89** |
 | [Hardware, embedded and robotics](fields/hardware.md) | **83** |
 | [Product and UX](fields/product-design.md) | **89** |
 | [Quant and trading tech](fields/quant.md) | **11** |
-| [Everything with an English title](fields/english-titles.md) | **418** |
+| [Everything with an English title](fields/english-titles.md) | **420** |
 
 ## Newest roles
 
@@ -58,6 +58,7 @@ The 100 most recently posted roles with an English title, at most three per comp
 | **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Madrid, Spain | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168499159) |
 | **Arista Networks** | Software Engineer Graduate 2026/2027 | Dublin, Ireland | Graduate | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/AristaNetworks/744000168502639) |
 | **ING** | Internship - Generative AI Product Testing | Amsterdam, Netherlands | Internship | 22&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Generative-AI-Product-Testing_REQ-10126496) |
+| **Ciena** | Software Engineering Internship (Summer 2027) | United Kingdom | Internship | 22&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineering-Internship--Summer-2027-_R032286) |
 | **Scalable** | Internship Quantitative Trading (Market Making) | München, Germany | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ScalableGmbH/744000168493524) |
 | **Rocket Factory Augsburg** | Intern Avionics Test | Augsburg, Germany | Internship | 22&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5087221101) |
 | **Flagright.Com** | Product Operations Intern | London (remote), United Kingdom | Internship | 22&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/flagright.com/b372f2b5-71d1-462f-a63e-f54ab9992d37) |
@@ -77,6 +78,7 @@ The 100 most recently posted roles with an English title, at most three per comp
 | **Sungrow** | IT Application & Data Support Intern - Germany | Munich, Germany | Internship | 21&nbsp;Dec | [Apply](https://sungrow-emea.jobs.personio.de/job/2946225) |
 | **Statkraft** | Summer Internship 2027 – AI-Based Fault Detection in Wind Turbines | Oslo, Norway | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Statkraft1/744000168175689) |
 | **Lonza** | Intern Data Management and Process Monitoring 80-100% | Visp, Switzerland | Internship | 19&nbsp;Dec | [Apply](https://lonza.wd3.myworkdayjobs.com/Lonza_Careers/job/CH---Visp/Intern-Data-Management-and-Process-Monitoring-80-100-_R81661) |
+| **Ciena** | Software Engineer - New Grad (UK) | United Kingdom | Graduate | 18&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineer---New-Grad--UK-_R032270) |
 | **Fichorga** | Alternant UX/UI Designer | Noyelles-lès-Seclin, France | Apprenticeship | 18&nbsp;Dec | [Apply](https://fichorga.teamtailor.com/jobs/8913289-alternant-ux-ui-designer-h-f) |
 | **Native Design** | UX/UI Designer (Graduate) | London, United Kingdom | Graduate | 18&nbsp;Dec | [Apply](https://native-design.jobs.personio.de/job/2943500) |
 | **SAP** | Working and Thesis Student: Platform Engineer - AI Foundation | Potsdam, Germany | Thesis | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167840319) |
@@ -125,6 +127,7 @@ The 100 most recently posted roles with an English title, at most three per comp
 | **Sia** | Final year internship - Data Scientist & AI Consultant | Paris, France | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000166888951) |
 | **Agile Robots** | Working Student Robot Software Integration & Testing | Munich, Germany | Working student | 14&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/5078336101) |
 | **FINN** | Support Operations Intern – Automation & AI | Munich, Germany | Internship | 14&nbsp;Dec | [Apply](https://jobs.lever.co/finn/9f3e734b-b15b-441a-a2d8-5352fbb7a47e) |
+| **Ciena** | EMEA Network Engineer - New Grad | Several cities, Poland | Graduate | 12&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Remote-Poland/EMEA-Network-Engineer---New-Grad_R032021) |
 | **Harmattan AI** | Computer Vision Intern - Monocular Depth Estimation | Paris, France | Internship | 11&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/harmattan-ai/db6b2596-66a5-4dff-b006-37fa3e79b284) |
 | **Netcompany** | Student Assistant, Netcompany Service Desk | Copenhagen, Denmark | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166607335) |
 | **Cambridge Consultants** | RF Engineering Internship – Defence & Security - 12 months (2027 start) | United Kingdom | Internship | 11&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/5031101101) |
@@ -137,19 +140,16 @@ The 100 most recently posted roles with an English title, at most three per comp
 | **Wavestone** | Internship Wavestone Luxembourg - Cybersecurity & Artificial Intelligence Consulting | Leideleng, Luxembourg | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000166418879) |
 | **Lely** | Internship: Develop an End-to-End Test Automation Framework for the Lely Astronaut | Maassluis, Netherlands | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Lely1/744000166505800) |
 | **EPI-USE** | IT Trainee: SAP Cloud & AI | EPI-USE Labs GmbH, Czechia | Graduate | 10&nbsp;Dec | [Apply](https://epi-use.jobs.personio.de/job/2929230) |
-| **Cordes Consulting** | Trainee No-Code / Low-Code Automatisierungsexperte – Vollzeit (Zapier, Make.com, n8n… | Hamburg, Germany | Graduate | 10&nbsp;Dec | [Apply](https://karriere.cordes-consulting.de/o/trainee-no-code-low-code-automatisierungsexperte-mwd-vollzeit-zapier-makecom-n8n-airtable-etc-16) |
-| **IONOS** | Working Student 1st & 2nd Level IT Support | Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5074414101) |
-| **DeepHealth** | Product Manager Intern X-Ray | Paris, France | Internship | 09&nbsp;Dec | [Apply](https://deephealth.recruitee.com/o/product-manager-intern-x-ray) |
 
-See all [418 roles with an English title](fields/english-titles.md), or pick a [country](#by-country).
+See all [420 roles with an English title](fields/english-titles.md), or pick a [country](#by-country).
 
 ## What is covered, and what is not
 
-The list is built every morning from about 191,000 open jobs on 7,941 public company job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Personio, Recruitee, Teamtailor and Workable).
+The list is built every morning from about 192,000 open jobs on 8,016 public company job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Personio, Recruitee, Teamtailor and Workable).
 
 - **Included:** internships, working student jobs, thesis projects, new grad and graduate or trainee programmes, and French *alternance*, in software, data and AI, security and IT, hardware, product and UX, and quant.
 - **Left out:** senior jobs, ordinary "junior" jobs (many ask for experience), titles that say unpaid or volunteer, talent pools, school-leaver apprenticeships, titles that name only earlier years, and ads older than 120 days unless the title says 2027.
-- **Start dates:** 122 titles name 2027. The rest are open now but do not state a year in the title, so check the ad.
+- **Start dates:** 123 titles name 2027. The rest are open now but do not state a year in the title, so check the ad.
 - **Missing:** companies that run their own career site, such as Google, Apple, Amazon and Meta. Coverage is strongest in France, Germany, the UK and the Netherlands.
 - **Mistakes:** roles are sorted by a [title filter](filter/classify.py), not by hand. If one is wrong, [open an issue](https://github.com/wiks-sq/europe-tech-internships-2027/issues/new?template=wrong-role.yml).
 

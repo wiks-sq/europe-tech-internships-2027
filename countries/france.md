@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in France
 
-307 open roles, checked 26 December 2026. Newest first. [← Back to the full list](../README.md)
+306 open roles, checked 27 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -240,7 +240,6 @@
 | **Artefact** | Data Scientist Intern - Paris | Paris | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8785637002) |
 | **Artefact** | Stage Data Consultant - Paris | Paris | Internship | 07&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8785410002) |
 | **École M** | Stage Ingénieur IA & Automatisation | Paris | Internship | 31&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/ecolem/744000146493192) |
-| **Lesaffre** | Data Analyst Internship - 6 Months | Marcq-en-Barœul | Internship | 28&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/Lesaffre/744000146177729) |
 
 ## Security, cloud and IT
 

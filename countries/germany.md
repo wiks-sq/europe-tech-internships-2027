@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Germany
 
-237 open roles, checked 26 December 2026. Newest first. [← Back to the full list](../README.md)
+235 open roles, checked 27 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -69,7 +69,6 @@
 | **Agile Robots** | Full-Stack Developer Intern Robotics Data Collection | Munich | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/4986680101) |
 | **Welectron** | Werkstudent:in Fullstack Developer - ERP & Prozessautomatisierung | Karlsruhe | Working student | 15&nbsp;Sep | [Apply](https://welectron.jobs.personio.de/job/2798250) |
 | **ALL IN GROUP** | Werkstudent Softwareentwicklung Frontend | München | Working student | 31&nbsp;Aug | [Apply](https://jobs.myposter.de/o/werkstudent-softwareentwicklung-frontend-muenchen) |
-| **DCF Verlag** | Trainee Developer / Programmierer für KI-Agenten | Koblenz | Graduate | 28&nbsp;Aug | [Apply](https://karriere.dcfverlag.de/o/trainee-developer-programmierer-fur-ki-agenten-mwd-15) |
 | **Databricks** | Software Engineering Intern (2027 Start) - Berlin | Berlin | Internship | 2023-09-01 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002) |
 
 ## Data, AI and machine learning
@@ -158,7 +157,6 @@
 | **Sobi** | Werkstudent:in – Field Force Support & CRM-Datenqualität (Veeva) | Munich (remote) | Working student | 21&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Sobi/744000156768159) |
 | **Marvel Fusion** | Internship - AI Venture Development | Munich | Internship | 19&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5001555101) |
 | **elunic** | Werkstudent:in KI & Hardware: Kamerasysteme mit KI auslegen und selbst bauen | München | Working student | 16&nbsp;Oct | [Apply](https://jobs.elunic.com/jobs/8557147-werkstudent-in-ki-hardware-m-w-d-kamerasysteme-mit-ki-auslegen-und-selbst-bauen) |
-| **Exponential Security Labs** | Research Intern - AI Security | Tübingen (remote) | Internship | 05&nbsp;Oct | [Apply](https://jobs.ashbyhq.com/exponential/8e3653a1-c168-4926-ac21-9f2c6e2d7074) |
 | **FIR e. V. an der RWTH Aachen** | Masterarbeit: Strategie mit KI – Status quo und Zukunftsbild | Aachen (remote) | Thesis | 30&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/FIREVAnDerRWTHAachen/744000152663339) |
 | **cbs Corporate Business Solutions** | Werkstudent - SAP Business Intelligence BI | Dortmund | Working student | 29&nbsp;Sep | [Apply](https://cbsconsulting.recruitee.com/o/werkstudent-sap-business-intelligence-bi-mwd) |
 | **1KOMMA5°** | Working Student Designer (Design System) – Heartbeat AI | Berlin | Working student | 21&nbsp;Sep | [Apply](https://1komma5grad.jobs.personio.de/job/2804894) |
