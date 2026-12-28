@@ -1,10 +1,12 @@
 # Data, AI and machine learning: internships and graduate jobs in Europe
 
-340 open roles, checked 27 December 2026. Newest first. [← Back to the full list](../README.md)
+342 open roles, checked 28 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **Clera** | AI Engineering Intern | Munich, Germany | Internship | 25&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48) |
+| **HP** | Business Intelligence & Data Analytics Intern | Sant Cugat del Valles, Spain | Internship | 25&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-Intelligence---Data-Analytics-Intern_UNI4522) |
+| **HP** | Project Management & Business Analytics Intern | Sant Cugat del Valles, Spain | Internship | 25&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Project-Management---Business-Analytics-Intern_UNI4153-1) |
 | **Eurofins** | Stage - Ingénieur Chef de Projets en Intelligence Artificielle - Nantes (44) | Nantes, France | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000168896089) |
 | **Wavestone** | Comment créer de la valeur avec l'IA au sein du SI ? (Stage de fin d'études) | Paris, France | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000168898299) |
 | **Bosch** | Digital Projects & Analytics Intern | Beograd, Serbia | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168893289) |
@@ -53,6 +55,7 @@
 | **Lonza** | Intern Data Management and Process Monitoring 80-100% | Visp, Switzerland | Internship | 19&nbsp;Dec | [Apply](https://lonza.wd3.myworkdayjobs.com/Lonza_Careers/job/CH---Visp/Intern-Data-Management-and-Process-Monitoring-80-100-_R81661) |
 | **RTE** | Stage PFE - Ingénieur IT - Optimisation IA | Lyon, France | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RTE1/744000167883798) |
 | **Eurofins** | Werkstudent Datenmanagement & internationale Projektunterstützung | Hamburg (remote), Germany | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167920819) |
+| **HP** | Data Analytics & Automation Intern | Sant Cugat del Valles, Spain | Internship | 18&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2) |
 | **BarmeniaGothaer** | Werkstudent\*in Datenmanagement & Systeme Kapitalanlagen | Köln, Germany | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000167906531) |
 | **Santen** | Global Product Supply Finance & Data Analytics Intern | Geneva, Switzerland +1 more | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Santen/744000167823369) |
 | **Iliad - Free** | Stage - Data Engineer - Paris | Paris, France | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Iliad-Free/744000167850077) |
@@ -210,6 +213,7 @@
 | **Lautsprecher Teufel** | Pflichtpraktikant Data & Reporting | Berlin, Germany | Internship | 18&nbsp;Nov | [Apply](https://lautsprecherteufel.jobs.personio.de/job/2895204) |
 | **BOCCARD** | Stage - Développement d'Outils Data & Indicateurs HSE | Villeurbanne, France | Internship | 17&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BOCCARD/744000162043400) |
 | **RENEWA** | Praktikum Data Management | RENEWA - Hamburg, Germany | Internship | 17&nbsp;Nov | [Apply](https://renewa.jobs.personio.de/job/2892431) |
+| **Conclusion Services** | IT afstudeerstage data in de zorg | Amsterdam, Netherlands | Thesis | 17&nbsp;Nov | [Apply](https://conclusion.recruitee.com/o/it-afstudeerstage-data-in-de-zorg) |
 | **Theras** | Business Intelligence Intern - Stage | Milano, Italy | Internship | 17&nbsp;Nov | [Apply](https://theras.recruitee.com/o/business-intelligence-intern-stage) |
 | **Bosch** | Working student Deep Learning & Data Science | Cluj-Napoca, Romania | Working student | 13&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161437030) |
 | **Adjoe** | Working Student - Data Science | Hamburg (remote), Germany | Working student | 13&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/adjoe/2fefdfde-0c43-4c56-b572-4775aba10257) |
@@ -290,12 +294,10 @@
 | **Marvel Fusion** | Internship - AI Venture Development | Munich, Germany | Internship | 19&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5001555101) |
 | **elunic** | Werkstudent:in KI & Hardware: Kamerasysteme mit KI auslegen und selbst bauen | München, Germany | Working student | 16&nbsp;Oct | [Apply](https://jobs.elunic.com/jobs/8557147-werkstudent-in-ki-hardware-m-w-d-kamerasysteme-mit-ki-auslegen-und-selbst-bauen) |
 | **ALTEN** | Stage Innovation: Ingénieur Intelligence Artificielle | Grenoble, France | Internship | 16&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000155928728) |
-| **AVISIA** | Stage de fin d'études - AI Engineer - Paris | Paris, France | Internship | 14&nbsp;Oct | [Apply](https://avisia.recruitee.com/o/stage-de-fin-detudes-ai-engineer-hf-paris) |
 | **Wavestone** | Consultant.e.s - Stage de fin d'études – Nantes – IA – Digital Workplace: Comment profiter de… | Nantes, France | Internship | 13&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000155232930) |
 | **Ormit Belgium NV** | AI & data traineeship | Brussel, Belgium | Graduate | 13&nbsp;Oct | [Apply](https://ormitbelgium.recruitee.com/o/ai-data-traineeship) |
 | **Wavestone** | AI Analytics & Data Visualization – Jeune diplômé·e | Puteaux, France | Graduate | 07&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000154095086) |
 | **Wavestone** | AI Analytics & Data Visualization - Stage de fin d'études | Puteaux, France | Internship | 07&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000154094559) |
-| **AVISIA** | Stage de fin d'études - Consultant Data & IA - Régions | Nantes, France | Internship | 06&nbsp;Oct | [Apply](https://avisia.recruitee.com/o/stage-de-fin-detudes-consultant-data-ia-hf-regions) |
 | **Artefact** | R&D Intern - Fairness in Deep Learning - Paris | Paris, France | Internship | 06&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8870460002) |
 | **Pinterest** | Machine Learning Intern 2027 (Dublin) | Dublin, Ireland | Internship | 05&nbsp;Oct | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8244922) |
 | **Wavestone** | Business Analytics, Data Visualization & BI - Stage de fin d'étude | Paris, France | Internship | 05&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000153550645) |

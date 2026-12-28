@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Sweden
 
-6 open roles, checked 27 December 2026. Newest first. [← Back to the full list](../README.md)
+6 open roles, checked 28 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Data, AI and machine learning
 

@@ -1,9 +1,10 @@
 # Product and UX: internships and graduate jobs in Europe
 
-89 open roles, checked 27 December 2026. Newest first. [← Back to the full list](../README.md)
+89 open roles, checked 28 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **HP** | Business and Product Operations Graduate | Sant Cugat del Valles, Spain | Graduate | 25&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-and-Product-Operations-Graduate_UNI4625-1) |
 | **Bosch** | Praktikum im Bereich User Experience - UX-Design oder User Research | Stuttgart, Germany | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168684249) |
 | **Magellan** | Assistant Product Owner, stage de fin d'études \[Luxe-Retail\] | Paris, France | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Magellan/744000168760501) |
 | **SolarWinds** | User Experience Intern | Brno, Czechia | Internship | 23&nbsp;Dec | [Apply](https://jobs.solarwinds.com/job-detail/?gh_jid=4765790005&gh_jid=4765790005) |
@@ -75,7 +76,6 @@
 | **Flossbach von Storch** | Werkstudent Portfolio Management Systems – Product Management | Köln, Germany | Working student | 22&nbsp;Oct | [Apply](https://flossbach-von-storch-ag.jobs.personio.de/job/2855926) |
 | **Sopra Steria** | Stage - Consultant Digital Product Passport - Colomiers | Colomiers, France | Internship | 21&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000156749314) |
 | **Socialpoint** | Product Manager Intern | Barcelona, Spain | Internship | 09&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/spcareers/jobs/6210674004) |
-| **Zynga** | Product Manager Intern - Socialpoint | Barcelona, Spain | Internship | 09&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/zyngacareers/jobs/6221172004) |
 | **Databricks** | Product Manager, New Grad (2027) - Belgrade | Belgrade, Serbia | Graduate | 02&nbsp;Oct | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8863326002) |
 | **Databricks** | Product Management Intern (2027) - Belgrade | Belgrade, Serbia | Internship | 02&nbsp;Oct | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002) |
 | **Cambridge Consultants** | Product Design Engineering Internship - 6 or 12 months (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4981173101) |

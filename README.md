@@ -1,8 +1,8 @@
 # Europe Tech Internships and Graduate Jobs 2027
 
-**877 open roles at 320 companies in 28 countries.** Every link goes to the employer's own application page. Links are checked once a day and closed roles are removed.
+**878 open roles at 319 companies in 28 countries.** Every link goes to the employer's own application page. Links are checked once a day and closed roles are removed.
 
-Last refresh: **27 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](data/jobs.json) · [Report a wrong or closed role](https://github.com/wiks-sq/europe-tech-internships-2027/issues/new?template=wrong-role.yml)
+Last refresh: **28 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](data/jobs.json) · [Report a wrong or closed role](https://github.com/wiks-sq/europe-tech-internships-2027/issues/new?template=wrong-role.yml)
 
 **Jump to:** [By country](#by-country) · [By field](#by-field) · [Newest roles](#newest-roles) · [What is covered](#what-is-covered-and-what-is-not)
 
@@ -10,11 +10,11 @@ Last refresh: **27 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](d
 
 | Country | Open roles | Internships | Graduate | Working student | Thesis, other |
 |:--|--:|--:|--:|--:|--:|
-| 🇫🇷&nbsp;[France](countries/france.md) | **306** | 296 | 5 | · | 5 |
+| 🇫🇷&nbsp;[France](countries/france.md) | **304** | 294 | 5 | · | 5 |
 | 🇩🇪&nbsp;[Germany](countries/germany.md) | **235** | 89 | 16 | 107 | 23 |
 | 🇬🇧&nbsp;[United&nbsp;Kingdom](countries/united-kingdom.md) | **104** | 71 | 33 | · | · |
-| 🇳🇱&nbsp;[Netherlands](countries/netherlands.md) | **60** | 42 | 11 | 4 | 3 |
-| 🇪🇸&nbsp;[Spain](countries/spain.md) | **23** | 18 | 5 | · | · |
+| 🇳🇱&nbsp;[Netherlands](countries/netherlands.md) | **59** | 42 | 9 | 4 | 4 |
+| 🇪🇸&nbsp;[Spain](countries/spain.md) | **27** | 20 | 7 | · | · |
 | 🇵🇱&nbsp;[Poland](countries/poland.md) | **16** | 9 | 7 | · | · |
 | 🇵🇹&nbsp;[Portugal](countries/portugal.md) | **13** | 13 | · | · | · |
 | 🇨🇭&nbsp;[Switzerland](countries/switzerland.md) | **13** | 13 | · | · | · |
@@ -26,13 +26,13 @@ Also: 🇦🇹&nbsp;[Austria](countries/austria.md) 9 · 🇩🇰&nbsp;[Denmark]
 
 | Field | Open roles |
 |:--|--:|
-| [Software engineering](fields/software.md) | **265** |
-| [Data, AI and machine learning](fields/data-ai.md) | **340** |
+| [Software engineering](fields/software.md) | **264** |
+| [Data, AI and machine learning](fields/data-ai.md) | **342** |
 | [Security, cloud and IT](fields/security-infra.md) | **89** |
 | [Hardware, embedded and robotics](fields/hardware.md) | **83** |
 | [Product and UX](fields/product-design.md) | **89** |
 | [Quant and trading tech](fields/quant.md) | **11** |
-| [Everything with an English title](fields/english-titles.md) | **420** |
+| [Everything with an English title](fields/english-titles.md) | **422** |
 
 ## Newest roles
 
@@ -41,6 +41,9 @@ The 100 most recently posted roles with an English title, at most three per comp
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **Clera** | AI Engineering Intern | Munich, Germany | Internship | 25&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48) |
+| **HP** | Business and Product Operations Graduate | Sant Cugat del Valles, Spain | Graduate | 25&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-and-Product-Operations-Graduate_UNI4625-1) |
+| **HP** | Business Intelligence & Data Analytics Intern | Sant Cugat del Valles, Spain | Internship | 25&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-Intelligence---Data-Analytics-Intern_UNI4522) |
+| **HP** | Project Management & Business Analytics Intern | Sant Cugat del Valles, Spain | Internship | 25&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Project-Management---Business-Analytics-Intern_UNI4153-1) |
 | **KastGroup** | System Engineer / IT Support / IT Security Support 80 bis 100% | Wallisellen, Switzerland | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KastGroupGmbH/744000168877389) |
 | **Bosch** | Digital Projects & Analytics Intern | Beograd, Serbia | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168893289) |
 | **Point72** | Quantitative Researcher Intern | London, United Kingdom | Internship | 24&nbsp;Dec | [Apply](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) |
@@ -137,15 +140,12 @@ The 100 most recently posted roles with an English title, at most three per comp
 | **Metyis** | Data & Analytics Intern - January 2027 | Madrid, Spain +1 more | Internship | 10&nbsp;Dec | [Apply](https://metyisag.recruitee.com/o/data-analytics-intern-january-2027) |
 | **Asana** | Software Engineer Intern | Warsaw, Poland +1 more | Internship | 10&nbsp;Dec | [Apply](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
 | **Harmattan AI** | RF Test & Validation Intern | Paris, France | Internship | 10&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/harmattan-ai/33575d3e-9dd9-4fe6-b58f-9e937a34a8fd) |
-| **Wavestone** | Internship Wavestone Luxembourg - Cybersecurity & Artificial Intelligence Consulting | Leideleng, Luxembourg | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000166418879) |
-| **Lely** | Internship: Develop an End-to-End Test Automation Framework for the Lely Astronaut | Maassluis, Netherlands | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Lely1/744000166505800) |
-| **EPI-USE** | IT Trainee: SAP Cloud & AI | EPI-USE Labs GmbH, Czechia | Graduate | 10&nbsp;Dec | [Apply](https://epi-use.jobs.personio.de/job/2929230) |
 
-See all [420 roles with an English title](fields/english-titles.md), or pick a [country](#by-country).
+See all [422 roles with an English title](fields/english-titles.md), or pick a [country](#by-country).
 
 ## What is covered, and what is not
 
-The list is built every morning from about 192,000 open jobs on 8,016 public company job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Personio, Recruitee, Teamtailor and Workable).
+The list is built every morning from about 193,000 open jobs on 8,027 public company job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Personio, Recruitee, Teamtailor and Workable).
 
 - **Included:** internships, working student jobs, thesis projects, new grad and graduate or trainee programmes, and French *alternance*, in software, data and AI, security and IT, hardware, product and UX, and quant.
 - **Left out:** senior jobs, ordinary "junior" jobs (many ask for experience), titles that say unpaid or volunteer, talent pools, school-leaver apprenticeships, titles that name only earlier years, and ads older than 120 days unless the title says 2027.

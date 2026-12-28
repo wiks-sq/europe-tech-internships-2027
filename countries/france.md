@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in France
 
-306 open roles, checked 27 December 2026. Newest first. [← Back to the full list](../README.md)
+304 open roles, checked 28 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -216,11 +216,9 @@
 | **Sopra Steria** | Stage - Ingénieur(e) IA Industrielle - Aeroline - Toulouse | Colomiers | Internship | 20&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000156495620) |
 | **Wavestone** | Stage de fin d'études - Consultant.e Data/IA - Marseille | Marseille | Internship | 19&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000156269469) |
 | **ALTEN** | Stage Innovation: Ingénieur Intelligence Artificielle | Grenoble | Internship | 16&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000155928728) |
-| **AVISIA** | Stage de fin d'études - AI Engineer - Paris | Paris | Internship | 14&nbsp;Oct | [Apply](https://avisia.recruitee.com/o/stage-de-fin-detudes-ai-engineer-hf-paris) |
 | **Wavestone** | Consultant.e.s - Stage de fin d'études – Nantes – IA – Digital Workplace: Comment profiter de… | Nantes | Internship | 13&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000155232930) |
 | **Wavestone** | AI Analytics & Data Visualization – Jeune diplômé·e | Puteaux | Graduate | 07&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000154095086) |
 | **Wavestone** | AI Analytics & Data Visualization - Stage de fin d'études | Puteaux | Internship | 07&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000154094559) |
-| **AVISIA** | Stage de fin d'études - Consultant Data & IA - Régions | Nantes | Internship | 06&nbsp;Oct | [Apply](https://avisia.recruitee.com/o/stage-de-fin-detudes-consultant-data-ia-hf-regions) |
 | **Artefact** | R&D Intern - Fairness in Deep Learning - Paris | Paris | Internship | 06&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8870460002) |
 | **Wavestone** | Business Analytics, Data Visualization & BI - Stage de fin d'étude | Paris | Internship | 05&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000153550645) |
 | **Wavestone** | Data Gouvernance & Data Management - Stage de fin d'étude | Paris (remote) | Internship | 05&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000153551869) |

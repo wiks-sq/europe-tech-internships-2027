@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in the Netherlands
 
-60 open roles, checked 27 December 2026. Newest first. [← Back to the full list](../README.md)
+59 open roles, checked 28 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -13,13 +13,11 @@
 | **Berenschot Groep** | Stagiair(e) Backend developer | Utrecht | Internship | 20&nbsp;Nov | [Apply](https://berenschot.recruitee.com/o/stagiaire-backend-developer-1) |
 | **Berenschot Groep** | Stagiair(e) Backend AI Developer | Utrecht | Internship | 20&nbsp;Nov | [Apply](https://berenschot.recruitee.com/o/stagiaire-backend-ai-developer) |
 | **Kader Group** | Stagiair IT E-learning | Zeist | Internship | 16&nbsp;Nov | [Apply](https://werkenbij.kader.nl/o/stagiair-it-e-learning) |
-| **SUPERP** | Trainee IT Security Consultant | De Meern | Graduate | 12&nbsp;Nov | [Apply](https://superp.recruitee.com/o/trainee-it-security-consultant) |
 | **Delta Electronics** | IT Intern | Hoofddorp | Internship | 05&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/DeltaElectronics/744000159827080) |
 | **Hunter Douglas** | IT Application Intern - February 2027 | Rotterdam | Internship | 02&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/talentprograms/jobs/8073875003) |
 | **Qbuzz** | Stage IT Service Desk | Utrecht | Internship | 02&nbsp;Nov | [Apply](https://werkenbijqbuzz.nl/o/stage-it-service-desk) |
 | **OPEN.nl Software Group** | Stage bij Open.nl Software (Diverse opdrachten) | Amersfoort | Internship | 30&nbsp;Oct | [Apply](https://opennl.recruitee.com/o/stage) |
 | **Openclaims** | QA & Test Automation Internship | Amsterdam | Internship | 26&nbsp;Oct | [Apply](https://careers.openclaims.com/o/qa-test-automation-internship) |
-| **SUPERP** | Trainee Software Tester | De Meern | Graduate | 16&nbsp;Oct | [Apply](https://superp.recruitee.com/o/trainee-software-tester) |
 | **Headlands** | C++ Software Developer - New Grad | Amsterdam | Graduate | 16&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4336806009) |
 | **Optiver** | Software Engineer Internship (2027 Start) | Amsterdam | Internship | 17&nbsp;Aug | [Apply](https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002) |
 
@@ -47,6 +45,7 @@
 | **AT Osborne** | Afstudeeropdracht van data naar betere projectbesluiten | Hilversum | Thesis | 19&nbsp;Nov | [Apply](https://atosborne.recruitee.com/o/afstudeeropdracht-van-data-naar-betere-projectbesluiten) |
 | **Metyis** | Business Intelligence Intern | Amsterdam | Internship | 19&nbsp;Nov | [Apply](https://metyisag.recruitee.com/o/data-visualization-intern-2) |
 | **AT Osborne** | Afstudeeropdracht AI in het openbaar bestuur | Hilversum | Thesis | 19&nbsp;Nov | [Apply](https://atosborne.recruitee.com/o/afstudeeropdracht-ai-in-het-openbaar-bestuur-1) |
+| **Conclusion Services** | IT afstudeerstage data in de zorg | Amsterdam | Thesis | 17&nbsp;Nov | [Apply](https://conclusion.recruitee.com/o/it-afstudeerstage-data-in-de-zorg) |
 | **Ennatuurlijk** | Stage Operationeel Datamanagement | Eindhoven | Internship | 04&nbsp;Nov | [Apply](https://ennatuurlijkbv.recruitee.com/o/stage-operationeel-datamanagement) |
 | **Hunter Douglas** | Data Engineering Intern - February 2027 | Rotterdam | Internship | 02&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/talentprograms/jobs/8160267003) |
 | **Breinstein detachering** | Traineeship Data Analytics & AI (hbo) | Amsterdam | Graduate | 26&nbsp;Oct | [Apply](https://breinstein.recruitee.com/o/traineeship-data-analytics-ai-hbo) |
