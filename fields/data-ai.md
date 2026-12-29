@@ -1,16 +1,19 @@
 # Data, AI and machine learning: internships and graduate jobs in Europe
 
-342 open roles, checked 28 December 2026. Newest first. [← Back to the full list](../README.md)
+336 open roles, checked 29 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Enpal** | Praktikant:in für Strategische Projekte & Business Analytics | Berlin, Germany | Internship | 28&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/enpal/bf58d43e-5fb4-49f9-b10a-fed0f280e74d) |
+| **Bosch** | Extracurricular Internship: AI & Automation Developer, Procurement Quality | Aveiro, Portugal | Internship | 28&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000169109629) |
+| **Enpal** | Intern – Automation, AI & Data Analytics | Berlin, Germany | Internship | 28&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/enpal/0e6926db-1e7a-4503-9da2-5d0055793d4f) |
+| **Devoteam** | Stage - Ingénieur(e) R&D Intelligence Artificielle | Levallois-Perret, France | Internship | 28&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Devoteam/744000169104629) |
 | **Clera** | AI Engineering Intern | Munich, Germany | Internship | 25&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48) |
 | **HP** | Business Intelligence & Data Analytics Intern | Sant Cugat del Valles, Spain | Internship | 25&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-Intelligence---Data-Analytics-Intern_UNI4522) |
 | **HP** | Project Management & Business Analytics Intern | Sant Cugat del Valles, Spain | Internship | 25&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Project-Management---Business-Analytics-Intern_UNI4153-1) |
 | **Eurofins** | Stage - Ingénieur Chef de Projets en Intelligence Artificielle - Nantes (44) | Nantes, France | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000168896089) |
 | **Wavestone** | Comment créer de la valeur avec l'IA au sein du SI ? (Stage de fin d'études) | Paris, France | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000168898299) |
 | **Bosch** | Digital Projects & Analytics Intern | Beograd, Serbia | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168893289) |
-| **ING** | Internship Model Validation, Agentic AI & Data Science Research | Amsterdam, Netherlands | Internship | 24&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship-Model-Validation--Agentic-AI---Data-Science-Research_REQ-10126686) |
 | **CRMA Aero Repair** | Stage Bac +5: Ingénieur Data & Performance Industrielle | Élancourt, France | Internship | 23&nbsp;Dec | [Apply](https://crmaaerorepair.teamtailor.com/jobs/8941132-stage-bac-5-ingenieur-data-performance-industrielle) |
 | **Wavestone** | Consultant·e Data et AI Engineer – Jeune diplômé·e - Nantes | Nantes, France | Graduate | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000168742619) |
 | **elunic** | Werkstudent:in AI Tech Consultant | München, Germany | Working student | 23&nbsp;Dec | [Apply](https://jobs.elunic.com/jobs/8940557-werkstudent-in-ai-tech-consultant-m-w-d) |
@@ -35,7 +38,6 @@
 | **Sopra Steria** | Werkstudent KI-Engineering im Public Sector | bundesweit, Germany | Working student | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168556809) |
 | **Bosch** | Paid Internship in AI Application Team | Warszawa, Poland | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168197530) |
 | **Bertelsmann** | Werkstudent Prozessoptimierung mit KI | Gütersloh, Germany | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168236383) |
-| **Bosch** | Werkstudent im Bereich Agentic AI, AI Security und Developer Automation | Lollar, Germany | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168226769) |
 | **Sopra Steria** | Stage - Développement de Solutions IA - Centre de Modernisation du SI - Nantes | Nantes (remote), France | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168197818) |
 | **Soley** | Werkstudent - SAP Joule und KI-Agenten | München, Germany | Working student | 21&nbsp;Dec | [Apply](https://soley-gmbh.jobs.personio.de/job/2946636) |
 | **SAP** | PhD Internship - AI Research – Tabular Foundation Models and Neuro-Symbolic AI | Berlin, Germany | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168175118) |
@@ -48,7 +50,6 @@
 | **Statkraft** | Summer Internship 2027 – Data-Driven Wind Turbine Health Assessment | Oslo, Norway | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Statkraft1/744000168174609) |
 | **Bertelsmann** | Werkstudent Data Analytics & AI | Marienfeld, Germany | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168178779) |
 | **Institut Mines-Télécom** | Offre de stage - "Les impacts de l'IA agentique sur le travail et les organisations" - 5 mois | Saint-Etienne, France | Internship | 21&nbsp;Dec | [Apply](https://institutminestelecom.recruitee.com/o/offre-de-stage-les-impacts-de-lia-agentique-sur-le-travail-et-les-organisations-5-mois) |
-| **Agence du Numérique en Santé** | Stagiaire Data Analyst – Reporting & Automatisation | Paris, France | Internship | 21&nbsp;Dec | [Apply](https://ans.recrutement.esante.gouv.fr/o/stagiaire-data-analyst-reporting-automatisation-hf) |
 | **Statkraft** | Summer Internship 2027 – AI-Based Fault Detection in Wind Turbines | Oslo, Norway | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Statkraft1/744000168175689) |
 | **ALTEN** | Stage Innovation: Ingénieur Intelligence Artificielle Générative / Système de transport… | Grenoble, France | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000168179988) |
 | **Sopra Steria** | Stage - Data & Staffing Operations / Resource Management - Cybersécurité - Toulouse | Colomiers (remote), France | Internship | 19&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168003228) |
@@ -62,11 +63,9 @@
 | **Safran.AI** | Stage - Data Scientist - Rennes | Rennes, France | Internship | 18&nbsp;Dec | [Apply](https://jobs.lever.co/safran-ai/37cbeba5-b505-446b-91c8-b02f5b4fdd20) |
 | **SAP** | Working Student Consulting Data & AI | Garching bei München, Germany | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167910360) |
 | **Bosch** | Abschlussarbeit Datengetriebene Modellierung zur Regelung von Wärmepumpen – Kombination… | Renningen, Germany | Thesis | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167856960) |
-| **SAP** | Working Student – AI Insights (PX Engineering) | Walldorf, Germany | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167840439) |
 | **Eurofins** | Working Student Data Management & International Project Support | Hamburg (remote), Germany | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167918906) |
 | **Iliad - Free** | Stage - AI Engineer LLM - Paris | Paris, France | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Iliad-Free/744000167846889) |
 | **Iliad - Free** | Stage - Data Scientist - Paris | Paris, France | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Iliad-Free/744000167846100) |
-| **ING** | Internship: AI adoption consultant | Amsterdam, Netherlands | Internship | 18&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/ACT-Amsterdam---Acanthus/Internship--AI-adoption-consultant_REQ-10126369) |
 | **Viseven** | Intern Learning & Development (AI Research&Enablement / part-time) | Remote, Ukraine | Internship | 17&nbsp;Dec | [Apply](https://jobs.lever.co/viseven/fbc41b5c-44eb-4dcd-a826-1e462e278585) |
 | **Cerfrance Brocéliande** | Stage Data Analyst | RENNES CEDEX, France | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/CerfranceBroceliande/744000167690769) |
 | **Cerfrance Brocéliande** | Stage Data Analyst RH & IA - Power BI / Automatisation | Vannes, France | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/CerfranceBroceliande/744000167690974) |
@@ -77,7 +76,6 @@
 | **Take-Two Interactive** | Player Data Analyst Intern | London, United Kingdom | Internship | 17&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494557) |
 | **Bosch** | Praktikum als GenAI-Wissensassistent\*in im Engineering | Wernau (Neckar), Germany | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167686517) |
 | **elunic** | Werkstudent:in AI Solutions | München, Germany | Working student | 17&nbsp;Dec | [Apply](https://jobs.elunic.com/jobs/8901801-werkstudent-in-ai-solutions-m-w-d) |
-| **Bosch** | Estagio profissional Digital Academy / IT & IA | Lisboa, Portugal | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167635391) |
 | **Sopra Steria** | Stage - Consultant/e Power Platform, IA et Data - Business Line Développement Régional - Lyon | Lyon, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000167406667) |
 | **Focused** | Working Student - AI Enablement | Darmstadt, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/focused/668e0f59-6814-49e8-b4e1-d838c695d43c) |
 | **SAP** | SAP Working Student – SAP BTP Development & AI Engineering | Walldorf, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167368618) |
@@ -192,12 +190,10 @@
 | **FIR e. V. an der RWTH Aachen** | Bachelor- / Masterarbeit: Künstliche Intelligenz in der Rückführung der wertsteigernden… | Aachen, Germany | Thesis | 25&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/FIREVAnDerRWTHAachen/744000163674199) |
 | **Miratech** | Copilot AI Trainee | Warsaw (remote), Poland +4 more | Graduate | 24&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Miratech1/744000163530691) |
 | **MET Group** | AI & Automation Intern | Madrid, Spain | Internship | 24&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/METGroup/744000163424459) |
-| **Hôpitaux Universitaires de Genève** | Stage de Master: Du Lakehouse aux Data Products cliniques gouvernés (Data Contracts, Modèle… | Genève, Switzerland | Internship | 24&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/HUG/744000163474359) |
 | **PCS Systemtechnik** | Werkstudent – KI Tools | München, Germany | Working student | 24&nbsp;Nov | [Apply](https://pcs-systemtechnik-gmbh.jobs.personio.de/job/2902879) |
 | **NEWPHARMA** | Internship / Master Thesis – AI & Business Process Automation | Liège, Belgium | Thesis | 24&nbsp;Nov | [Apply](https://newpharmagroup.recruitee.com/o/internship-master-thesis-ai-business-process-automation) |
 | **Miratech** | MS Copilot AI Trainee | Remote, Poland | Graduate | 24&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Miratech1/744000163489449) |
 | **Safran.AI** | Stage - Data Analyst | Paris, France | Internship | 23&nbsp;Nov | [Apply](https://jobs.lever.co/safran-ai/c98cb767-d788-4278-b971-e5de8b8e0c0b) |
-| **Bosch** | Werkstudent Agentic AI & Microsoft Copilot Studio | Waltenhofen, Germany | Working student | 23&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163210699) |
 | **Eurofins** | Stage - Ingénieur Microbiologie & Intelligence Artificielle - Vénissieux (69) | Vénissieux, France | Internship | 23&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000163162820) |
 | **Upfront** | Stagiair MSc Computer Vision | Rotterdam, Netherlands | Internship | 21&nbsp;Nov | [Apply](https://upfront.recruitee.com/o/stagiair-msc-computer-vision) |
 | **Sopra Steria** | Stage - IA/Maitrise Technique Système - Défense et Sécurité - Le Plessis Robinson / Rungis | Le Plessis-Robinson, France | Internship | 20&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000162684729) |
@@ -248,17 +244,14 @@
 | **Bosch** | Smart Start Data Analytics & Digitalization Engineer | Bursa, Turkey | Internship | 05&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000159887118) |
 | **Sopra Steria** | Stage - IVQ - IA - Défense & Sécurité - Le Plessis Robinson | Le Plessis-Robinson, France | Internship | 05&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000159870119) |
 | **Bosch** | AI & Cloud Engineering Intern | Sofia, Bulgaria | Internship | 05&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000159889329) |
-| **Alta Ares** | ML Engineer - Internship | Paris, France | Internship | 05&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/alta-ares/1b5bbaef-5f12-4844-b9a3-e4ee826fa454) |
 | **REXEL** | Stage - Data Scientist | Paris, France | Internship | 05&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000159840894) |
 | **SAP** | SAP IXp Intern - Solution Support Engineer - Analytics | Budapest, Hungary | Internship | 05&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159990859) |
 | **Safran.AI** | Stage - Data Scientist | Paris, France | Internship | 05&nbsp;Nov | [Apply](https://jobs.lever.co/safran-ai/3ff52c39-28d5-41d4-958c-c16001777e7a) |
 | **Roku** | AI Engineering Internship Program (Summer 2027) | Manchester, United Kingdom +1 more | Internship | 04&nbsp;Nov | [Apply](https://www.weareroku.com/jobs/8345954?gh_jid=8345954) |
 | **Raidium** | Machine Learning Internship - Foundation Models for Radiology | Paris, France | Internship | 04&nbsp;Nov | [Apply](https://jobs.lever.co/raidium/cc860ee6-7209-4a93-bbb8-07c681f1deb7) |
-| **Quantum-Systems** | Intern - Machine Learning 12 months | Gilching, Germany | Internship | 04&nbsp;Nov | [Apply](https://career.quantum-systems.com/o/intern-machine-learning-12-months-mfd) |
 | **Sopra Steria** | Stage - Data Engineer - Services Financiers - Nantes | Nantes, France | Internship | 04&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000159575269) |
 | **CERN** | Short Term Internship 2027 - Data Science, AI & Analytics | Geneva, Switzerland | Internship | 04&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/CERN/744000159629244) |
 | **Etam** | Assistant.e Gestionnaire Data et Export - Stage Mars 2027 | Clichy, France | Internship | 04&nbsp;Nov | [Apply](https://career.etam.com/jobs/8665676-assistant-e-gestionnaire-data-et-export-stage-mars-2027) |
-| **Crédit Agricole Toulouse 31** | STAGE IA - Cas d'usage, prompts et preuves de concept | TOULOUSE, France | Internship | 04&nbsp;Nov | [Apply](https://recrutement.ca-toulouse31.fr/jobs/8664143-stage-ia-cas-d-usage-prompts-et-preuves-de-concept-h-f) |
 | **Ennatuurlijk** | Stage Operationeel Datamanagement | Eindhoven, Netherlands | Internship | 04&nbsp;Nov | [Apply](https://ennatuurlijkbv.recruitee.com/o/stage-operationeel-datamanagement) |
 | **CESI** | Stage M 2: Modélisation IA pour jumeau numérique industriel | Lingolsheim, France | Internship | 03&nbsp;Nov | [Apply](https://cesi.recruitee.com/o/stage-m-2-modelisation-ia-pour-jumeau-numerique-industriel-hf) |
 | **Raidium** | Machine Learning Intern - Learning from radiology reports to detect cancer on CT | Paris, France | Internship | 02&nbsp;Nov | [Apply](https://jobs.lever.co/raidium/e6b9f7e1-1332-4ef9-95ca-198f5a3753a7) |
@@ -294,6 +287,7 @@
 | **Marvel Fusion** | Internship - AI Venture Development | Munich, Germany | Internship | 19&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5001555101) |
 | **elunic** | Werkstudent:in KI & Hardware: Kamerasysteme mit KI auslegen und selbst bauen | München, Germany | Working student | 16&nbsp;Oct | [Apply](https://jobs.elunic.com/jobs/8557147-werkstudent-in-ki-hardware-m-w-d-kamerasysteme-mit-ki-auslegen-und-selbst-bauen) |
 | **ALTEN** | Stage Innovation: Ingénieur Intelligence Artificielle | Grenoble, France | Internship | 16&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000155928728) |
+| **AVISIA** | Stage de fin d'études - AI Engineer - Paris | Paris, France | Internship | 14&nbsp;Oct | [Apply](https://avisia.recruitee.com/o/stage-de-fin-detudes-ai-engineer-hf-paris) |
 | **Wavestone** | Consultant.e.s - Stage de fin d'études – Nantes – IA – Digital Workplace: Comment profiter de… | Nantes, France | Internship | 13&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000155232930) |
 | **Ormit Belgium NV** | AI & data traineeship | Brussel, Belgium | Graduate | 13&nbsp;Oct | [Apply](https://ormitbelgium.recruitee.com/o/ai-data-traineeship) |
 | **Wavestone** | AI Analytics & Data Visualization – Jeune diplômé·e | Puteaux, France | Graduate | 07&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000154095086) |

@@ -1,11 +1,12 @@
 # Tech internships and graduate jobs in France
 
-304 open roles, checked 28 December 2026. Newest first. [← Back to the full list](../README.md)
+305 open roles, checked 29 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Teads** | Join our Software Engineer Intern & Assistant Network | Montpellier | Internship | 28&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/teads1/jobs/5089557101) |
 | **Sopra Steria** | Stage – Développeur(se) Java / Cobol - Services Financiers - Nantes | Nantes | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168866841) |
 | **Eurofins** | Stage - Ingénieur Informatique / Business Analyst - Nantes (44) | Nantes | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000168896309) |
 | **Sopra Steria** | Stage - Ingénieur Full Stack - Services Financiers - Nantes | Nantes | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168869998) |
@@ -100,6 +101,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Devoteam** | Stage - Ingénieur(e) R&D Intelligence Artificielle | Levallois-Perret | Internship | 28&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Devoteam/744000169104629) |
 | **Eurofins** | Stage - Ingénieur Chef de Projets en Intelligence Artificielle - Nantes (44) | Nantes | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000168896089) |
 | **Wavestone** | Comment créer de la valeur avec l'IA au sein du SI ? (Stage de fin d'études) | Paris | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000168898299) |
 | **CRMA Aero Repair** | Stage Bac +5: Ingénieur Data & Performance Industrielle | Élancourt | Internship | 23&nbsp;Dec | [Apply](https://crmaaerorepair.teamtailor.com/jobs/8941132-stage-bac-5-ingenieur-data-performance-industrielle) |
@@ -114,7 +116,6 @@
 | **Talan** | Stagiaire AI Engineer – LLM et systèmes intelligents | Paris | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Talan/744000168267349) |
 | **Outsight** | AI Automation Intern | Paris | Internship | 21&nbsp;Dec | [Apply](https://jobs.lever.co/outsight/66fa73c9-94de-4b2f-8351-d475a09b4d21) |
 | **Institut Mines-Télécom** | Offre de stage - "Les impacts de l'IA agentique sur le travail et les organisations" - 5 mois | Saint-Etienne | Internship | 21&nbsp;Dec | [Apply](https://institutminestelecom.recruitee.com/o/offre-de-stage-les-impacts-de-lia-agentique-sur-le-travail-et-les-organisations-5-mois) |
-| **Agence du Numérique en Santé** | Stagiaire Data Analyst – Reporting & Automatisation | Paris | Internship | 21&nbsp;Dec | [Apply](https://ans.recrutement.esante.gouv.fr/o/stagiaire-data-analyst-reporting-automatisation-hf) |
 | **ALTEN** | Stage Innovation: Ingénieur Intelligence Artificielle Générative / Système de transport… | Grenoble | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000168179988) |
 | **Sopra Steria** | Stage - Data & Staffing Operations / Resource Management - Cybersécurité - Toulouse | Colomiers (remote) | Internship | 19&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168003228) |
 | **RTE** | Stage PFE - Ingénieur IT - Optimisation IA | Lyon | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RTE1/744000167883798) |
@@ -193,13 +194,11 @@
 | **Lucid Motors** | Stage de fin d’études en ingénierie logicielle et IA appliquée aux tests automobiles | Toulouse | Internship | 06&nbsp;Nov | [Apply](https://lucidmotors.com/careers/search/5287206007?gh_jid=5287206007) |
 | **MONEXT** | Stagiaire IA et Automatisation du Pilotage Produit | Aix-en-Provence | Internship | 06&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/MONEXT/744000160219769) |
 | **Sopra Steria** | Stage - IVQ - IA - Défense & Sécurité - Le Plessis Robinson | Le Plessis-Robinson | Internship | 05&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000159870119) |
-| **Alta Ares** | ML Engineer - Internship | Paris | Internship | 05&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/alta-ares/1b5bbaef-5f12-4844-b9a3-e4ee826fa454) |
 | **REXEL** | Stage - Data Scientist | Paris | Internship | 05&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000159840894) |
 | **Safran.AI** | Stage - Data Scientist | Paris | Internship | 05&nbsp;Nov | [Apply](https://jobs.lever.co/safran-ai/3ff52c39-28d5-41d4-958c-c16001777e7a) |
 | **Raidium** | Machine Learning Internship - Foundation Models for Radiology | Paris | Internship | 04&nbsp;Nov | [Apply](https://jobs.lever.co/raidium/cc860ee6-7209-4a93-bbb8-07c681f1deb7) |
 | **Sopra Steria** | Stage - Data Engineer - Services Financiers - Nantes | Nantes | Internship | 04&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000159575269) |
 | **Etam** | Assistant.e Gestionnaire Data et Export - Stage Mars 2027 | Clichy | Internship | 04&nbsp;Nov | [Apply](https://career.etam.com/jobs/8665676-assistant-e-gestionnaire-data-et-export-stage-mars-2027) |
-| **Crédit Agricole Toulouse 31** | STAGE IA - Cas d'usage, prompts et preuves de concept | TOULOUSE | Internship | 04&nbsp;Nov | [Apply](https://recrutement.ca-toulouse31.fr/jobs/8664143-stage-ia-cas-d-usage-prompts-et-preuves-de-concept-h-f) |
 | **CESI** | Stage M 2: Modélisation IA pour jumeau numérique industriel | Lingolsheim | Internship | 03&nbsp;Nov | [Apply](https://cesi.recruitee.com/o/stage-m-2-modelisation-ia-pour-jumeau-numerique-industriel-hf) |
 | **Raidium** | Machine Learning Intern - Learning from radiology reports to detect cancer on CT | Paris | Internship | 02&nbsp;Nov | [Apply](https://jobs.lever.co/raidium/e6b9f7e1-1332-4ef9-95ca-198f5a3753a7) |
 | **Labelium** | Stage FE - Consultant Analytics | Paris | Internship | 30&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Labelium/744000158702339) |
@@ -216,6 +215,7 @@
 | **Sopra Steria** | Stage - Ingénieur(e) IA Industrielle - Aeroline - Toulouse | Colomiers | Internship | 20&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000156495620) |
 | **Wavestone** | Stage de fin d'études - Consultant.e Data/IA - Marseille | Marseille | Internship | 19&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000156269469) |
 | **ALTEN** | Stage Innovation: Ingénieur Intelligence Artificielle | Grenoble | Internship | 16&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000155928728) |
+| **AVISIA** | Stage de fin d'études - AI Engineer - Paris | Paris | Internship | 14&nbsp;Oct | [Apply](https://avisia.recruitee.com/o/stage-de-fin-detudes-ai-engineer-hf-paris) |
 | **Wavestone** | Consultant.e.s - Stage de fin d'études – Nantes – IA – Digital Workplace: Comment profiter de… | Nantes | Internship | 13&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000155232930) |
 | **Wavestone** | AI Analytics & Data Visualization – Jeune diplômé·e | Puteaux | Graduate | 07&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000154095086) |
 | **Wavestone** | AI Analytics & Data Visualization - Stage de fin d'études | Puteaux | Internship | 07&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000154094559) |
@@ -271,6 +271,7 @@
 | **SQLI** | Ingénieur DevOps - Stage de fin d'études | Lyon | Internship | 22&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000157072975) |
 | **Sopra Steria** | Stage - Ingénieur(e) DevOps - Toulon | Six-Fours-les-Plages | Internship | 19&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000156338996) |
 | **Talan** | Ingénieur DevOps | Lyon | Internship | 14&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Talan/744000155493579) |
+| **Almond** | Stage - Ingénieur Réseaux & Systèmes | Sèvres | Internship | 01&nbsp;Oct | [Apply](https://careers.almond.eu/jobs/8484076-stage-ingenieur-reseaux-systemes-h-f) |
 | **Almond** | Stage - Cyber résilience – Définir la Minimum Viable Company et concevoir son socle numérique… | Sèvres | Internship | 01&nbsp;Oct | [Apply](https://careers.almond.eu/jobs/8484833-stage-cyber-resilience-definir-la-minimum-viable-company-et-concevoir-son-socle-numerique-minimal-de) |
 | **Almond** | Stage - Ingénieur Transformation Digitale Avant-Vente Cyber | Sèvres | Internship | 01&nbsp;Oct | [Apply](https://careers.almond.eu/jobs/8485615-stage-ingenieur-transformation-digitale-avant-vente-cyber-h-f) |
 | **Almond** | Stage - Cybersouveraineté des infrastructures | Rennes | Internship | 01&nbsp;Oct | [Apply](https://careers.almond.eu/jobs/8485913-stage-cybersouverainete-des-infrastructures-h-f) |

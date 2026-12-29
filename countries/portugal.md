@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Portugal
 
-13 open roles, checked 28 December 2026. Newest first. [← Back to the full list](../README.md)
+12 open roles, checked 29 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -14,7 +14,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **Bosch** | Estagio profissional Digital Academy / IT & IA | Lisboa | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167635391) |
+| **Bosch** | Extracurricular Internship: AI & Automation Developer, Procurement Quality | Aveiro | Internship | 28&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000169109629) |
 | **Bosch** | Extracurricular Internship: Data Engineering - Cloud Platform | Aveiro | Internship | 09&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000160598089) |
 
 ## Security, cloud and IT
@@ -36,5 +36,4 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **Emma – The Sleep Company** | UX Design Intern | Lisbon (remote) | Internship | 17&nbsp;Dec | [Apply](https://jobs.lever.co/emma-sleep/62288105-2325-467a-b6e4-f43129de7123) |
 | **Bosch** | Extracurricular Internship: Product Management | Aveiro | Internship | 04&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000159679459) |

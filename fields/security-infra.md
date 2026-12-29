@@ -1,6 +1,6 @@
 # Security, cloud and IT: internships and graduate jobs in Europe
 
-89 open roles, checked 28 December 2026. Newest first. [← Back to the full list](../README.md)
+87 open roles, checked 29 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
@@ -18,9 +18,7 @@
 | **SAP** | Working Student - SAP HANA Cloud Infrastructure | Berlin, Germany | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168239449) |
 | **Sopra Steria** | Stage - Analyste Threat Intelligence - Sciences Politiques - Cybersécurité - Toulouse | Colomiers (remote), France | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168253658) |
 | **KastGroup** | Praktikum im Bereich Cyber Security 60% - 100% | Wallisellen, Switzerland | Internship | 19&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KastGroupGmbH/744000168000799) |
-| **SAP** | Working and Thesis Student: Platform Engineer - AI Foundation | Potsdam, Germany | Thesis | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167840319) |
 | **Bosch** | Linux Szerver gyakornok | Budapest, Hungary | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167821565) |
-| **SAP** | Werk oder Abschlussstudent: Platform Engineer AI Foundation | Potsdam, Germany | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167845469) |
 | **Wavestone** | Cybersecurity - Consultant Internship 6 months | Brussels, Belgium | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167636264) |
 | **Version 1** | ASPIRE Global Service Centre – Service Desk Level 1/Level 2 Analyst | Belfast, United Kingdom | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Version1/744000167719736) |
 | **Cimcorp** | Security Engineer Summer Trainee | Ulvila, Finland | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Cimcorp/744000167595469) |
@@ -32,7 +30,6 @@
 | **Wavestone** | Évolution des infrastructures réseau: quels enjeux pour les organisations ? (Stage de fin… | Paris, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167372573) |
 | **Wavestone** | Comment moderniser les infrastructures cloud face aux défis technologiques et… | Paris, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167373774) |
 | **GALVANY** | Werkstudent Cloud Monitoring | Berlin, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/galvany/3489ec4b-f6f7-40f1-a579-671650e06804) |
-| **Ciena** | EMEA Network Engineer - New Grad | Several cities, Poland | Graduate | 12&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Remote-Poland/EMEA-Network-Engineer---New-Grad_R032021) |
 | **Netcompany** | Student Assistant, Netcompany Service Desk | Copenhagen, Denmark | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166607335) |
 | **ADVENS** | STAGE PFE 2027 - Consultant Cybersécurité - GRC - Lille | Lille, France | Internship | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ADVENS/744000166631639) |
 | **Netcompany** | Student Assistant, Netcompany IT Security | Copenhagen, Denmark | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166600144) |
@@ -76,6 +73,7 @@
 | **Stripe** | Security Engineer, New Grad | Dublin, Ireland | Graduate | 07&nbsp;Oct | [Apply](https://stripe.com/jobs/search?gh_jid=8257892) |
 | **TTP** | Summer Internship - Cyber / AI Consultant - 2027 | Melbourn, United Kingdom | Internship | 02&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/TTP1/744000153148930) |
 | **Drees & Sommer** | INTERNSHIP - Cybersecurity | Málaga, Spain | Internship | 02&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/DreesSommerSE/744000153103394) |
+| **Almond** | Stage - Ingénieur Réseaux & Systèmes | Sèvres, France | Internship | 01&nbsp;Oct | [Apply](https://careers.almond.eu/jobs/8484076-stage-ingenieur-reseaux-systemes-h-f) |
 | **Almond** | Stage - Cyber résilience – Définir la Minimum Viable Company et concevoir son socle numérique… | Sèvres, France | Internship | 01&nbsp;Oct | [Apply](https://careers.almond.eu/jobs/8484833-stage-cyber-resilience-definir-la-minimum-viable-company-et-concevoir-son-socle-numerique-minimal-de) |
 | **Almond** | Stage - Ingénieur Transformation Digitale Avant-Vente Cyber | Sèvres, France | Internship | 01&nbsp;Oct | [Apply](https://careers.almond.eu/jobs/8485615-stage-ingenieur-transformation-digitale-avant-vente-cyber-h-f) |
 | **Cambridge Consultants** | Graduate Cloud Software Engineer (2027 start) | United Kingdom | Graduate | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4908202101) |

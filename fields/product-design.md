@@ -1,6 +1,6 @@
 # Product and UX: internships and graduate jobs in Europe
 
-89 open roles, checked 28 December 2026. Newest first. [← Back to the full list](../README.md)
+86 open roles, checked 29 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
@@ -23,7 +23,6 @@
 | **Native Design** | UX/UI Designer (Graduate) | London, United Kingdom | Graduate | 18&nbsp;Dec | [Apply](https://native-design.jobs.personio.de/job/2943500) |
 | **SAP** | Working Student - User Experience (UX) Design at SAP Customer Experience (PD&XM) | Walldorf, Germany | Working student | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167883560) |
 | **AVOLT** | Product Design & Technical Intern at AVOLT | Stockholm, Sweden | Internship | 18&nbsp;Dec | [Apply](https://avolt.teamtailor.com/jobs/8909618-product-design-technical-intern-at-avolt) |
-| **Emma – The Sleep Company** | UX Design Intern | Lisbon (remote), Portugal | Internship | 17&nbsp;Dec | [Apply](https://jobs.lever.co/emma-sleep/62288105-2325-467a-b6e4-f43129de7123) |
 | **SOMFY Group** | Stage - Chef de Produit Digital Junior | Annecy, France | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/somfygroup/744000167625777) |
 | **Scalable** | Working Student Product Management | München, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ScalableGmbH/744000167371319) |
 | **FUTRUE** | Werkstudent Product Management - OMFORTA / FUTRUE | Gräfelfing/Munich, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/futrue/ccb6095c-ef4d-4cb5-abf3-7690d1700ab3) |
@@ -55,12 +54,9 @@
 | **Securitize** | Product Intern | Madrid, Spain | Internship | 19&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/securitize/jobs/4514629009) |
 | **Renesas Electronics** | Working Student: Technical Product Management Inductive Position Sensing (15h/week) | Graz, Austria | Working student | 19&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/renesaselectronics/744000162480896) |
 | **Reev** | Internship - Product Management | München, Germany | Internship | 18&nbsp;Nov | [Apply](https://reev.jobs.personio.de/job/2895130) |
-| **Quantum-Systems** | Working Student / Intern - Product Management, Air Domain | Gilching, Germany | Working student | 12&nbsp;Nov | [Apply](https://career.quantum-systems.com/o/working-student-intern-product-management-air-domain-mfd) |
 | **Theodo** | Associate Product Manager - Stage de fin d'études Paris - Theodo AI-Modernisation | Paris, France | Internship | 10&nbsp;Nov | [Apply](https://jobs.lever.co/theodo/65c3caf9-146b-48eb-95b3-07fe92996277) |
-| **UNS** | Product Design Internship Jan/Feb 2027 | Amsterdam, Netherlands | Internship | 09&nbsp;Nov | [Apply](https://unstudio.recruitee.com/o/product-design-internship-janfeb-2027) |
 | **Kpler** | Product Analyst Intern – Price & Transaction | Paris, France | Internship | 09&nbsp;Nov | [Apply](https://jobs.lever.co/kpler/7c05bdbd-4fe3-4063-9a81-3c80abe0b661) |
 | **SAP** | Working Student – Platform User Experience Research | Walldorf, Germany | Working student | 06&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000160207757) |
-| **Quantum-Systems** | Working Student Product Management | Gilching, Germany | Working student | 05&nbsp;Nov | [Apply](https://career.quantum-systems.com/o/working-student-product-management-mfd) |
 | **ABRIO** | Praktikum UX/UI Design | Frankfurt, Germany | Internship | 04&nbsp;Nov | [Apply](https://abriogmbh.recruitee.com/o/praktikum-uxui-design-mwd-3) |
 | **ABRIO** | Werkstudent UX/UI Design | Frankfurt, Germany | Working student | 04&nbsp;Nov | [Apply](https://abriogmbh.recruitee.com/o/werkstudent-uxui-design-mwd-3) |
 | **NBCUniversal** | Product Management UX Intern (Hayu) | London, United Kingdom | Internship | 04&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000159681142) |
@@ -76,6 +72,7 @@
 | **Flossbach von Storch** | Werkstudent Portfolio Management Systems – Product Management | Köln, Germany | Working student | 22&nbsp;Oct | [Apply](https://flossbach-von-storch-ag.jobs.personio.de/job/2855926) |
 | **Sopra Steria** | Stage - Consultant Digital Product Passport - Colomiers | Colomiers, France | Internship | 21&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000156749314) |
 | **Socialpoint** | Product Manager Intern | Barcelona, Spain | Internship | 09&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/spcareers/jobs/6210674004) |
+| **Zynga** | Product Manager Intern - Socialpoint | Barcelona, Spain | Internship | 09&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/zyngacareers/jobs/6221172004) |
 | **Databricks** | Product Manager, New Grad (2027) - Belgrade | Belgrade, Serbia | Graduate | 02&nbsp;Oct | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8863326002) |
 | **Databricks** | Product Management Intern (2027) - Belgrade | Belgrade, Serbia | Internship | 02&nbsp;Oct | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002) |
 | **Cambridge Consultants** | Product Design Engineering Internship - 6 or 12 months (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4981173101) |

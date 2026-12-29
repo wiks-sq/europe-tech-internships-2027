@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Switzerland
 
-13 open roles, checked 28 December 2026. Newest first. [← Back to the full list](../README.md)
+12 open roles, checked 29 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -16,7 +16,6 @@
 | **Santen** | Global Product Supply Finance & Data Analytics Intern | Geneva | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Santen/744000167823369) |
 | **Harmattan AI** | Machine Learning Engineer Intern - Computer Vision | Lausanne | Internship | 15&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/harmattan-ai/8050180e-047d-4b10-af6f-d4a33d8ba21f) |
 | **Hôpitaux Universitaires de Genève** | Stage Data Analyst – Migration de tableaux de bord vers Qlik Sense - 100% | Genève | Internship | 08&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/HUG/744000165943279) |
-| **Hôpitaux Universitaires de Genève** | Stage de Master: Du Lakehouse aux Data Products cliniques gouvernés (Data Contracts, Modèle… | Genève | Internship | 24&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/HUG/744000163474359) |
 | **CERN** | Short Term Internship 2027 - Data Science, AI & Analytics | Geneva | Internship | 04&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/CERN/744000159629244) |
 | **Pinterest** | Machine Learning Intern 2027 (Zurich) | Zurich | Internship | 01&nbsp;Oct | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8214757) |
 
