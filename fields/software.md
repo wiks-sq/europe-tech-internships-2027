@@ -1,12 +1,11 @@
 # Software engineering: internships and graduate jobs in Europe
 
-253 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
+252 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **Techary** | Graduate Developer | Orpington, United Kingdom | Graduate | 29&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/techary/jobs/5015838101) |
 | **Teads** | Join our Software Engineer Intern & Assistant Network | Montpellier, France | Internship | 28&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/teads1/jobs/5089557101) |
-| **Eneba** | Software Engineer (paid internship) | Kaunas, Lithuania | Internship | 28&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/eneba/7165fca1-a4a9-4dde-a4fd-2d2e2a7ada60) |
 | **Sopra Steria** | Stage – Développeur(se) Java / Cobol - Services Financiers - Nantes | Nantes, France | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168866841) |
 | **Eurofins** | Stage - Ingénieur Informatique / Business Analyst - Nantes (44) | Nantes, France | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000168896309) |
 | **Sopra Steria** | Stage - Ingénieur Full Stack - Services Financiers - Nantes | Nantes, France | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168869998) |

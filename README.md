@@ -1,6 +1,6 @@
 # Europe Tech Internships and Graduate Jobs 2027
 
-**848 open roles at 314 companies in 29 countries.** Every link goes to the employer's own application page. Links are checked once a day and closed roles are removed.
+**847 open roles at 313 companies in 28 countries.** Every link goes to the employer's own application page. Links are checked once a day and closed roles are removed.
 
 Last refresh: **30 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](data/jobs.json) · [Report a wrong or closed role](https://github.com/wiks-sq/europe-tech-internships-2027/issues/new?template=wrong-role.yml)
 
@@ -20,19 +20,19 @@ Last refresh: **30 December 2026** · Download: [CSV](data/jobs.csv) · [JSON](d
 | 🇵🇹&nbsp;[Portugal](countries/portugal.md) | **12** | 12 | · | · | · |
 | 🇨🇭&nbsp;[Switzerland](countries/switzerland.md) | **12** | 12 | · | · | · |
 
-Also: 🇦🇹&nbsp;[Austria](countries/austria.md) 9 · 🇩🇰&nbsp;[Denmark](countries/denmark.md) 9 · 🇭🇺&nbsp;[Hungary](countries/hungary.md) 9 · 🇫🇮&nbsp;[Finland](countries/finland.md) 8 · 🇧🇬&nbsp;[Bulgaria](countries/bulgaria.md) 7 · 🇮🇪&nbsp;[Ireland](countries/ireland.md) 6 · 🇮🇹&nbsp;[Italy](countries/italy.md) 6 · 🇷🇸&nbsp;[Serbia](countries/serbia.md) 6 · 🇸🇪&nbsp;[Sweden](countries/sweden.md) 6 · 🇨🇿&nbsp;[Czechia](countries/czechia.md) 4 · 🇷🇴&nbsp;[Romania](countries/romania.md) 4 · 🇹🇷&nbsp;[Turkey](countries/turkey.md) 4 · 🇱🇺&nbsp;[Luxembourg](countries/luxembourg.md) 3 · 🇳🇴&nbsp;[Norway](countries/norway.md) 3 · 🇱🇻&nbsp;[Latvia](countries/latvia.md) 2 · 🇸🇰&nbsp;[Slovakia](countries/slovakia.md) 2 · 🇺🇦&nbsp;[Ukraine](countries/ukraine.md) 2 · 🇮🇸&nbsp;[Iceland](countries/iceland.md) 1 · 🇱🇮&nbsp;[Liechtenstein](countries/liechtenstein.md) 1 · 🇱🇹&nbsp;[Lithuania](countries/lithuania.md) 1
+Also: 🇦🇹&nbsp;[Austria](countries/austria.md) 9 · 🇩🇰&nbsp;[Denmark](countries/denmark.md) 9 · 🇭🇺&nbsp;[Hungary](countries/hungary.md) 9 · 🇫🇮&nbsp;[Finland](countries/finland.md) 8 · 🇧🇬&nbsp;[Bulgaria](countries/bulgaria.md) 7 · 🇮🇪&nbsp;[Ireland](countries/ireland.md) 6 · 🇮🇹&nbsp;[Italy](countries/italy.md) 6 · 🇷🇸&nbsp;[Serbia](countries/serbia.md) 6 · 🇸🇪&nbsp;[Sweden](countries/sweden.md) 6 · 🇨🇿&nbsp;[Czechia](countries/czechia.md) 4 · 🇷🇴&nbsp;[Romania](countries/romania.md) 4 · 🇹🇷&nbsp;[Turkey](countries/turkey.md) 4 · 🇱🇺&nbsp;[Luxembourg](countries/luxembourg.md) 3 · 🇳🇴&nbsp;[Norway](countries/norway.md) 3 · 🇱🇻&nbsp;[Latvia](countries/latvia.md) 2 · 🇸🇰&nbsp;[Slovakia](countries/slovakia.md) 2 · 🇺🇦&nbsp;[Ukraine](countries/ukraine.md) 2 · 🇮🇸&nbsp;[Iceland](countries/iceland.md) 1 · 🇱🇮&nbsp;[Liechtenstein](countries/liechtenstein.md) 1
 
 ## By field
 
 | Field | Open roles |
 |:--|--:|
-| [Software engineering](fields/software.md) | **253** |
+| [Software engineering](fields/software.md) | **252** |
 | [Data, AI and machine learning](fields/data-ai.md) | **331** |
 | [Security, cloud and IT](fields/security-infra.md) | **86** |
 | [Hardware, embedded and robotics](fields/hardware.md) | **82** |
 | [Product and UX](fields/product-design.md) | **85** |
 | [Quant and trading tech](fields/quant.md) | **11** |
-| [Everything with an English title](fields/english-titles.md) | **403** |
+| [Everything with an English title](fields/english-titles.md) | **402** |
 
 ## Newest roles
 
@@ -44,7 +44,6 @@ The 100 most recently posted roles with an English title, at most three per comp
 | **Techary** | Graduate Developer | Orpington, United Kingdom | Graduate | 29&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/techary/jobs/5015838101) |
 | **Qover** | Data engineering intern | Brussels, Belgium | Internship | 29&nbsp;Dec | [Apply](https://jobs.lever.co/Qover/6eeed1ed-5f72-494a-ae4e-06249807e0e6) |
 | **Teads** | Join our Software Engineer Intern & Assistant Network | Montpellier, France | Internship | 28&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/teads1/jobs/5089557101) |
-| **Eneba** | Software Engineer (paid internship) | Kaunas, Lithuania | Internship | 28&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/eneba/7165fca1-a4a9-4dde-a4fd-2d2e2a7ada60) |
 | **Bosch** | Extracurricular Internship: AI & Automation Developer, Procurement Quality | Aveiro, Portugal | Internship | 28&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000169109629) |
 | **Enpal** | Intern – Automation, AI & Data Analytics | Berlin, Germany | Internship | 28&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/enpal/0e6926db-1e7a-4503-9da2-5d0055793d4f) |
 | **Clera** | AI Engineering Intern | Munich, Germany | Internship | 25&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48) |
@@ -140,8 +139,9 @@ The 100 most recently posted roles with an English title, at most three per comp
 | **Wavestone** | Internship Wavestone Luxembourg - Cybersecurity & Artificial Intelligence Consulting | Leideleng, Luxembourg | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000166418879) |
 | **Lely** | Internship: Develop an End-to-End Test Automation Framework for the Lely Astronaut | Maassluis, Netherlands | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Lely1/744000166505800) |
 | **EPI-USE** | IT Trainee: SAP Cloud & AI | EPI-USE Labs GmbH, Czechia | Graduate | 10&nbsp;Dec | [Apply](https://epi-use.jobs.personio.de/job/2929230) |
+| **Cordes Consulting** | Trainee No-Code / Low-Code Automatisierungsexperte – Vollzeit (Zapier, Make.com, n8n… | Hamburg, Germany | Graduate | 10&nbsp;Dec | [Apply](https://karriere.cordes-consulting.de/o/trainee-no-code-low-code-automatisierungsexperte-mwd-vollzeit-zapier-makecom-n8n-airtable-etc-16) |
 
-See all [403 roles with an English title](fields/english-titles.md), or pick a [country](#by-country).
+See all [402 roles with an English title](fields/english-titles.md), or pick a [country](#by-country).
 
 ## What is covered, and what is not
 
