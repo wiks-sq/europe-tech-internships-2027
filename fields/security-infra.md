@@ -1,13 +1,14 @@
 # Security, cloud and IT: internships and graduate jobs in Europe
 
-87 open roles, checked 29 December 2026. Newest first. [← Back to the full list](../README.md)
+86 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Wavestone** | Cloud & IA - Consultant·e Junior en Transformation Digitale - CTO Advisory – stage de fin… | Paris, France | Internship | 29&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000169196119) |
+| **Wavestone** | Cloud: Comment adapter les systèmes d'information aux enjeux de résilience et de souveraineté… | Paris, France | Internship | 29&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000169195510) |
+| **Wavestone** | Comment faire du Cloud un levier de transformation du système d'information ? (Stage de fin… | Paris, France | Internship | 29&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000169195789) |
 | **KastGroup** | System Engineer / IT Support / IT Security Support 80 bis 100% | Wallisellen, Switzerland | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KastGroupGmbH/744000168877389) |
-| **Wavestone** | Cloud: Comment adapter les systèmes d'information aux enjeux de résilience et de souveraineté… | Paris, France | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000168898169) |
 | **MILLIADES** | Stage logiciel: Mise en conformité Cyber Resilience Act | Lyon, France | Internship | 24&nbsp;Dec | [Apply](https://careers.milliades.com/o/stage-logiciel-mise-en-conformite-cyber-resilience-act-hf-9) |
-| **Wavestone** | Comment faire du Cloud un levier de transformation du système d'information ? (Stage de fin… | Paris, France | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000168897760) |
 | **TRUSTEQ** | Cybersecurity & AI Intern / Working Student | München, Germany | Working student | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948796) |
 | **Ag** | IT Supporter Trainee | Copenhagen, Denmark | Graduate | 23&nbsp;Dec | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/Copenhagen/IT-Supporter-Trainee_JR10467505) |
 | **KPN** | ICT stagiair(e) bij KPN Onsite Servicedesk in Diemen | Diemen, Netherlands | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KPN/744000168719930) |
@@ -31,7 +32,6 @@
 | **Wavestone** | Comment moderniser les infrastructures cloud face aux défis technologiques et… | Paris, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167373774) |
 | **GALVANY** | Werkstudent Cloud Monitoring | Berlin, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/galvany/3489ec4b-f6f7-40f1-a579-671650e06804) |
 | **Netcompany** | Student Assistant, Netcompany Service Desk | Copenhagen, Denmark | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166607335) |
-| **ADVENS** | STAGE PFE 2027 - Consultant Cybersécurité - GRC - Lille | Lille, France | Internship | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ADVENS/744000166631639) |
 | **Netcompany** | Student Assistant, Netcompany IT Security | Copenhagen, Denmark | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166600144) |
 | **Sopra Steria** | Stage - Ingénieur/e Cybersécurité - Le Plessis-Robinson / Rungis | Le Plessis-Robinson, France | Internship | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000166680119) |
 | **IONOS** | Werkstudent 1st & 2nd Level IT Support | Germany | Working student | 10&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/ionos/jobs/5074413101) |
@@ -48,7 +48,6 @@
 | **Graphcore** | Cloud Software Engineering Intern | Gdańsk, Poland | Internship | 02&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) |
 | **Meteoria** | Stage Support IT - Cybersécurité et IA | Paris, France | Internship | 02&nbsp;Dec | [Apply](https://meteoria.recruitee.com/o/stage-support-it-cybersecurite-et-ia-hf) |
 | **Sopra Steria** | Stage - Chef/fe de projet - Cybersécurité - Toulouse | Colomiers (remote), France | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000164384748) |
-| **Wavestone** | Cloud & IA - Consultant·e Junior en Transformation Digitale - CTO Advisory – stage de fin… | Paris, France | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000164254689) |
 | **Qube Research & Technologies** | 2027 – Placement Year Internship, Networks Site Reliability Engineer | London, United Kingdom | Internship | 30&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002) |
 | **Nordhealth** | Graduate/Entry-level Site Reliability Engineer | Helsinki (remote), Finland | Graduate | 28&nbsp;Nov | [Apply](https://careers.nordhealth.com/jobs/8810080-graduate-entry-level-site-reliability-engineer) |
 | **Clifford Chance** | Praktikant\*in / Werkstudent\*in im Bereich IT-Support - Düsseldorf | Düsseldorf, Germany | Working student | 26&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/CliffordChance/744000163850580) |

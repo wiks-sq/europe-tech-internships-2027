@@ -1,17 +1,15 @@
 # Product and UX: internships and graduate jobs in Europe
 
-86 open roles, checked 29 December 2026. Newest first. [← Back to the full list](../README.md)
+85 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **HP** | Business and Product Operations Graduate | Sant Cugat del Valles, Spain | Graduate | 25&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-and-Product-Operations-Graduate_UNI4625-1) |
 | **Bosch** | Praktikum im Bereich User Experience - UX-Design oder User Research | Stuttgart, Germany | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168684249) |
 | **Magellan** | Assistant Product Owner, stage de fin d'études \[Luxe-Retail\] | Paris, France | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Magellan/744000168760501) |
 | **SolarWinds** | User Experience Intern | Brno, Czechia | Internship | 23&nbsp;Dec | [Apply](https://jobs.solarwinds.com/job-detail/?gh_jid=4765790005&gh_jid=4765790005) |
 | **Netatmo** | Technical Product Owner | Boulogne-Billancourt, France | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netatmo/744000168712189) |
 | **Sky** | STAGE CURRICULARE - Junior Product Designer | Milan, Italy | Internship | 22&nbsp;Dec | [Apply](https://sky.wd3.myworkdayjobs.com/sky_careers/job/Milan-Monte-Penice/STAGE-CURRICULARE---Junior-Product-Designer_R0059739) |
 | **Cheerz** | Stagiaire Product Manager | Paris, France | Internship | 22&nbsp;Dec | [Apply](https://jobs.lever.co/cheerz/7f5a1391-c676-4c65-b524-b34ec922ef68) |
-| **Decathlon Digital FR** | Stagiaire - Digital Product Manager \[Student\] | Lille - Btwin Village, France | Internship | 22&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/5087244101) |
 | **Bosch** | Pflichtpraktikum Produktmanagement und Digitalstrategie | München, Germany | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168496857) |
 | **Bosch** | Praktikum UX/UI Design | Wien, Austria | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168479372) |
 | **Flagright.Com** | Product Operations Intern | London (remote), United Kingdom | Internship | 22&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/flagright.com/b372f2b5-71d1-462f-a63e-f54ab9992d37) |
@@ -41,7 +39,6 @@
 | **DeepHealth** | Product Manager Intern X-Ray | Paris, France | Internship | 09&nbsp;Dec | [Apply](https://deephealth.recruitee.com/o/product-manager-intern-x-ray) |
 | **the nu company** | Werkstudent:in Produktmanagement ab Februar ’27 | Leipzig, Germany | Working student | 09&nbsp;Dec | [Apply](https://the-nu-company-gmbh.jobs.personio.de/job/2928581) |
 | **NN Group** | UX/UI Trainee | Budapest, Hungary | Graduate | 03&nbsp;Dec | [Apply](https://nngroup.wd3.myworkdayjobs.com/WDExternal/job/Budapest/UX-UI-Trainee_REQ2709564) |
-| **P1 Travel** | Stage UX Designer | Leiden, Netherlands | Internship | 02&nbsp;Dec | [Apply](https://p1travel.recruitee.com/o/stage-ux-designer) |
 | **StepStone Group** | 2027 Product Management and Investor Relations Intern | Zurich, Switzerland | Internship | 02&nbsp;Dec | [Apply](https://www.stepstonegroup.com/current-opportunities/?gh_jid=8438276) |
 | **Bosch** | Praktikum UX/UI Design – Enterprise Applications & Generative AI | Stuttgart, Germany | Internship | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164767853) |
 | **Bosch** | Praktikum im Bereich UI/UX - Design | München, Germany | Internship | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164822636) |
@@ -54,9 +51,12 @@
 | **Securitize** | Product Intern | Madrid, Spain | Internship | 19&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/securitize/jobs/4514629009) |
 | **Renesas Electronics** | Working Student: Technical Product Management Inductive Position Sensing (15h/week) | Graz, Austria | Working student | 19&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/renesaselectronics/744000162480896) |
 | **Reev** | Internship - Product Management | München, Germany | Internship | 18&nbsp;Nov | [Apply](https://reev.jobs.personio.de/job/2895130) |
+| **Quantum-Systems** | Working Student / Intern - Product Management, Air Domain | Gilching, Germany | Working student | 12&nbsp;Nov | [Apply](https://career.quantum-systems.com/o/working-student-intern-product-management-air-domain-mfd) |
 | **Theodo** | Associate Product Manager - Stage de fin d'études Paris - Theodo AI-Modernisation | Paris, France | Internship | 10&nbsp;Nov | [Apply](https://jobs.lever.co/theodo/65c3caf9-146b-48eb-95b3-07fe92996277) |
+| **UNS** | Product Design Internship Jan/Feb 2027 | Amsterdam, Netherlands | Internship | 09&nbsp;Nov | [Apply](https://unstudio.recruitee.com/o/product-design-internship-janfeb-2027) |
 | **Kpler** | Product Analyst Intern – Price & Transaction | Paris, France | Internship | 09&nbsp;Nov | [Apply](https://jobs.lever.co/kpler/7c05bdbd-4fe3-4063-9a81-3c80abe0b661) |
 | **SAP** | Working Student – Platform User Experience Research | Walldorf, Germany | Working student | 06&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000160207757) |
+| **Quantum-Systems** | Working Student Product Management | Gilching, Germany | Working student | 05&nbsp;Nov | [Apply](https://career.quantum-systems.com/o/working-student-product-management-mfd) |
 | **ABRIO** | Praktikum UX/UI Design | Frankfurt, Germany | Internship | 04&nbsp;Nov | [Apply](https://abriogmbh.recruitee.com/o/praktikum-uxui-design-mwd-3) |
 | **ABRIO** | Werkstudent UX/UI Design | Frankfurt, Germany | Working student | 04&nbsp;Nov | [Apply](https://abriogmbh.recruitee.com/o/werkstudent-uxui-design-mwd-3) |
 | **NBCUniversal** | Product Management UX Intern (Hayu) | London, United Kingdom | Internship | 04&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000159681142) |
@@ -68,7 +68,6 @@
 | **Match Group** | Product Design Internship | Ghent, Belgium | Internship | 28&nbsp;Oct | [Apply](https://jobs.lever.co/matchgroup/de73e4f5-36d3-4b32-9474-e063aa5f585d) |
 | **SMIGHT** | Masterarbeit: UX Design und Nutzerhilfe | Karlsruhe, Germany | Thesis | 28&nbsp;Oct | [Apply](https://smight-gmbh.jobs.personio.de/job/2864252) |
 | **Match Group** | Product Internship | Ghent, Belgium | Internship | 28&nbsp;Oct | [Apply](https://jobs.lever.co/matchgroup/ea935282-60f4-4fbf-a955-32002ccc74e1) |
-| **IONOS** | Working Student - Technical Product Manager (hybrid) | Romania | Working student | 23&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5014906101) |
 | **Flossbach von Storch** | Werkstudent Portfolio Management Systems – Product Management | Köln, Germany | Working student | 22&nbsp;Oct | [Apply](https://flossbach-von-storch-ag.jobs.personio.de/job/2855926) |
 | **Sopra Steria** | Stage - Consultant Digital Product Passport - Colomiers | Colomiers, France | Internship | 21&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000156749314) |
 | **Socialpoint** | Product Manager Intern | Barcelona, Spain | Internship | 09&nbsp;Oct | [Apply](https://job-boards.greenhouse.io/spcareers/jobs/6210674004) |

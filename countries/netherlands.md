@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in the Netherlands
 
-58 open roles, checked 29 December 2026. Newest first. [← Back to the full list](../README.md)
+58 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -27,6 +27,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Athora Netherlands** | Werkstudent Pricing & Data Analytics | Amsterdam | Working student | 24&nbsp;Dec | [Apply](https://athora.recruitee.com/o/werkstudent-pricing-data-analytics) |
 | **KPMG Nederland** | Stagiair(e) Reporting P&C - Data Science & Pay Equity Analytics | Amstelveen | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KPMGNederland/744000168701859) |
 | **ING** | Internship - Generative AI Product Testing | Amsterdam | Internship | 22&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Generative-AI-Product-Testing_REQ-10126496) |
 | **Sia** | VIE Data Science & AI - Amsterdam | Amsterdam | Graduate | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000168513729) |
@@ -35,7 +36,7 @@
 | **Syngenta Group** | Internship - Pipeline Data Science | Enkhuizen | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SyngentaGroup/744000167175266) |
 | **Constanter Philanthropy Services** | Prompt Engineer and AI Solutions Intern | Amsterdam | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ConstanterPhilanthropyServices/744000166934739) |
 | **Deloitte Netherlands** | Werkstudent Diversity, Equity & Inclusion – Data Analytics focus | Amsterdam | Working student | 08&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeloitteNetherlands/744000166010105) |
-| **Creative Clicks** | AI Operations Intern | Amsterdam | Internship | 08&nbsp;Dec | [Apply](https://creativeclicks.recruitee.com/o/ai-operations-intern) |
+| **Creative Clicks** | Performance Marketing & AI Automation Intern | Amsterdam | Internship | 08&nbsp;Dec | [Apply](https://creativeclicks.recruitee.com/o/performance-marketing-ai-automation-intern) |
 | **Matt Sleeps** | AI & Automation Stagiair - februari - juni '27 | Amsterdam | Internship | 06&nbsp;Dec | [Apply](https://matt.recruitee.com/o/ai-automation-stagiair-februari-juni-27) |
 | **De Brauw Blackstone Westbroek** | Werkstudent - Data, Privacy & Platform Enforcement | Amsterdam | Working student | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeBrauwBlackstoneWestbroek1/744000164819279) |
 | **Metyis** | Data Engineering Intern | Amsterdam | Internship | 02&nbsp;Dec | [Apply](https://metyisag.recruitee.com/o/data-engineering-intern-3) |
@@ -50,7 +51,6 @@
 | **Hunter Douglas** | Data Engineering Intern - February 2027 | Rotterdam | Internship | 02&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/talentprograms/jobs/8160267003) |
 | **Breinstein detachering** | Traineeship Data Analytics & AI (hbo) | Amsterdam | Graduate | 26&nbsp;Oct | [Apply](https://breinstein.recruitee.com/o/traineeship-data-analytics-ai-hbo) |
 | **Ascom** | Stagiair Business Improvement & AI | Utrecht | Internship | 23&nbsp;Oct | [Apply](https://career.ascom.com/jobs/8607362-stagiair-business-improvement-ai) |
-| **Moore MKW** | Werkstudent AI-adoptie & Verandermanagement | Enschede | Working student | 25&nbsp;Sep | [Apply](https://mooremkw.recruitee.com/o/werkstudent-ai-adoptie-verandermanagement) |
 | **IMC Trading** | Deep Learning Research Intern - Summer 2027 - Amsterdam | Amsterdam | Internship | 06&nbsp;Jul | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4912874101) |
 | **HSO Group** | Trainee Consultant Microsoft CE & AI (maart 2027 Program) | Veenendaal | Graduate | 2025-12-16 | [Apply](https://job-boards.eu.greenhouse.io/hsogroupbv/jobs/4736524101) |
 
@@ -78,7 +78,7 @@
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **Matchlab** | Stage UX/UI & Visual Design | Utrecht | Internship | 10&nbsp;Dec | [Apply](https://careers.match-lab.nl/o/stage-uxui-visual-design) |
-| **P1 Travel** | Stage UX Designer | Leiden | Internship | 02&nbsp;Dec | [Apply](https://p1travel.recruitee.com/o/stage-ux-designer) |
+| **UNS** | Product Design Internship Jan/Feb 2027 | Amsterdam | Internship | 09&nbsp;Nov | [Apply](https://unstudio.recruitee.com/o/product-design-internship-janfeb-2027) |
 | **Hunter Douglas** | Product Management Intern - February 2027 | Rotterdam | Internship | 02&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/talentprograms/jobs/8159008003) |
 | **Databricks** | Product Management Intern (2027) - Amsterdam | Amsterdam | Internship | 2025-08-29 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8133715002) |
 | **Databricks** | Product Manager, New Grad (2027) - Amsterdam | Amsterdam | Graduate | 2025-08-29 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8133727002) |

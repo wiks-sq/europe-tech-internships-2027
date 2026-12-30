@@ -1,11 +1,12 @@
 # Tech internships and graduate jobs in the United Kingdom
 
-102 open roles, checked 29 December 2026. Newest first. [← Back to the full list](../README.md)
+98 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Techary** | Graduate Developer | Orpington | Graduate | 29&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/techary/jobs/5015838101) |
 | **Take-Two Interactive** | ERP Systems Analyst Intern | London | Internship | 17&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494555) |
 | **Woven by Toyota** | Software Engineer, Data Search (Internship) | London | Internship | 07&nbsp;Dec | [Apply](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587) |
 | **Acturis** | Graduate Integration Developer, Birmingham | Birmingham | Graduate | 01&nbsp;Dec | [Apply](https://careers.acturis.com/o/graduate-integration-developer-birmingham) |
@@ -36,8 +37,6 @@
 | **Fanvue** | Software Engineer (Intern) | London (remote) | Internship | 14&nbsp;Sep | [Apply](https://jobs.ashbyhq.com/fanvue.com/9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce) |
 | **Qube Research & Technologies** | 2027 - Internship, Software Engineering and Quantitative Development | London | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002) |
 | **Synack** | Graduate Software Engineer | Remote in the UK | Graduate | 01&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/synack/jobs/8165010) |
-| **Stripe** | Software Engineer, Intern | London | Internship | 31&nbsp;Aug | [Apply](https://stripe.com/jobs/search?gh_jid=8130867) |
-| **Palantir** | Forward Deployed Infrastructure Engineer, New Grad - UK Government | London | Graduate | 31&nbsp;Aug | [Apply](https://jobs.lever.co/palantir/cadc0eb2-2703-43e4-8e4f-41edf5b071c6) |
 | **Optiver** | Software Engineer Internship (2027 Start) | London | Internship | 17&nbsp;Aug | [Apply](https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002) |
 | **DV Trading** | Software Engineer Intern - Summer 2027 (DV Commodities) | London | Internship | 10&nbsp;Aug | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4719125005) |
 | **Hudson River Trading** | Software Engineering Internship (C++ or Python) – Summer 2027 | Austin | Internship | 13&nbsp;Jul | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083) |
@@ -54,7 +53,6 @@
 | **Point72** | Macro Data Analyst Internship | London | Internship | 14&nbsp;Dec | [Apply](https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002) |
 | **Aptura** | AI Operations Intern | London | Internship | 03&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/aptura/ebad3d70-496d-4e81-a790-8674b0e9d147) |
 | **SOCOTEC UK & Ireland** | Part Time AI Internship | Altrincham | Internship | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000165009689) |
-| **Frasers Group** | Trainee Data Analyst - Elevation Programme | Shirebrook | Graduate | 13&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/FrasersGroup/744000161518641) |
 | **PhysicsX** | Data Science Intern - Summer 2027 | London | Internship | 11&nbsp;Nov | [Apply](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5033938101) |
 | **Addepar** | Data Projects Intern - Summer 2027 | Edinburgh | Internship | 10&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8935678002) |
 | **Addepar** | Portfolio Data Analyst Intern - Summer 2027 | Edinburgh | Internship | 10&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8910310002) |
@@ -96,13 +94,11 @@
 | **PQShield** | Internship - Hardware Engineer (Placement Year 2027) | Oxford preferred | Internship | 26&nbsp;Nov | [Apply](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) |
 | **Cambridge Consultants** | PhD Robotics Engineering Internship (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995823101) |
 | **Cambridge Consultants** | RF Engineering Internship, Telecommunications - Summer Placement (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989454101) |
-| **Cambridge Consultants** | RF & Electronics Engineering Internship - Summer Placement (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4981237101) |
 | **Cambridge Consultants** | RF Systems Engineering Internship, Telecommunications (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989440101) |
 | **Cambridge Consultants** | Electronics Engineering Internship - Summer Placement (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989398101) |
 | **Cambridge Consultants** | Graduate Electronics & Software Engineer (2027 start) | United Kingdom | Graduate | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4908205101) |
 | **Cambridge Consultants** | PhD RF Engineering Internship - Defence & Security (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995798101) |
 | **Cambridge Consultants** | RF Engineering Internship, Defence & Security - Summer Placement (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995790101) |
-| **Cambridge Consultants** | Electronics Systems Engineering Internship - Summer Placement (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989420101) |
 | **Cambridge Consultants** | Graduate Electronics Engineer - (2027 start) | United Kingdom | Graduate | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4976268101) |
 | **Cambridge Consultants** | Electronics Engineering Internship - 6 or 12 months (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4988779101) |
 | **Cambridge Consultants** | Graduate Electronics Engineer - RF (2027 start) | United Kingdom | Graduate | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4981203101) |

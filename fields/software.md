@@ -1,15 +1,15 @@
 # Software engineering: internships and graduate jobs in Europe
 
-265 open roles, checked 29 December 2026. Newest first. [← Back to the full list](../README.md)
+253 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Techary** | Graduate Developer | Orpington, United Kingdom | Graduate | 29&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/techary/jobs/5015838101) |
 | **Teads** | Join our Software Engineer Intern & Assistant Network | Montpellier, France | Internship | 28&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/teads1/jobs/5089557101) |
 | **Eneba** | Software Engineer (paid internship) | Kaunas, Lithuania | Internship | 28&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/eneba/7165fca1-a4a9-4dde-a4fd-2d2e2a7ada60) |
 | **Sopra Steria** | Stage – Développeur(se) Java / Cobol - Services Financiers - Nantes | Nantes, France | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168866841) |
 | **Eurofins** | Stage - Ingénieur Informatique / Business Analyst - Nantes (44) | Nantes, France | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000168896309) |
 | **Sopra Steria** | Stage - Ingénieur Full Stack - Services Financiers - Nantes | Nantes, France | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168869998) |
-| **HR Dpt.** | Werkstudent IT, Digitalisierung & KI | Berlin, Germany | Working student | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/HRDpt/744000168710800) |
 | **Mismo** | Stage - Développeur(euse) full-stack et Innovation IA | La Chapelle sur Erdre, France | Internship | 23&nbsp;Dec | [Apply](https://mismo.recruitee.com/o/stage-developpeureuse-full-stack-et-innovation-ia-1) |
 | **Ag** | Intern System Integration Developer | Gdansk, Poland | Internship | 23&nbsp;Dec | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/Gdansk/Intern-System-Integration-Developer_JR10468096) |
 | **Gerresheimer** | Werkstudent Backend-Entwicklung – Digital Manufacturing & IIoT | Pfreimd, Germany | Working student | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Gerresheimer/744000168724494) |
@@ -19,7 +19,6 @@
 | **Outsight** | Intrernship - Software Engineer Perception | Paris, France | Internship | 21&nbsp;Dec | [Apply](https://jobs.lever.co/outsight/89dee3ea-e9ad-4324-8c87-8843fbcd076e) |
 | **VusionGroup** | Solution Engineer (Intern) | Alcobendas, Spain | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/VusionGroupSA/744000168213263) |
 | **Sungrow** | IT Application & Data Support Intern - Germany | Munich, Germany | Internship | 21&nbsp;Dec | [Apply](https://sungrow-emea.jobs.personio.de/job/2946225) |
-| **HP** | Graduate Software Robotics Engineer | Sant Cugat del Valles, Spain | Graduate | 19&nbsp;Dec | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Software-Robotics-Engineer_UNI2670) |
 | **Natixis in Portugal** | IT Intern \| Natixis Trainee Program 2027 S1 | Moscavide, Portugal +1 more | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167610739) |
 | **ENERVIE – Südwestfalen Energie…** | Werkstudent IT-Sicherheit | Hagen-Garenfeld, Germany | Working student | 17&nbsp;Dec | [Apply](https://enerviesudwestfalenenergieundwasserag.recruitee.com/o/werkstudent-it-sicherheit-wmd) |
 | **Sopra Steria** | Stage - Développeur/se - Java - Business Line Développement Régional - Clermont-Ferrand | Aubière, France | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000167648333) |
@@ -27,9 +26,7 @@
 | **Sopra Steria** | Stage - Développeur(se) Full Stack & IA agentique - Air Traffic Management - Toulouse | Colomiers, France | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000167646628) |
 | **Cimcorp** | Software Engineer Summer Trainees | Ulvila, Finland | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Cimcorp/744000167596769) |
 | **Meritis** | Stage PFE - Java/Angular | Paris, France | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Meritis/744000167690479) |
-| **Devoteam** | Stage de fin d’études – Consultant.e Hyperautomation / RPA Engineer | Levallois-Perret, France | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Devoteam/744000167636979) |
 | **ING** | INTERNSHIP - IT Infrastructure, Cybersecurity & Project Management | Luxembourg (Siège Lux House), Luxembourg | Internship | 17&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Luxembourg-Sige-Lux-House/INTERNSHIP---IT-Infrastructure--Cybersecurity---Project-Management_REQ-10125009) |
-| **SAP** | Working Student – Software Development in Sports Technology | St.Leon-Rot, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167418918) |
 | **ALTEN** | V.I.E C++ Simulation Developer | Manching, Germany | Graduate | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000167365449) |
 | **SAP** | Werkstudent – Software Developer \| Customer Industry Solutions (CIS) | Walldorf, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167484607) |
 | **Wolt** | Software Engineering Summer Internship 2027 (Helsinki) | Helsinki, Finland | Internship | 16&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8414461) |
@@ -165,7 +162,6 @@
 | **Sopra Steria** | Stage - Développeur/se Fullstack Java/Angular - Aéroline - Toulon | Six-Fours-les-Plages, France | Internship | 26&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000157769354) |
 | **Sopra Steria** | Stage - Développeur/euse Java - Aix-en-Provence | Aix-en-Provence, France | Internship | 26&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000157768239) |
 | **FIR e. V. an der RWTH Aachen** | Bachelor- oder Masterarbeit: Strukturiertes Projektmanagement für ERP-Projekte | Aachen, Germany | Thesis | 23&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/FIREVAnDerRWTHAachen/744000157408364) |
-| **ADEO siège** | \[STAGE\] Développeur fullstack | Ronchin, France | Internship | 23&nbsp;Oct | [Apply](https://jobs.adeoservices.com/jobs/8607762-stage-developpeur-fullstack-h-f) |
 | **Sopra Steria** | Stage - Ingénieur(e) Développement d’Applications pour la Surveillance de l’Espace - Spatial… | Toulouse, France | Internship | 23&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000157458269) |
 | **Coface** | Stage - Software Engineer Python | Bois-Colombes, France | Internship | 23&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Coface/744000157416704) |
 | **MongoDB** | 2027 - Summer Software Engineer Intern, Dublin | Dublin, Ireland | Internship | 23&nbsp;Oct | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8267099) |
@@ -242,12 +238,6 @@
 | **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo Retail | Paris, France | Internship | 01&nbsp;Sep | [Apply](https://jobs.lever.co/theodo/4241268b-cf40-490f-bbce-1739ea316b8f) |
 | **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo | Paris, France | Internship | 01&nbsp;Sep | [Apply](https://jobs.lever.co/theodo/1ac86dcc-0d9f-4550-aff1-8d66f087312d) |
 | **Synack** | Graduate Software Engineer | Remote in the UK, United Kingdom | Graduate | 01&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/synack/jobs/8165010) |
-| **Stripe** | Software Engineer, Intern | London, United Kingdom +1 more | Internship | 31&nbsp;Aug | [Apply](https://stripe.com/jobs/search?gh_jid=8130867) |
-| **Stripe** | Software Engineer, New Grad - Frontend | Barcelona, Spain | Graduate | 31&nbsp;Aug | [Apply](https://stripe.com/jobs/search?gh_jid=8130927) |
-| **Palantir** | Forward Deployed Infrastructure Engineer, New Grad - UK Government | London, United Kingdom | Graduate | 31&nbsp;Aug | [Apply](https://jobs.lever.co/palantir/cadc0eb2-2703-43e4-8e4f-41edf5b071c6) |
-| **ALL IN GROUP** | Werkstudent Softwareentwicklung Frontend | München, Germany | Working student | 31&nbsp;Aug | [Apply](https://jobs.myposter.de/o/werkstudent-softwareentwicklung-frontend-muenchen) |
-| **OCTO Technology** | Stage - Développeur·euse·x - Java & Compilation Native/N | Paris, France | Internship | 31&nbsp;Aug | [Apply](https://jobs.smartrecruiters.com/OCTOTechnology/744000146517369) |
-| **Stripe** | Software Engineer, New Grad | Bucharest, Romania +1 more | Graduate | 31&nbsp;Aug | [Apply](https://stripe.com/jobs/search?gh_jid=8130922) |
 | **Optiver** | Software Engineer Internship (2027 Start) | London, United Kingdom +1 more | Internship | 17&nbsp;Aug | [Apply](https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002) |
 | **DV Trading** | Software Engineer Intern - Summer 2027 (DV Commodities) | London, United Kingdom | Internship | 10&nbsp;Aug | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4719125005) |
 | **IMC Trading** | Graduate Software Engineer (2027) | Aarhus, Denmark | Graduate | 31&nbsp;Jul | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4667814101) |

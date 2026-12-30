@@ -1,9 +1,10 @@
 # Hardware, embedded and robotics: internships and graduate jobs in Europe
 
-81 open roles, checked 29 December 2026. Newest first. [← Back to the full list](../README.md)
+82 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Renesas Electronics** | Analog IC Design Intern | Munich, Germany | Internship | 29&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/renesaselectronics/744000169227119) |
 | **Redcare Pharmacy** | Werkstudent Digital Design | Cologne, Germany | Working student | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Redcare-Pharmacy/744000168690939) |
 | **Rocket Factory Augsburg** | Intern Avionics Test | Augsburg, Germany | Internship | 22&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5087221101) |
 | **Bosch** | Praktikum Hardware Erprobungsdatenverwaltung | Wien, Austria | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168477589) |
@@ -15,6 +16,7 @@
 | **ALTEN** | V.I.E Engineer Robotics | Stade, Germany | Graduate | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000167627049) |
 | **Bosch** | Internship IoT, Software & GenAI | München, Germany | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167179938) |
 | **Eurofins** | Ingénieur.e Mécatronique en stage | Saint-Étienne, France | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167114708) |
+| **Quantum-Systems** | Master Thesis Student – Unsupervised Detection and Tracking of RF Emissions for Airborne… | Gilching, Germany | Thesis | 15&nbsp;Dec | [Apply](https://career.quantum-systems.com/o/master-thesis-student-unsupervised-detection-and-tracking-of-rf-emissions-for-airborne-spectrum-monitoring-mfd) |
 | **Almetra** | Robotics Engineering Intern | Berlin, Germany | Internship | 15&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/almetra/3d357392-b8b0-4cb2-9c81-82c877f09014) |
 | **Bosch** | Junior Managers Program (Trainee) - Start your Leadership Journey in R&D Semiconductors | Gerlingen, Germany | Graduate | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167201241) |
 | **Bosch** | Praktikum im Bereich IoT, Software & GenAI | München, Germany | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167176000) |
@@ -61,16 +63,15 @@
 | **Alice & Bob** | Quantum Compilation Intern | Paris, France | Internship | 19&nbsp;Oct | [Apply](https://jobs.lever.co/alice-bob/849e313f-10df-4f77-9246-26ad78177495) |
 | **Embodied AI** | Robotics Software and Integration - Internship | Lausanne, Switzerland | Internship | 07&nbsp;Oct | [Apply](https://embodiedai.teamtailor.com/jobs/8511850-robotics-software-and-integration-internship) |
 | **AUMOVIO** | Stagiaire en Électronique de Puissance — Analyse de Pannes & Guide de Diagnostic | Toulouse, France | Internship | 05&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000153462587) |
+| **Quantum-Systems** | Working Student Electronics Engineering | Gilching, Germany | Working student | 05&nbsp;Oct | [Apply](https://career.quantum-systems.com/o/working-student-electronics-engineering-mfd) |
 | **STARK** | Working Student – Hardware Engineering (UAS Propulsion & Power) | Germany | Working student | 02&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/skdse/jobs/4989459101) |
 | **Cambridge Consultants** | PhD Robotics Engineering Internship (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995823101) |
 | **Cambridge Consultants** | RF Engineering Internship, Telecommunications - Summer Placement (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989454101) |
-| **Cambridge Consultants** | RF & Electronics Engineering Internship - Summer Placement (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4981237101) |
 | **Cambridge Consultants** | RF Systems Engineering Internship, Telecommunications (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989440101) |
 | **Cambridge Consultants** | Electronics Engineering Internship - Summer Placement (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989398101) |
 | **Cambridge Consultants** | Graduate Electronics & Software Engineer (2027 start) | United Kingdom | Graduate | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4908205101) |
 | **Cambridge Consultants** | PhD RF Engineering Internship - Defence & Security (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995798101) |
 | **Cambridge Consultants** | RF Engineering Internship, Defence & Security - Summer Placement (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995790101) |
-| **Cambridge Consultants** | Electronics Systems Engineering Internship - Summer Placement (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989420101) |
 | **Cambridge Consultants** | Graduate Electronics Engineer - (2027 start) | United Kingdom | Graduate | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4976268101) |
 | **Cambridge Consultants** | Electronics Engineering Internship - 6 or 12 months (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4988779101) |
 | **Cambridge Consultants** | Graduate Electronics Engineer - RF (2027 start) | United Kingdom | Graduate | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4981203101) |

@@ -1,14 +1,12 @@
 # Tech internships and graduate jobs in Romania
 
-7 open roles, checked 29 December 2026. Newest first. [← Back to the full list](../README.md)
+4 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **Continental Group Sector ContiTech** | Internship - Engineering Applications IT Consultant - CTBC | Timișoara | Internship | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000166143177) |
-| **Stripe** | Software Engineer, Intern | Bucharest | Internship | 31&nbsp;Aug | [Apply](https://stripe.com/jobs/search?gh_jid=8130807) |
-| **Stripe** | Software Engineer, New Grad | Bucharest | Graduate | 31&nbsp;Aug | [Apply](https://stripe.com/jobs/search?gh_jid=8130922) |
 
 ## Data, AI and machine learning
 
@@ -26,5 +24,4 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **IONOS** | Working Student - Technical Product Manager (hybrid) | Romania | Working student | 23&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/ionos2/jobs/5014906101) |
 | **BearingPoint Romania** | Product Owner / Project Management Internship | Bucharest | Internship | 28&nbsp;Sep | [Apply](https://bearingpointromania.teamtailor.com/jobs/8465541-product-owner-project-management-internship) |

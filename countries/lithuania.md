@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Lithuania
 
-1 open role, checked 29 December 2026. Newest first. [← Back to the full list](../README.md)
+1 open role, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
