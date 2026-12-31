@@ -1,11 +1,12 @@
 # Tech internships and graduate jobs in Ireland
 
-6 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
+7 open roles, checked 31 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **SolarWinds** | Solutions Engineering Intern | Cork | Internship | 30&nbsp;Dec | [Apply](https://jobs.solarwinds.com/job-detail/?gh_jid=4767315005&gh_jid=4767315005) |
 | **Arista Networks** | Software Engineer Graduate 2026/2027 | Dublin | Graduate | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/AristaNetworks/744000168502639) |
 | **MongoDB** | 2027 - Summer Software Engineer Intern, Dublin | Dublin | Internship | 23&nbsp;Oct | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8267099) |
 | **Pinterest** | Software Engineering Intern 2027 (Dublin) | Dublin | Internship | 01&nbsp;Oct | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138034) |

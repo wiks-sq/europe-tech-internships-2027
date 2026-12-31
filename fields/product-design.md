@@ -1,9 +1,10 @@
 # Product and UX: internships and graduate jobs in Europe
 
-85 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
+84 open roles, checked 31 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Moveax** | Product Designer Intern | Roma, Italy | Internship | 30&nbsp;Dec | [Apply](https://careers.moveax.it/o/product-designer-intern) |
 | **Bosch** | Praktikum im Bereich User Experience - UX-Design oder User Research | Stuttgart, Germany | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168684249) |
 | **Magellan** | Assistant Product Owner, stage de fin d'études \[Luxe-Retail\] | Paris, France | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Magellan/744000168760501) |
 | **SolarWinds** | User Experience Intern | Brno, Czechia | Internship | 23&nbsp;Dec | [Apply](https://jobs.solarwinds.com/job-detail/?gh_jid=4765790005&gh_jid=4765790005) |
@@ -30,7 +31,6 @@
 | **AUMOVIO** | Pflichtpraktikum - Projekt- & Produktmanagement | Frankfurt am Main, Germany | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000167237791) |
 | **Bosch** | Pflichtpraktikum im Bereich Agile Softwareentwicklung, Automatisierung & KI | Abstatt, Germany | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167238770) |
 | **Bosch** | Internship Product Management Chassis | Karlsruhe, Germany | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166930595) |
-| **Agence du Numérique en Santé** | Stagiaire Assistant Product Owner – Santé.fr | Paris, France | Internship | 14&nbsp;Dec | [Apply](https://ans.recrutement.esante.gouv.fr/o/stagiaire-assistant-product-owner-santefr-hf) |
 | **Bosch** | Praktikum im Produktmanagement Fahrwerk | Karlsruhe, Germany | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166931519) |
 | **Sopra Steria** | Stage - Equipier(e) Agile dans un contexte multi-applications - Energie & Télécom - Rennes | Cesson-Sévigné (remote), France | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000166925848) |
 | **the nu company** | Pflichtpraktikum Produktmanagement ab Februar ’27 | Leipzig, Germany | Internship | 11&nbsp;Dec | [Apply](https://the-nu-company-gmbh.jobs.personio.de/job/2931690) |
@@ -81,7 +81,6 @@
 | **Sopra Steria** | Stage - UX, développement React et déploiement de Crimson PICS, solution numérique de gestion… | Toulouse, France | Internship | 21&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000150614209) |
 | **Anton Paar** | Werkstudent im Produktmanagement | Blankenfelde-Mahlow, Germany | Working student | 18&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/AntonPaar1/744000150347124) |
 | **Anton Paar** | Working student in product management | Blankenfelde-Mahlow, Germany | Working student | 18&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/AntonPaar1/744000150342214) |
-| **Winamax** | STAGE - UX/UI Designer | Paris, France | Internship | 01&nbsp;Sep | [Apply](https://jobs.lever.co/winamax/f714e9a7-80e1-41c5-9e78-9d158f6a587d) |
 | **Databricks** | Product Manager, New Grad (2027) - Berlin | Berlin, Germany | Graduate | 2025-08-29 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8145800002) |
 | **Databricks** | Product Management Intern (2027) - Amsterdam | Amsterdam, Netherlands | Internship | 2025-08-29 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8133715002) |
 | **Databricks** | Product Management Intern (2027) - Berlin | Berlin, Germany | Internship | 2025-08-29 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002) |

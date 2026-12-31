@@ -1,9 +1,11 @@
 # Security, cloud and IT: internships and graduate jobs in Europe
 
-86 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
+84 open roles, checked 31 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **ING** | Internship - Azure Devops CICD | Amsterdam, Netherlands | Internship | 31&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/HBP-Amsterdam---Haarlerbergpark/Internship---Azure-Devops-CICD_REQ-10126768) |
+| **Emma – The Sleep Company** | Security Operations Intern | Frankfurt, Germany | Internship | 30&nbsp;Dec | [Apply](https://jobs.lever.co/emma-sleep/16327199-dead-467a-b773-e098ac9a69e7) |
 | **Wavestone** | Cloud & IA - Consultant·e Junior en Transformation Digitale - CTO Advisory – stage de fin… | Paris, France | Internship | 29&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000169196119) |
 | **Wavestone** | Cloud: Comment adapter les systèmes d'information aux enjeux de résilience et de souveraineté… | Paris, France | Internship | 29&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000169195510) |
 | **Wavestone** | Comment faire du Cloud un levier de transformation du système d'information ? (Stage de fin… | Paris, France | Internship | 29&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000169195789) |
@@ -27,10 +29,10 @@
 | **Bertelsmann** | SOC Analyst Intern | Riga, Latvia | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167743534) |
 | **Take-Two Interactive** | IT Support Intern | London, United Kingdom | Internship | 17&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494553) |
 | **Almond** | Stage - Cloud Security — Sécuriser un environnement cloud en continu, de la configuration à… | Sèvres, France | Internship | 17&nbsp;Dec | [Apply](https://careers.almond.eu/jobs/8906762-stage-cloud-security-securiser-un-environnement-cloud-en-continu-de-la-configuration-a-l) |
-| **Sopra Steria** | Stage - Consultant(e) Stratégie - Cybersécurité - Île-De-France | Courbevoie (remote), France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000167439629) |
 | **Wavestone** | Évolution des infrastructures réseau: quels enjeux pour les organisations ? (Stage de fin… | Paris, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167372573) |
 | **Wavestone** | Comment moderniser les infrastructures cloud face aux défis technologiques et… | Paris, France | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167373774) |
 | **GALVANY** | Werkstudent Cloud Monitoring | Berlin, Germany | Working student | 16&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/galvany/3489ec4b-f6f7-40f1-a579-671650e06804) |
+| **Ciena** | EMEA Network Engineer - New Grad | Several cities, Poland | Graduate | 12&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Remote-Poland/EMEA-Network-Engineer---New-Grad_R032021) |
 | **Netcompany** | Student Assistant, Netcompany Service Desk | Copenhagen, Denmark | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166607335) |
 | **Netcompany** | Student Assistant, Netcompany IT Security | Copenhagen, Denmark | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166600144) |
 | **Sopra Steria** | Stage - Ingénieur/e Cybersécurité - Le Plessis-Robinson / Rungis | Le Plessis-Robinson, France | Internship | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000166680119) |
@@ -42,12 +44,10 @@
 | **Sopra Steria** | Stage: Consultant/e Cybersécurité GRC - Défense & Sécurité - Le Plessis Robinson | Le Plessis-Robinson (remote), France | Internship | 07&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000165715824) |
 | **Sia** | Stage de fin d'études - Cybersecurity & AI Trust | Paris, France | Internship | 07&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000165772480) |
 | **Sia** | Stage de fin d'études - Cybersecurity Software Engineer | Paris, France | Internship | 07&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000165800144) |
-| **Sia** | Final year internship - DevOps / Platform Engineer | Paris, France | Internship | 04&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000165200856) |
 | **SAP** | Working Student - Project Management: Sovereign Cloud Alliances | St.Leon-Rot, Germany | Working student | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164992058) |
 | **Sopra Steria** | Graduate Program Cloud Computing | bundesweit, Germany | Graduate | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000165039387) |
 | **Graphcore** | Cloud Software Engineering Intern | Gdańsk, Poland | Internship | 02&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) |
 | **Meteoria** | Stage Support IT - Cybersécurité et IA | Paris, France | Internship | 02&nbsp;Dec | [Apply](https://meteoria.recruitee.com/o/stage-support-it-cybersecurite-et-ia-hf) |
-| **Sopra Steria** | Stage - Chef/fe de projet - Cybersécurité - Toulouse | Colomiers (remote), France | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000164384748) |
 | **Qube Research & Technologies** | 2027 – Placement Year Internship, Networks Site Reliability Engineer | London, United Kingdom | Internship | 30&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002) |
 | **Nordhealth** | Graduate/Entry-level Site Reliability Engineer | Helsinki (remote), Finland | Graduate | 28&nbsp;Nov | [Apply](https://careers.nordhealth.com/jobs/8810080-graduate-entry-level-site-reliability-engineer) |
 | **Clifford Chance** | Praktikant\*in / Werkstudent\*in im Bereich IT-Support - Düsseldorf | Düsseldorf, Germany | Working student | 26&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/CliffordChance/744000163850580) |
@@ -77,12 +77,10 @@
 | **Almond** | Stage - Ingénieur Transformation Digitale Avant-Vente Cyber | Sèvres, France | Internship | 01&nbsp;Oct | [Apply](https://careers.almond.eu/jobs/8485615-stage-ingenieur-transformation-digitale-avant-vente-cyber-h-f) |
 | **Cambridge Consultants** | Graduate Cloud Software Engineer (2027 start) | United Kingdom | Graduate | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4908202101) |
 | **Cambridge Consultants** | Cloud Software Engineering Internship (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4988184101) |
-| **Almond** | Stage - Cybersouveraineté des infrastructures | Rennes, France | Internship | 01&nbsp;Oct | [Apply](https://careers.almond.eu/jobs/8485913-stage-cybersouverainete-des-infrastructures-h-f) |
 | **Doctrine** | STAGE - Junior SRE (Foundation squad) | Paris, France | Internship | 29&nbsp;Sep | [Apply](https://jobs.lever.co/doctrine/97e22df3-40b3-4aa9-b1d5-9225db256e45) |
 | **Bertelsmann** | Internship in Information Security Services | Luxembourg | Internship | 24&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000151659959) |
 | **ALTEN** | Stage Innovation: Ingénieur Réseaux 5G | Sèvres, France | Internship | 24&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000151640948) |
 | **Careers - ATEME** | Stage de fin d'études - Ingénieur(e) Systèmes & Réseaux | Rennes, France | Internship | 23&nbsp;Sep | [Apply](https://careers.ateme.com/jobs/8443384-stage-de-fin-d-etudes-ingenieur-e-systemes-reseaux) |
-| **DV Trading** | Security Engineer Intern - Summer 2027 | London, United Kingdom | Internship | 22&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4736603005) |
 | **Wavestone** | Consultant.e.s en Cybersécurité – Nantes - Stage de fin d'études | Nantes, France | Internship | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000148988599) |
 | **TTP** | Graduate Consultant - Cyber / AI - 2027 | Melbourn, United Kingdom | Graduate | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/TTP1/744000149036450) |
 | **ON2IT** | Traineeship Cybersecurity | Zaltbommel, Netherlands | Graduate | 10&nbsp;Sep | [Apply](https://on2it.recruitee.com/o/04-traineeship-cybersecurity) |

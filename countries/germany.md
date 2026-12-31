@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Germany
 
-229 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
+228 open roles, checked 31 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -56,7 +56,6 @@
 | **Gusti Leder** | Werkstudent IT Admin | Rostock | Working student | 21&nbsp;Oct | [Apply](https://gustileder.recruitee.com/o/werkstudent-it-admin-mwd-1) |
 | **AUMOVIO** | Praktikum - IT / Mitarbeit an Plattformen des Innovations- und Ideenmanagements | Regensburg | Internship | 20&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000156529079) |
 | **elunic** | Werkstudent:in - Forward Deployed Engineer \| eluna | München (remote) | Working student | 19&nbsp;Oct | [Apply](https://jobs.elunic.com/jobs/8567049-werkstudent-in-forward-deployed-engineer-m-w-d-eluna) |
-| **Roman Mayer GmbH Frankfurt** | Werkstudent/in Wirtschaftsinformatik – Remote | Homeoffice (remote) | Working student | 17&nbsp;Oct | [Apply](https://karriere.romanmayer.com/o/werkstudentin-wirtschaftsinformatik-remote-mwd) |
 | **Avelios Medical** | Intern Solution Engineering | Munich | Internship | 13&nbsp;Oct | [Apply](https://jobs.ashbyhq.com/avelios-medical/0316204d-feb1-4993-a31e-f2855b59d678) |
 | **ALL IN GROUP** | Werkstudent Softwareentwicklung Fullstack | München | Working student | 09&nbsp;Oct | [Apply](https://jobs.myposter.de/o/werkstudent-softwareentwicklung-fullstack-muenchen) |
 | **ALL IN GROUP** | Werkstudent Softwareentwicklung Backend | München | Working student | 09&nbsp;Oct | [Apply](https://jobs.myposter.de/o/werkstudent-softwareentwicklung-backend) |
@@ -71,6 +70,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Ag** | VIE - AI Research Engineer – Satellite Payload Data Processing | Immenstaad am Bodensee | Graduate | 30&nbsp;Dec | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/Immenstaad-am-Bodensee/VIE---AI-Research-Engineer---Satellite-Payload-Data-Processing--d-f-m-_JR10463611) |
 | **Ag** | Praktikant im Bereich Generative AI & Intelligent Process Automation | Manching | Internship | 29&nbsp;Dec | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/Manching/Praktikant--d-m-w--im-Bereich-Generative-AI---Intelligent-Process-Automation_JR10467160) |
 | **Enpal** | Praktikant:in für Strategische Projekte & Business Analytics | Berlin | Internship | 28&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/enpal/bf58d43e-5fb4-49f9-b10a-fed0f280e74d) |
 | **Enpal** | Intern – Automation, AI & Data Analytics | Berlin | Internship | 28&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/enpal/0e6926db-1e7a-4503-9da2-5d0055793d4f) |
@@ -164,6 +164,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Emma – The Sleep Company** | Security Operations Intern | Frankfurt | Internship | 30&nbsp;Dec | [Apply](https://jobs.lever.co/emma-sleep/16327199-dead-467a-b773-e098ac9a69e7) |
 | **TRUSTEQ** | Cybersecurity & AI Intern / Working Student | München | Working student | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948796) |
 | **TRUSTEQ** | Cloud & Software Engineering Working Student | Köln | Working student | 23&nbsp;Dec | [Apply](https://trusteq-gmbh.jobs.personio.de/job/2948791) |
 | **SAP** | Working Student - SAP HANA Cloud Infrastructure | Berlin | Working student | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168239449) |
@@ -200,8 +201,6 @@
 | **FUTRUE Neurosciences** | Working Student Soldering & PCB Assembly | Garching | Working student | 04&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/futrue-neuroscience/dcfbd62f-0cfe-412e-882e-dec8807daa70) |
 | **KOSTAL Group** | Werkstudent Elektronik | Dortmund | Working student | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KOSTALGroup/744000165041741) |
 | **KOSTAL Group** | Werkstudent Hardware-Entwicklung | Dortmund | Working student | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KOSTALGroup/744000165041762) |
-| **Delta Electronics** | Working Student - Robotics & Application Development | Stuttgart | Working student | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeltaElectronics/744000164800039) |
-| **Delta Electronics** | Working Student - Marketing & Sales Support, Robotics | Stuttgart | Working student | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeltaElectronics/744000164798770) |
 | **AUMOVIO** | Pflichtpraktikum - IT Service, Hardware Lifecycle & IT-Projekte | Ingolstadt | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000164279330) |
 | **Finetech** | Werkstudent/in Hardware Engineering | Berlin | Working student | 20&nbsp;Nov | [Apply](https://finetech.jobs.personio.de/job/2898442) |
 | **Bosch** | Werkstudent im Testlabor – Hardware & Automation | Hildesheim | Working student | 11&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161082579) |

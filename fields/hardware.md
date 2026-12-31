@@ -1,9 +1,10 @@
 # Hardware, embedded and robotics: internships and graduate jobs in Europe
 
-82 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
+80 open roles, checked 31 December 2026. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **ADVENS** | STAGE PFE 2027 - Analyste SOC - Rennes | Rennes, France | Internship | 30&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ADVENS/744000169386149) |
 | **Renesas Electronics** | Analog IC Design Intern | Munich, Germany | Internship | 29&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/renesaselectronics/744000169227119) |
 | **Redcare Pharmacy** | Werkstudent Digital Design | Cologne, Germany | Working student | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Redcare-Pharmacy/744000168690939) |
 | **Rocket Factory Augsburg** | Intern Avionics Test | Augsburg, Germany | Internship | 22&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5087221101) |
@@ -37,8 +38,6 @@
 | **KOSTAL Group** | Werkstudent Elektronik | Dortmund, Germany | Working student | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KOSTALGroup/744000165041741) |
 | **KOSTAL Group** | Werkstudent Hardware-Entwicklung | Dortmund, Germany | Working student | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KOSTALGroup/744000165041762) |
 | **Lely** | Meewerkstage: Robotica & Digital Twins – Bouw mee aan de toekomst van autonome landbouw | Maassluis, Netherlands | Internship | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Lely1/744000165012985) |
-| **Delta Electronics** | Working Student - Robotics & Application Development | Stuttgart, Germany | Working student | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeltaElectronics/744000164800039) |
-| **Delta Electronics** | Working Student - Marketing & Sales Support, Robotics | Stuttgart, Germany | Working student | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeltaElectronics/744000164798770) |
 | **AUMOVIO** | Pflichtpraktikum - IT Service, Hardware Lifecycle & IT-Projekte | Ingolstadt, Germany | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000164279330) |
 | **Bosch** | Extracurricular Internship: Embedded Firmware Support & GUI Developer | Ovar, Portugal | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164239489) |
 | **Bosch** | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision | Ovar, Portugal | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
@@ -52,7 +51,6 @@
 | **Bosch** | PLC- és robotprogramozó gyakornok | Hatvan, Hungary | Internship | 10&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000160810909) |
 | **Fiducial** | Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration & Field Testing) | Delft (remote), Netherlands | Internship | 09&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/Fiducial/46daea96-33d3-4b52-8e03-a91cc8119947) |
 | **AUMOVIO** | Système de Contrôle Visuel Assisté pour carte électronique - Stage | Toulouse, France | Internship | 09&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000160622709) |
-| **Lucid Motors** | Stage de fin d’études en ingénierie logicielle embarquée, virtualisation et Digital Twin… | Toulouse, France | Internship | 06&nbsp;Nov | [Apply](https://lucidmotors.com/careers/search/5287204007?gh_jid=5287204007) |
 | **CERN** | Short Term Internship 2027 - Electronics Engineering | Geneva, Switzerland | Internship | 04&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/CERN/744000159632039) |
 | **120ft Factory AB** | Master's Thesis: Robot Learning from Operational Data | Stockholm, Sweden | Thesis | 03&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/120ft-factory/f731de27-4454-4e41-a017-5e9718a0bb07) |
 | **120ft Factory AB** | Master's Thesis: Robotic Screw Driving | Stockholm, Sweden | Thesis | 03&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/120ft-factory/2a082eab-9699-4c10-9687-c469d0b415c1) |

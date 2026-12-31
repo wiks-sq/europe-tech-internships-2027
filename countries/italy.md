@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Italy
 
-6 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
+7 open roles, checked 31 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -26,4 +26,5 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **Moveax** | Product Designer Intern | Roma | Internship | 30&nbsp;Dec | [Apply](https://careers.moveax.it/o/product-designer-intern) |
 | **Sky** | STAGE CURRICULARE - Junior Product Designer | Milan | Internship | 22&nbsp;Dec | [Apply](https://sky.wd3.myworkdayjobs.com/sky_careers/job/Milan-Monte-Penice/STAGE-CURRICULARE---Junior-Product-Designer_R0059739) |

@@ -1,12 +1,14 @@
 # Tech internships and graduate jobs in the United Kingdom
 
-98 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
+97 open roles, checked 31 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **Techary** | Graduate Developer | Orpington | Graduate | 29&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/techary/jobs/5015838101) |
+| **Ciena** | Software Engineering Internship (Summer 2027) | United Kingdom | Internship | 22&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineering-Internship--Summer-2027-_R032286) |
+| **Ciena** | Software Engineer - New Grad (UK) | United Kingdom | Graduate | 18&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineer---New-Grad--UK-_R032270) |
 | **Take-Two Interactive** | ERP Systems Analyst Intern | London | Internship | 17&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494555) |
 | **Woven by Toyota** | Software Engineer, Data Search (Internship) | London | Internship | 07&nbsp;Dec | [Apply](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587) |
 | **Acturis** | Graduate Integration Developer, Birmingham | Birmingham | Graduate | 01&nbsp;Dec | [Apply](https://careers.acturis.com/o/graduate-integration-developer-birmingham) |
@@ -36,7 +38,6 @@
 | **Figma** | Software Engineer Intern (London, United Kingdom) (Summer 2027) | London | Internship | 14&nbsp;Sep | [Apply](https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004) |
 | **Fanvue** | Software Engineer (Intern) | London (remote) | Internship | 14&nbsp;Sep | [Apply](https://jobs.ashbyhq.com/fanvue.com/9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce) |
 | **Qube Research & Technologies** | 2027 - Internship, Software Engineering and Quantitative Development | London | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002) |
-| **Synack** | Graduate Software Engineer | Remote in the UK | Graduate | 01&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/synack/jobs/8165010) |
 | **Optiver** | Software Engineer Internship (2027 Start) | London | Internship | 17&nbsp;Aug | [Apply](https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002) |
 | **DV Trading** | Software Engineer Intern - Summer 2027 (DV Commodities) | London | Internship | 10&nbsp;Aug | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4719125005) |
 | **Hudson River Trading** | Software Engineering Internship (C++ or Python) – Summer 2027 | Austin | Internship | 13&nbsp;Jul | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083) |
@@ -66,7 +67,6 @@
 | **Ekimetrics** | 2027 Summer Internship July to Dec (6 Months) - Data Science & Marketing Effectiveness, London | London | Internship | 23&nbsp;Sep | [Apply](https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b) |
 | **Blenheim Chalcot** | Graduate Data Engineer | London | Graduate | 16&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207802) |
 | **Fospha** | Graduate Data Engineer | London | Graduate | 16&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/fosphamarketing/jobs/8207747) |
-| **Ekimetrics** | 2027 Internship (6 Months) - Data Science & Marketing Effectiveness, London | London | Internship | 14&nbsp;Sep | [Apply](https://jobs.lever.co/ekimetrics/8df1a768-c6b0-4082-9c41-b3171c0fb548) |
 | **Cambridge Consultants** | PhD AI Internship - 6 or 12 months (2026 or 2027 start) | United Kingdom | Internship | 2025-11-27 | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4700351101) |
 
 ## Security, cloud and IT
@@ -80,7 +80,6 @@
 | **TTP** | Summer Internship - Cyber / AI Consultant - 2027 | Melbourn | Internship | 02&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/TTP1/744000153148930) |
 | **Cambridge Consultants** | Graduate Cloud Software Engineer (2027 start) | United Kingdom | Graduate | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4908202101) |
 | **Cambridge Consultants** | Cloud Software Engineering Internship (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4988184101) |
-| **DV Trading** | Security Engineer Intern - Summer 2027 | London | Internship | 22&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4736603005) |
 | **TTP** | Graduate Consultant - Cyber / AI - 2027 | Melbourn | Graduate | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/TTP1/744000149036450) |
 | **Qube Research & Technologies** | 2027 – Internship, Infrastructure Engineer | London | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773447002) |
 | **Qube Research & Technologies** | 2027 Internship – Security Engineer | London | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002) |

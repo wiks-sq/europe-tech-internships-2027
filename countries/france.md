@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in France
 
-298 open roles, checked 30 December 2026. Newest first. [← Back to the full list](../README.md)
+286 open roles, checked 31 December 2026. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -91,8 +91,6 @@
 | **Sopra Steria** | Stage - Développeur(se) Java / Cobol - Services Financiers - Ile de France | Courbevoie | Internship | 16&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000149851049) |
 | **Datadog** | Software Engineering Intern | Paris | Internship | 08&nbsp;Sep | [Apply](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) |
 | **Artefact** | Stage Software Engineer - Paris | Paris | Internship | 07&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8785349002) |
-| **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo Retail | Paris | Internship | 01&nbsp;Sep | [Apply](https://jobs.lever.co/theodo/4241268b-cf40-490f-bbce-1739ea316b8f) |
-| **Theodo** | Software Engineer Fullstack - Stage de fin d'études Paris - Theodo | Paris | Internship | 01&nbsp;Sep | [Apply](https://jobs.lever.co/theodo/1ac86dcc-0d9f-4550-aff1-8d66f087312d) |
 
 ## Data, AI and machine learning
 
@@ -101,7 +99,6 @@
 | **Wavestone** | CTO, CIO & IA - Consultant·e Junior en Transformation Digitale – CTO/CIO Advisory - stage de… | Paris | Internship | 29&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000169195999) |
 | **Wavestone** | IA & SI – Consultant·e Junior - CTO Advisory - stage de fin d'études | Paris | Internship | 29&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000169195839) |
 | **Wavestone** | Comment créer de la valeur avec l'IA au sein du SI ? (Stage de fin d'études) | Paris | Internship | 29&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000169195441) |
-| **Devoteam** | Stage - Ingénieur(e) R&D Intelligence Artificielle | Levallois-Perret | Internship | 28&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Devoteam/744000169104629) |
 | **Eurofins** | Stage - Ingénieur Chef de Projets en Intelligence Artificielle - Nantes (44) | Nantes | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000168896089) |
 | **CRMA Aero Repair** | Stage Bac +5: Ingénieur Data & Performance Industrielle | Élancourt | Internship | 23&nbsp;Dec | [Apply](https://crmaaerorepair.teamtailor.com/jobs/8941132-stage-bac-5-ingenieur-data-performance-industrielle) |
 | **Wavestone** | Consultant·e Data et AI Engineer – Jeune diplômé·e - Nantes | Nantes | Graduate | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000168742619) |
@@ -134,7 +131,6 @@
 | **Sia** | Final year internship - Data Scientist & AI Consultant | Paris | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000166888951) |
 | **Egis Group** | Stage Ingénieur / Master 2 - Développement d’un agent IA pour l’automatisation de notices… | Grenoble | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/EgisGroup/744000166991369) |
 | **Stäubli** | Chargé de projet BI - stage | Faverges-Seythenex | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/StaubliGroup/744000166920989) |
-| **WPP Media** | Stage Consultant Data & Tech | Paris | Internship | 14&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/wppmedia/jobs/5509889008) |
 | **Harmattan AI** | Computer Vision Intern - Monocular Depth Estimation | Paris | Internship | 11&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/harmattan-ai/db6b2596-66a5-4dff-b006-37fa3e79b284) |
 | **Wavestone** | Analyste IA générative et agentique - Stage | Puteaux | Internship | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000166201659) |
 | **ALTEN** | Stage Innovation: Ingénieur Intelligence Artificielle / Système | Sèvres | Internship | 09&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000166219338) |
@@ -149,7 +145,6 @@
 | **Devoteam** | Stage - Consultant ServiceNow & Agents IA | Levallois-Perret | Internship | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Devoteam/744000164787289) |
 | **Sopra Steria** | Stage IA/DevOps Étude et mise en place d’un environnement d’intégration - Défense & Sécurité… | Le Plessis-Robinson | Internship | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000164768569) |
 | **Brut. France** | Alternance Data engineer - 1 an | Paris | Apprenticeship | 01&nbsp;Dec | [Apply](https://brutfrance.teamtailor.com/jobs/8818105-alternance-data-engineer-1-an) |
-| **Egis Group** | Internship / AI & Automation Engineer – Innovation | Guyancourt | Internship | 01&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/EgisGroup/744000164501230) |
 | **Cerfrance Brocéliande** | Stage Data et Power Query | RENNES CEDEX | Internship | 01&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/CerfranceBroceliande/744000164571659) |
 | **Wavestone** | Stage de fin d’études — Conception, déploiement et opérations des systèmes d’IA | Puteaux | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000164353750) |
 | **Wavestone** | Stage de fin d'études - Consultant·e Data et AI Engineer | Puteaux | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000164354862) |
@@ -187,7 +182,6 @@
 | **ALTEN** | Stage Innovation: Ingénieur Data Science | Valbonne | Internship | 10&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000160823634) |
 | **Loft Orbital Solutions** | Image Processing Intern: AI-Assisted Tools for CalVal | Toulouse | Internship | 10&nbsp;Nov | [Apply](https://jobs.lever.co/loftorbital/fc7d15c8-5055-48d7-8569-fd7668ed8ee2) |
 | **Almond** | Stage - Évaluation des modèles d’IA - Construire le benchmark Almond et un framework ML interne | Sèvres | Internship | 06&nbsp;Nov | [Apply](https://careers.almond.eu/jobs/8681547-stage-evaluation-des-modeles-d-ia-construire-le-benchmark-almond-et-un-framework-ml-interne-h-f) |
-| **Lucid Motors** | Stage de fin d’études en ingénierie logicielle et IA appliquée aux tests automobiles | Toulouse | Internship | 06&nbsp;Nov | [Apply](https://lucidmotors.com/careers/search/5287206007?gh_jid=5287206007) |
 | **MONEXT** | Stagiaire IA et Automatisation du Pilotage Produit | Aix-en-Provence | Internship | 06&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/MONEXT/744000160219769) |
 | **Sopra Steria** | Stage - IVQ - IA - Défense & Sécurité - Le Plessis Robinson | Le Plessis-Robinson | Internship | 05&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000159870119) |
 | **REXEL** | Stage - Data Scientist | Paris | Internship | 05&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000159840894) |
@@ -246,7 +240,6 @@
 | **Outsight** | Platform Engineering Intern | Paris | Internship | 21&nbsp;Dec | [Apply](https://jobs.lever.co/outsight/1d9d062c-2bec-48fd-9c66-967ad683e468) |
 | **Sopra Steria** | Stage - Analyste Threat Intelligence - Sciences Politiques - Cybersécurité - Toulouse | Colomiers (remote) | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000168253658) |
 | **Almond** | Stage - Cloud Security — Sécuriser un environnement cloud en continu, de la configuration à… | Sèvres | Internship | 17&nbsp;Dec | [Apply](https://careers.almond.eu/jobs/8906762-stage-cloud-security-securiser-un-environnement-cloud-en-continu-de-la-configuration-a-l) |
-| **Sopra Steria** | Stage - Consultant(e) Stratégie - Cybersécurité - Île-De-France | Courbevoie (remote) | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000167439629) |
 | **Wavestone** | Évolution des infrastructures réseau: quels enjeux pour les organisations ? (Stage de fin… | Paris | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167372573) |
 | **Wavestone** | Comment moderniser les infrastructures cloud face aux défis technologiques et… | Paris | Internship | 16&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167373774) |
 | **Sopra Steria** | Stage - Ingénieur/e Cybersécurité - Le Plessis-Robinson / Rungis | Le Plessis-Robinson | Internship | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000166680119) |
@@ -254,9 +247,7 @@
 | **Sopra Steria** | Stage: Consultant/e Cybersécurité GRC - Défense & Sécurité - Le Plessis Robinson | Le Plessis-Robinson (remote) | Internship | 07&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000165715824) |
 | **Sia** | Stage de fin d'études - Cybersecurity & AI Trust | Paris | Internship | 07&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000165772480) |
 | **Sia** | Stage de fin d'études - Cybersecurity Software Engineer | Paris | Internship | 07&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000165800144) |
-| **Sia** | Final year internship - DevOps / Platform Engineer | Paris | Internship | 04&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000165200856) |
 | **Meteoria** | Stage Support IT - Cybersécurité et IA | Paris | Internship | 02&nbsp;Dec | [Apply](https://meteoria.recruitee.com/o/stage-support-it-cybersecurite-et-ia-hf) |
-| **Sopra Steria** | Stage - Chef/fe de projet - Cybersécurité - Toulouse | Colomiers (remote) | Internship | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000164384748) |
 | **Sopra Steria** | Stage – Étude et mise en place d'une solution de système de fichiers partagé pour un cluster… | Toulouse | Internship | 25&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000163639757) |
 | **Rydge** | Stage - Ingénieur Cybersécurité | La Défense | Internship | 20&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Rydge/744000162703931) |
 | **HEMERIA** | Stage: DevOps et processus CI/CD | Nouvelle-Aquitaine | Internship | 09&nbsp;Nov | [Apply](https://hemeriagroup.recruitee.com/o/stage-devops-et-processus-cicd-fh) |
@@ -268,7 +259,6 @@
 | **Almond** | Stage - Ingénieur Réseaux & Systèmes | Sèvres | Internship | 01&nbsp;Oct | [Apply](https://careers.almond.eu/jobs/8484076-stage-ingenieur-reseaux-systemes-h-f) |
 | **Almond** | Stage - Cyber résilience – Définir la Minimum Viable Company et concevoir son socle numérique… | Sèvres | Internship | 01&nbsp;Oct | [Apply](https://careers.almond.eu/jobs/8484833-stage-cyber-resilience-definir-la-minimum-viable-company-et-concevoir-son-socle-numerique-minimal-de) |
 | **Almond** | Stage - Ingénieur Transformation Digitale Avant-Vente Cyber | Sèvres | Internship | 01&nbsp;Oct | [Apply](https://careers.almond.eu/jobs/8485615-stage-ingenieur-transformation-digitale-avant-vente-cyber-h-f) |
-| **Almond** | Stage - Cybersouveraineté des infrastructures | Rennes | Internship | 01&nbsp;Oct | [Apply](https://careers.almond.eu/jobs/8485913-stage-cybersouverainete-des-infrastructures-h-f) |
 | **Doctrine** | STAGE - Junior SRE (Foundation squad) | Paris | Internship | 29&nbsp;Sep | [Apply](https://jobs.lever.co/doctrine/97e22df3-40b3-4aa9-b1d5-9225db256e45) |
 | **ALTEN** | Stage Innovation: Ingénieur Réseaux 5G | Sèvres | Internship | 24&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000151640948) |
 | **Careers - ATEME** | Stage de fin d'études - Ingénieur(e) Systèmes & Réseaux | Rennes | Internship | 23&nbsp;Sep | [Apply](https://careers.ateme.com/jobs/8443384-stage-de-fin-d-etudes-ingenieur-e-systemes-reseaux) |
@@ -280,6 +270,7 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **ADVENS** | STAGE PFE 2027 - Analyste SOC - Rennes | Rennes | Internship | 30&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ADVENS/744000169386149) |
 | **Eurofins** | Ingénieur.e Mécatronique en stage | Saint-Étienne | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167114708) |
 | **Institut Mines-Télécom** | Offre de Stage: « Développement d’un système embarqué « wearable » pour le retour sensoriel »… | Gardanne | Internship | 11&nbsp;Dec | [Apply](https://institutminestelecom.recruitee.com/o/offre-de-stage-developpement-dun-systeme-embarque-wearable-pour-le-retour-sensoriel-de-4-a-6-mois) |
 | **CESI** | Stage Modernisation d’un robot Summit-XL Steel sous ROS 2, avec perception embarquée par IA… | Saint-Etienne du Rouvray | Internship | 10&nbsp;Dec | [Apply](https://cesi.recruitee.com/o/stage-modernisation-dun-robot-summit-xl-steel-sous-ros-2-avec-perception-embarquee-par-ia-pour-la-navigation-autonome-en-exterieur-drinea-hf) |
@@ -289,7 +280,6 @@
 | **CESI** | Stage Perception et collaboration avec un robot parallèle à câbles (CDPR) centré sur l’humain… | Saint-Etienne du Rouvray | Internship | 10&nbsp;Dec | [Apply](https://cesi.recruitee.com/o/stage-perception-et-collaboration-avec-un-robot-parallele-a-cables-cdpr-centre-sur-lhumain-efficience-cobra-hf) |
 | **AUMOVIO** | Ingénieur Intégration Logiciel UWB Radar – Stage | Toulouse | Internship | 26&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000163876484) |
 | **AUMOVIO** | Système de Contrôle Visuel Assisté pour carte électronique - Stage | Toulouse | Internship | 09&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000160622709) |
-| **Lucid Motors** | Stage de fin d’études en ingénierie logicielle embarquée, virtualisation et Digital Twin… | Toulouse | Internship | 06&nbsp;Nov | [Apply](https://lucidmotors.com/careers/search/5287204007?gh_jid=5287204007) |
 | **Netatmo** | Stage - Développement embarqué: Passerelle multiprotocole Zigbee/Thread | Boulogne-Billancourt | Internship | 03&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Netatmo/744000159456965) |
 | **Alice & Bob** | Quantum Compilation Intern | Paris | Internship | 19&nbsp;Oct | [Apply](https://jobs.lever.co/alice-bob/849e313f-10df-4f77-9246-26ad78177495) |
 | **AUMOVIO** | Stagiaire en Électronique de Puissance — Analyse de Pannes & Guide de Diagnostic | Toulouse | Internship | 05&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000153462587) |
@@ -307,7 +297,6 @@
 | **Fichorga** | Alternant UX/UI Designer | Noyelles-lès-Seclin | Apprenticeship | 18&nbsp;Dec | [Apply](https://fichorga.teamtailor.com/jobs/8913289-alternant-ux-ui-designer-h-f) |
 | **SOMFY Group** | Stage - Chef de Produit Digital Junior | Annecy | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/somfygroup/744000167625777) |
 | **Ubisoft** | UI Designer Assistant – Stage 6 mois – The Crew Motorfest | Lyon | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Ubisoft2/744000167239737) |
-| **Agence du Numérique en Santé** | Stagiaire Assistant Product Owner – Santé.fr | Paris | Internship | 14&nbsp;Dec | [Apply](https://ans.recrutement.esante.gouv.fr/o/stagiaire-assistant-product-owner-santefr-hf) |
 | **Sopra Steria** | Stage - Equipier(e) Agile dans un contexte multi-applications - Energie & Télécom - Rennes | Cesson-Sévigné (remote) | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000166925848) |
 | **DeepHealth** | Product Manager Intern X-Ray | Paris | Internship | 09&nbsp;Dec | [Apply](https://deephealth.recruitee.com/o/product-manager-intern-x-ray) |
 | **AKQA** | Product Manager Intern | Paris | Internship | 01&nbsp;Dec | [Apply](https://www.akqa.com/jobs/8429205/?gh_jid=8429205) |
@@ -319,4 +308,3 @@
 | **Sopra Steria** | Stage - Business Analyst - Agile - Transport - Île-de-France | Courbevoie | Internship | 29&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000158521242) |
 | **Sopra Steria** | Stage - Consultant Digital Product Passport - Colomiers | Colomiers | Internship | 21&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000156749314) |
 | **Sopra Steria** | Stage - UX, développement React et déploiement de Crimson PICS, solution numérique de gestion… | Toulouse | Internship | 21&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000150614209) |
-| **Winamax** | STAGE - UX/UI Designer | Paris | Internship | 01&nbsp;Sep | [Apply](https://jobs.lever.co/winamax/f714e9a7-80e1-41c5-9e78-9d158f6a587d) |

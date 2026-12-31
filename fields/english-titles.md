@@ -1,9 +1,13 @@
 # Roles advertised with an English title
 
-402 open roles, checked 30 December 2026. Newest first. An English title usually means an English ad, but check the language requirements before you apply. [← Back to the full list](../README.md)
+399 open roles, checked 31 December 2026. Newest first. An English title usually means an English ad, but check the language requirements before you apply. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **ING** | Internship - Azure Devops CICD | Amsterdam, Netherlands | Internship | 31&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/HBP-Amsterdam---Haarlerbergpark/Internship---Azure-Devops-CICD_REQ-10126768) |
+| **SolarWinds** | Solutions Engineering Intern | Cork, Ireland | Internship | 30&nbsp;Dec | [Apply](https://jobs.solarwinds.com/job-detail/?gh_jid=4767315005&gh_jid=4767315005) |
+| **Moveax** | Product Designer Intern | Roma, Italy | Internship | 30&nbsp;Dec | [Apply](https://careers.moveax.it/o/product-designer-intern) |
+| **Emma – The Sleep Company** | Security Operations Intern | Frankfurt, Germany | Internship | 30&nbsp;Dec | [Apply](https://jobs.lever.co/emma-sleep/16327199-dead-467a-b773-e098ac9a69e7) |
 | **Renesas Electronics** | Analog IC Design Intern | Munich, Germany | Internship | 29&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/renesaselectronics/744000169227119) |
 | **Techary** | Graduate Developer | Orpington, United Kingdom | Graduate | 29&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/techary/jobs/5015838101) |
 | **Qover** | Data engineering intern | Brussels, Belgium | Internship | 29&nbsp;Dec | [Apply](https://jobs.lever.co/Qover/6eeed1ed-5f72-494a-ae4e-06249807e0e6) |
@@ -26,6 +30,7 @@
 | **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Madrid, Spain | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168499159) |
 | **Arista Networks** | Software Engineer Graduate 2026/2027 | Dublin, Ireland | Graduate | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/AristaNetworks/744000168502639) |
 | **ING** | Internship - Generative AI Product Testing | Amsterdam, Netherlands | Internship | 22&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Generative-AI-Product-Testing_REQ-10126496) |
+| **Ciena** | Software Engineering Internship (Summer 2027) | United Kingdom | Internship | 22&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineering-Internship--Summer-2027-_R032286) |
 | **Scalable** | Internship Quantitative Trading (Market Making) | München, Germany | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ScalableGmbH/744000168493524) |
 | **Rocket Factory Augsburg** | Intern Avionics Test | Augsburg, Germany | Internship | 22&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5087221101) |
 | **Flagright.Com** | Product Operations Intern | London (remote), United Kingdom | Internship | 22&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/flagright.com/b372f2b5-71d1-462f-a63e-f54ab9992d37) |
@@ -47,6 +52,7 @@
 | **Sungrow** | IT Application & Data Support Intern - Germany | Munich, Germany | Internship | 21&nbsp;Dec | [Apply](https://sungrow-emea.jobs.personio.de/job/2946225) |
 | **Statkraft** | Summer Internship 2027 – AI-Based Fault Detection in Wind Turbines | Oslo, Norway | Internship | 21&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Statkraft1/744000168175689) |
 | **Lonza** | Intern Data Management and Process Monitoring 80-100% | Visp, Switzerland | Internship | 19&nbsp;Dec | [Apply](https://lonza.wd3.myworkdayjobs.com/Lonza_Careers/job/CH---Visp/Intern-Data-Management-and-Process-Monitoring-80-100-_R81661) |
+| **Ciena** | Software Engineer - New Grad (UK) | United Kingdom | Graduate | 18&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineer---New-Grad--UK-_R032270) |
 | **Fichorga** | Alternant UX/UI Designer | Noyelles-lès-Seclin, France | Apprenticeship | 18&nbsp;Dec | [Apply](https://fichorga.teamtailor.com/jobs/8913289-alternant-ux-ui-designer-h-f) |
 | **Native Design** | UX/UI Designer (Graduate) | London, United Kingdom | Graduate | 18&nbsp;Dec | [Apply](https://native-design.jobs.personio.de/job/2943500) |
 | **Bosch** | Extracurricular Internship: Hardware Test Intern | Ovar, Portugal | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167843212) |
@@ -104,6 +110,7 @@
 | **Cimcorp** | IT Engineer Summer Trainee | Ulvila, Finland | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Cimcorp/744000166934929) |
 | **Agile Robots** | Working Student Robot Software Integration & Testing | Munich, Germany | Working student | 14&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/5078336101) |
 | **FINN** | Support Operations Intern – Automation & AI | Munich, Germany | Internship | 14&nbsp;Dec | [Apply](https://jobs.lever.co/finn/9f3e734b-b15b-441a-a2d8-5352fbb7a47e) |
+| **Ciena** | EMEA Network Engineer - New Grad | Several cities, Poland | Graduate | 12&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Remote-Poland/EMEA-Network-Engineer---New-Grad_R032021) |
 | **Harmattan AI** | Computer Vision Intern - Monocular Depth Estimation | Paris, France | Internship | 11&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/harmattan-ai/db6b2596-66a5-4dff-b006-37fa3e79b284) |
 | **Netcompany** | Student Assistant, Netcompany Service Desk | Copenhagen, Denmark | Working student | 11&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Netcompany1/744000166607335) |
 | **Cambridge Consultants** | RF Engineering Internship – Defence & Security - 12 months (2027 start) | United Kingdom | Internship | 11&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/5031101101) |
@@ -130,7 +137,6 @@
 | **Woven by Toyota** | Software Engineer, Data Search (Internship) | London, United Kingdom | Internship | 07&nbsp;Dec | [Apply](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587) |
 | **ALTEN** | V.I.E Software Engineer - Aeronautics | Friedrichshafen, Germany | Graduate | 07&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000165681819) |
 | **AUMOVIO** | IT Trainee | Zvolen, Slovakia | Graduate | 04&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000165247135) |
-| **Sia** | Final year internship - DevOps / Platform Engineer | Paris, France | Internship | 04&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000165200856) |
 | **Radisson Hotel Group** | Data Management Trainee | Madrid, Spain | Graduate | 04&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RHG/744000165268150) |
 | **FUTRUE Neurosciences** | Working Student Soldering & PCB Assembly | Garching, Germany | Working student | 04&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/futrue-neuroscience/dcfbd62f-0cfe-412e-882e-dec8807daa70) |
 | **Aptura** | AI Operations Intern | London, United Kingdom | Internship | 03&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/aptura/ebad3d70-496d-4e81-a790-8674b0e9d147) |
@@ -144,19 +150,15 @@
 | **Red Bull** | Internship Transactional Data & Process Development | Elsbethen, Austria | Internship | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164750379) |
 | **StepStone Group** | 2027 Product Management and Investor Relations Intern | Zurich, Switzerland | Internship | 02&nbsp;Dec | [Apply](https://www.stepstonegroup.com/current-opportunities/?gh_jid=8438276) |
 | **Bosch** | Data Engineer Intern | Šimanovci, Serbia | Internship | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164734959) |
-| **Delta Electronics** | Working Student - Robotics & Application Development | Stuttgart, Germany | Working student | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeltaElectronics/744000164800039) |
 | **BREDIN PRAT** | Assistant Data Quality | Paris, France | Internship | 02&nbsp;Dec | [Apply](https://carriere.bredinprat.com/o/assistant-data-quality-hf) |
 | **Metyis** | Data Engineering Intern | Amsterdam, Netherlands | Internship | 02&nbsp;Dec | [Apply](https://metyisag.recruitee.com/o/data-engineering-intern-3) |
-| **Delta Electronics** | Working Student - Marketing & Sales Support, Robotics | Stuttgart, Germany | Working student | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeltaElectronics/744000164798770) |
 | **SAP** | Product Creator, AI Experiences (Early Career) | Sofia, Bulgaria | Graduate | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164790284) |
 | **Graphcore** | Cloud Software Engineering Intern | Gdańsk, Poland | Internship | 02&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) |
-| **Celonis** | Intern AI & Management Consulting (Agentic Customer Journey) | Madrid, Spain | Internship | 02&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) |
 | **AKQA** | Product Manager Intern | Paris, France | Internship | 01&nbsp;Dec | [Apply](https://www.akqa.com/jobs/8429205/?gh_jid=8429205) |
 | **Acturis** | Graduate Integration Developer, Birmingham | Birmingham, United Kingdom | Graduate | 01&nbsp;Dec | [Apply](https://careers.acturis.com/o/graduate-integration-developer-birmingham) |
 | **Bosch** | Mandatory Internship UX/UI Design and Prototyping for Connected Products - Bosch eBike Systems | Reutlingen, Germany | Internship | 01&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164562040) |
 | **Erste Digital** | Student Part-time QA Tester #workandstudy#tester | Bratislava, Slovakia | Internship | 01&nbsp;Dec | [Apply](https://erstedigital.recruitee.com/o/student-part-time-qa-tester-all-humans-workandstudytester-1) |
 | **Radius** | Graduate C# Developer | Crewe, United Kingdom | Graduate | 01&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RadiusLimited/744000164532465) |
-| **Egis Group** | Internship / AI & Automation Engineer – Innovation | Guyancourt, France | Internship | 01&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/EgisGroup/744000164501230) |
 | **The Quality Group** | Intern - Business Insights & Analytics Consultant | Hamburg (hybrid), Germany | Internship | 01&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5055785101) |
 | **SAP** | Working Student – IT Process Documentation, Enablement & AI Innovation | Walldorf, Germany | Working student | 30&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164253800) |
 | **Parallel** | Software Engineer, AI Systems (early career) | Paris, France | Graduate | 30&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/beparallel/87b305a6-42a0-42e4-926c-99bb79c109d1) |
@@ -170,7 +172,6 @@
 | **SAP** | AI Developer – Student Internship (Joule Studio) | Sofia, Bulgaria | Internship | 27&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164019114) |
 | **SAP** | SAP iXp Intern - IT End-User Support Associate (limited full-time) | Prague, Czechia | Internship | 27&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164058979) |
 | **Red Bull** | Internship AI Product | Elsbethen, Austria | Internship | 27&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164026999) |
-| **Celonis** | Intern AI Solutions & Value Engineering (Agentic Customer Journey) | Madrid, Spain | Internship | 27&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003) |
 | **Rotork** | Graduate IT - UK | Bath, United Kingdom | Graduate | 27&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Rotork1/744000164013709) |
 | **Sia** | Final year internship - Marketing Data Scientist | Paris, France | Internship | 27&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Sia/744000164039714) |
 | **PQShield** | Internship - Hardware Engineer (Placement Year 2027) | Oxford preferred, United Kingdom | Internship | 26&nbsp;Nov | [Apply](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) |
@@ -338,10 +339,8 @@
 | **Bertelsmann** | Internship in Information Security Services | Luxembourg | Internship | 24&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000151659959) |
 | **Ekimetrics** | 2027 Summer Internship July to Dec (6 Months) - Data Science & Marketing Effectiveness, London | London, United Kingdom | Internship | 23&nbsp;Sep | [Apply](https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b) |
 | **Bigger Games** | Product Intern | Istanbul, Turkey | Internship | 23&nbsp;Sep | [Apply](https://jobs.ashbyhq.com/biggergames/35ff5531-e10f-45ea-8ace-04638a82c396) |
-| **DV Trading** | Security Engineer Intern - Summer 2027 | London, United Kingdom | Internship | 22&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4736603005) |
 | **INFICON** | Product Management Intern | Balzers, Liechtenstein | Internship | 22&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/INFICON2/744000151080730) |
 | **1KOMMA5°** | Working Student Designer (Design System) – Heartbeat AI | Berlin, Germany | Working student | 21&nbsp;Sep | [Apply](https://1komma5grad.jobs.personio.de/job/2804894) |
-| **Nordeus** | Data Engineer Intern | Belgrade, Serbia | Internship | 18&nbsp;Sep | [Apply](http://www.nordeus.com/careers?gh_jid=8213095) |
 | **Institut Mines-Télécom** | Internship in Stretchable Electronics & Optics for Artificial Skin Demonstrators - 4 to 6… | Gardanne, France | Internship | 18&nbsp;Sep | [Apply](https://institutminestelecom.recruitee.com/o/internship-in-stretchable-electronics-optics-for-artificial-skin-demonstrators-4-to-6-months) |
 | **Anton Paar** | Working student in product management | Blankenfelde-Mahlow, Germany | Working student | 18&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/AntonPaar1/744000150342214) |
 | **Deliveroo** | Software Engineer, New Grad | London, United Kingdom | Graduate | 18&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/deliveroo/jobs/8202627) |
@@ -350,7 +349,6 @@
 | **Headlands** | C++ Software Developer - New Grad | Amsterdam, Netherlands | Graduate | 16&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4336806009) |
 | **OMMAX** | Intern AI & Data Engineering | München, Germany | Internship | 16&nbsp;Sep | [Apply](https://ommax.jobs.personio.de/job/2800337) |
 | **Fospha** | Graduate Data Engineer | London, United Kingdom | Graduate | 16&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/fosphamarketing/jobs/8207747) |
-| **Ekimetrics** | 2027 Internship (6 Months) - Data Science & Marketing Effectiveness, London | London, United Kingdom | Internship | 14&nbsp;Sep | [Apply](https://jobs.lever.co/ekimetrics/8df1a768-c6b0-4082-9c41-b3171c0fb548) |
 | **Figma** | Software Engineer Intern (London, United Kingdom) (Summer 2027) | London, United Kingdom | Internship | 14&nbsp;Sep | [Apply](https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004) |
 | **TTP** | Year In Industry Placement - Electronic Engineering Consultant - 2027 | Melbourn, United Kingdom | Internship | 14&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/TTP1/744000149301389) |
 | **Fanvue** | Software Engineer (Intern) | London (remote), United Kingdom | Internship | 14&nbsp;Sep | [Apply](https://jobs.ashbyhq.com/fanvue.com/9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce) |
@@ -371,7 +369,6 @@
 | **Solidigm** | 2027 Graduate Firmware Engineering & Validation Internships – Poland | Gdańsk, Poland | Internship | 07&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000147729888) |
 | **Larian Studios** | Graphics Programmer Internship | Barcelona, Spain | Internship | 04&nbsp;Sep | [Apply](https://jobs.lever.co/larian/fd41bd53-fce8-4344-bc9f-ce69af80359d) |
 | **Marshall Wace** | Quant Research Intern - London - 2027 | London, United Kingdom | Internship | 02&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002) |
-| **Synack** | Graduate Software Engineer | Remote in the UK, United Kingdom | Graduate | 01&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/synack/jobs/8165010) |
 | **Optiver** | FPGA Internship (2027 Start) | Amsterdam, Netherlands | Internship | 17&nbsp;Aug | [Apply](https://www.optiver.com/join-us/jobs/8713775002/?gh_jid=8713775002) |
 | **Optiver** | Software Engineer Internship (2027 Start) | London, United Kingdom +1 more | Internship | 17&nbsp;Aug | [Apply](https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002) |
 | **DV Trading** | Software Engineer Intern - Summer 2027 (DV Commodities) | London, United Kingdom | Internship | 10&nbsp;Aug | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4719125005) |
