@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Romania
 
-4 open roles, checked 31 December 2026. Newest first. [← Back to the full list](../README.md)
+4 open roles, checked 1 January 2027. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 

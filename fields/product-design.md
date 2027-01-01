@@ -1,6 +1,6 @@
 # Product and UX: internships and graduate jobs in Europe
 
-84 open roles, checked 31 December 2026. Newest first. [← Back to the full list](../README.md)
+84 open roles, checked 1 January 2027. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|

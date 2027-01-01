@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in the Netherlands
 
-57 open roles, checked 31 December 2026. Newest first. [← Back to the full list](../README.md)
+52 open roles, checked 1 January 2027. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -16,10 +16,10 @@
 | **Delta Electronics** | IT Intern | Hoofddorp | Internship | 05&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/DeltaElectronics/744000159827080) |
 | **Hunter Douglas** | IT Application Intern - February 2027 | Rotterdam | Internship | 02&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/talentprograms/jobs/8073875003) |
 | **Qbuzz** | Stage IT Service Desk | Utrecht | Internship | 02&nbsp;Nov | [Apply](https://werkenbijqbuzz.nl/o/stage-it-service-desk) |
+| **OPEN.nl Software Group** | Stage bij Open.nl Software (Diverse opdrachten) | Amersfoort | Internship | 30&nbsp;Oct | [Apply](https://opennl.recruitee.com/o/stage) |
 | **Openclaims** | QA & Test Automation Internship | Amsterdam | Internship | 26&nbsp;Oct | [Apply](https://careers.openclaims.com/o/qa-test-automation-internship) |
 | **SUPERP** | Trainee Software Tester | De Meern | Graduate | 16&nbsp;Oct | [Apply](https://superp.recruitee.com/o/trainee-software-tester) |
 | **Headlands** | C++ Software Developer - New Grad | Amsterdam | Graduate | 16&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4336806009) |
-| **Optiver** | Software Engineer Internship (2027 Start) | Amsterdam | Internship | 17&nbsp;Aug | [Apply](https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002) |
 
 ## Data, AI and machine learning
 
@@ -27,9 +27,7 @@
 |:--|:--|:--|:--|:--|:--|
 | **Athora Netherlands** | Werkstudent Pricing & Data Analytics | Amsterdam | Working student | 24&nbsp;Dec | [Apply](https://athora.recruitee.com/o/werkstudent-pricing-data-analytics) |
 | **KPMG Nederland** | Stagiair(e) Reporting P&C - Data Science & Pay Equity Analytics | Amstelveen | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KPMGNederland/744000168701859) |
-| **ING** | Internship - Generative AI Product Testing | Amsterdam | Internship | 22&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Generative-AI-Product-Testing_REQ-10126496) |
 | **Sia** | VIE Data Science & AI - Amsterdam | Amsterdam | Graduate | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Sia/744000168513729) |
-| **Deloitte Netherlands** | Thesis Intern Trustworthy AI | Amsterdam | Thesis | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeloitteNetherlands/744000167629812) |
 | **Santen** | Global Product Supply Finance & Data Analytics Intern | Amsterdam | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Santen/744000167702334) |
 | **Syngenta Group** | Internship - Pipeline Data Science | Enkhuizen | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SyngentaGroup/744000167175266) |
 | **Constanter Philanthropy Services** | Prompt Engineer and AI Solutions Intern | Amsterdam | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ConstanterPhilanthropyServices/744000166934739) |
@@ -58,19 +56,16 @@
 |:--|:--|:--|:--|:--|:--|
 | **ING** | Internship - Azure Devops CICD | Amsterdam | Internship | 31&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/HBP-Amsterdam---Haarlerbergpark/Internship---Azure-Devops-CICD_REQ-10126768) |
 | **KPN** | ICT stagiair(e) bij KPN Onsite Servicedesk in Diemen | Diemen | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KPN/744000168719930) |
-| **ON2IT** | Traineeship Cybersecurity | Zaltbommel | Graduate | 10&nbsp;Sep | [Apply](https://on2it.recruitee.com/o/04-traineeship-cybersecurity) |
 
 ## Hardware, embedded and robotics
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **Eurofins** | MBO Stage Mechatronica | Wageningen | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167893609) |
-| **Optiver** | Graduate ASIC Front-End Design Engineer | Amsterdam | Graduate | 18&nbsp;Dec | [Apply](https://www.optiver.com/join-us/jobs/8972196002/?gh_jid=8972196002) |
 | **Lely** | Meewerkstage: Robotica & Digital Twins – Bouw mee aan de toekomst van autonome landbouw | Maassluis | Internship | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Lely1/744000165012985) |
 | **Fiducial** | Internship - 3D Vision for Robotics | Delft (remote) | Internship | 26&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/Fiducial/50c7e0fd-6305-4876-8b22-ccd96bd94d40) |
 | **Fiducial** | Internship - 3D Graphics for Robotics | Delft (remote) | Internship | 26&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/Fiducial/ba8ac2b8-c70c-44c8-ac3a-6adefc175061) |
 | **Fiducial** | Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration & Field Testing) | Delft (remote) | Internship | 09&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/Fiducial/46daea96-33d3-4b52-8e03-a91cc8119947) |
-| **Optiver** | FPGA Internship (2027 Start) | Amsterdam | Internship | 17&nbsp;Aug | [Apply](https://www.optiver.com/join-us/jobs/8713775002/?gh_jid=8713775002) |
 
 ## Product and UX
 

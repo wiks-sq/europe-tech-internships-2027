@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in Spain
 
-19 open roles, checked 31 December 2026. Newest first. [← Back to the full list](../README.md)
+18 open roles, checked 1 January 2027. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -18,7 +18,6 @@
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **Delivery Hero** | Brand Ads Data Analyst Intern Spain | Madrid | Internship | 22&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/DeliveryHero/744000168499159) |
-| **cbs Corporate Business Solutions** | Trainee SAP Data Transformation | Barcelona | Graduate | 15&nbsp;Dec | [Apply](https://cbsconsulting.recruitee.com/o/trainee-sap-data-transformation-fmd) |
 | **Metyis** | Data & Analytics Intern - January 2027 | Barcelona | Internship | 10&nbsp;Dec | [Apply](https://metyisag.recruitee.com/o/data-analytics-intern-january-2027-2028) |
 | **Radisson Hotel Group** | Data Management Trainee | Madrid | Graduate | 04&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RHG/744000165268150) |
 | **Celonis** | Intern Demo Experience & Applied AI | Madrid | Internship | 26&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) |

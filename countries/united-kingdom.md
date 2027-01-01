@@ -1,14 +1,12 @@
 # Tech internships and graduate jobs in the United Kingdom
 
-97 open roles, checked 31 December 2026. Newest first. [← Back to the full list](../README.md)
+93 open roles, checked 1 January 2027. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **Techary** | Graduate Developer | Orpington | Graduate | 29&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/techary/jobs/5015838101) |
-| **Ciena** | Software Engineering Internship (Summer 2027) | United Kingdom | Internship | 22&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineering-Internship--Summer-2027-_R032286) |
-| **Ciena** | Software Engineer - New Grad (UK) | United Kingdom | Graduate | 18&nbsp;Dec | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineer---New-Grad--UK-_R032270) |
 | **Take-Two Interactive** | ERP Systems Analyst Intern | London | Internship | 17&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494555) |
 | **Woven by Toyota** | Software Engineer, Data Search (Internship) | London | Internship | 07&nbsp;Dec | [Apply](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587) |
 | **Acturis** | Graduate Integration Developer, Birmingham | Birmingham | Graduate | 01&nbsp;Dec | [Apply](https://careers.acturis.com/o/graduate-integration-developer-birmingham) |
@@ -38,7 +36,6 @@
 | **Figma** | Software Engineer Intern (London, United Kingdom) (Summer 2027) | London | Internship | 14&nbsp;Sep | [Apply](https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004) |
 | **Fanvue** | Software Engineer (Intern) | London (remote) | Internship | 14&nbsp;Sep | [Apply](https://jobs.ashbyhq.com/fanvue.com/9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce) |
 | **Qube Research & Technologies** | 2027 - Internship, Software Engineering and Quantitative Development | London | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002) |
-| **Optiver** | Software Engineer Internship (2027 Start) | London | Internship | 17&nbsp;Aug | [Apply](https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002) |
 | **DV Trading** | Software Engineer Intern - Summer 2027 (DV Commodities) | London | Internship | 10&nbsp;Aug | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4719125005) |
 | **Hudson River Trading** | Software Engineering Internship (C++ or Python) – Summer 2027 | Austin | Internship | 13&nbsp;Jul | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083) |
 | **Neptune North** | Graduate Software Developer (2027) (Newcastle) | Newcastle | Graduate | 24&nbsp;Apr | [Apply](https://job-boards.eu.greenhouse.io/neptunenorth/jobs/4847890101) |
@@ -88,7 +85,6 @@
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **Optiver** | Graduate ASIC Physical Design Engineer | London | Graduate | 18&nbsp;Dec | [Apply](https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002) |
 | **Cambridge Consultants** | RF Engineering Internship – Defence & Security - 12 months (2027 start) | United Kingdom | Internship | 11&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/5031101101) |
 | **PQShield** | Internship - Hardware Engineer (Placement Year 2027) | Oxford preferred | Internship | 26&nbsp;Nov | [Apply](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) |
 | **Cambridge Consultants** | PhD Robotics Engineering Internship (2027 start) | United Kingdom | Internship | 01&nbsp;Oct | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995823101) |

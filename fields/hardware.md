@@ -1,6 +1,6 @@
 # Hardware, embedded and robotics: internships and graduate jobs in Europe
 
-80 open roles, checked 31 December 2026. Newest first. [← Back to the full list](../README.md)
+77 open roles, checked 1 January 2027. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
@@ -12,8 +12,6 @@
 | **Dalelven Produktutveckling AB** | Examensarbete inom elektronik | Borlänge, Sweden | Thesis | 21&nbsp;Dec | [Apply](https://jobb.dalelven.com/jobs/8920309-examensarbete-inom-elektronik) |
 | **Eurofins** | MBO Stage Mechatronica | Wageningen, Netherlands | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167893609) |
 | **Bosch** | Extracurricular Internship: Hardware Test Intern | Ovar, Portugal | Internship | 18&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167843212) |
-| **Optiver** | Graduate ASIC Physical Design Engineer | London, United Kingdom | Graduate | 18&nbsp;Dec | [Apply](https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002) |
-| **Optiver** | Graduate ASIC Front-End Design Engineer | Amsterdam, Netherlands | Graduate | 18&nbsp;Dec | [Apply](https://www.optiver.com/join-us/jobs/8972196002/?gh_jid=8972196002) |
 | **ALTEN** | V.I.E Engineer Robotics | Stade, Germany | Graduate | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000167627049) |
 | **Bosch** | Internship IoT, Software & GenAI | München, Germany | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167179938) |
 | **Eurofins** | Ingénieur.e Mécatronique en stage | Saint-Étienne, France | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000167114708) |
@@ -82,4 +80,3 @@
 | **TTP** | Graduate Consultant - Electronic Engineering - 2027 | Melbourn, United Kingdom | Graduate | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/TTP1/744000149034860) |
 | **Qube Research & Technologies** | 2027 – Internship or Graduate, FPGA Engineering | London, United Kingdom | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002) |
 | **Solidigm** | 2027 Graduate Firmware Engineering & Validation Internships – Poland | Gdańsk, Poland | Internship | 07&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000147729888) |
-| **Optiver** | FPGA Internship (2027 Start) | Amsterdam, Netherlands | Internship | 17&nbsp;Aug | [Apply](https://www.optiver.com/join-us/jobs/8713775002/?gh_jid=8713775002) |
