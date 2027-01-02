@@ -1,6 +1,6 @@
 # Software engineering: internships and graduate jobs in Europe
 
-246 open roles, checked 1 January 2027. Newest first. [← Back to the full list](../README.md)
+242 open roles, checked 2 January 2027. Newest first. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
@@ -45,7 +45,6 @@
 | **Bosch** | Praktikum in der fertigungsnahen Softwareintegration, Bildverarbeitung und Prozessbetreuung | Reutlingen, Germany | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167218499) |
 | **Cimcorp** | Software Test Engineer Summer Trainee | Ulvila, Finland | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Cimcorp/744000167100649) |
 | **Geotab** | Solutions Engineering Intern - Madrid | Madrid, Spain | Internship | 15&nbsp;Dec | [Apply](https://job-boards.greenhouse.io/geotab/jobs/5462482008) |
-| **Openclaims** | Werkstudent (QA & Test Automation) | Amsterdam, Netherlands | Working student | 14&nbsp;Dec | [Apply](https://careers.openclaims.com/o/werkstudent-qa-test-automation) |
 | **Sopra Steria** | Stage - Développeur(se) JAVA - Transport - Nantes | Nantes, France | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000166940569) |
 | **Sopra Steria** | Stage - Ingénieur /e Développement C# / React - Refonte des outils OVI/OEM2 - Défense &… | Toulouse, France | Internship | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000166945499) |
 | **Heimstaden** | Werkstudent IT | Berlin, Germany | Working student | 14&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Heimstaden/744000166947390) |
@@ -95,6 +94,7 @@
 | **SAP** | SAP iXp Intern - IT End-User Support Associate (limited full-time) | Prague, Czechia | Internship | 27&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164058979) |
 | **BarmeniaGothaer** | Werkstudent\*in im IT-Projekt - Identity & Access Management | Köln, Germany | Working student | 27&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000164039151) |
 | **Rotork** | Graduate IT - UK | Bath, United Kingdom | Graduate | 27&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Rotork1/744000164013709) |
+| **cbs Corporate Business Solutions** | Trainee SAP Consultant | Wien, Austria | Graduate | 26&nbsp;Nov | [Apply](https://cbsconsulting.recruitee.com/o/trainee-sap-consultant-mwd) |
 | **AUMOVIO** | Ingénieur(e) Informatique - Stage | Toulouse, France | Internship | 26&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000163873274) |
 | **Playtech** | QA Engineer (Intern) | Kyiv, Ukraine | Internship | 26&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Playtech/744000163909889) |
 | **PQShield** | Internship - Software Engineer (Placement Year 2027) | Oxford preferred, United Kingdom | Internship | 26&nbsp;Nov | [Apply](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) |
@@ -103,15 +103,14 @@
 | **Theodo** | Software Engineer Fullstack - Stage Lyon - Theodo | Lyon, France | Internship | 24&nbsp;Nov | [Apply](https://jobs.lever.co/theodo/29015fa4-7c0b-4c5e-b294-5afaaeadc78e) |
 | **Safran.AI** | Stage - Software Engineer | Paris, France | Internship | 23&nbsp;Nov | [Apply](https://jobs.lever.co/safran-ai/9faa1057-bcd0-48b9-af47-c0c23d16fb9f) |
 | **PROMOS consult** | Werkstudent - Software Development & AI | Berlin, Germany | Working student | 23&nbsp;Nov | [Apply](https://promos-consult-gmbh.jobs.personio.de/job/2901384) |
-| **Berenschot Groep** | Stagiair(e) Backend developer | Utrecht, Netherlands | Internship | 20&nbsp;Nov | [Apply](https://berenschot.recruitee.com/o/stagiaire-backend-developer-1) |
 | **École navale** | STAGE: Recherche en informatique / Sciences des données | Lanvéoc, France | Internship | 20&nbsp;Nov | [Apply](https://ecolenavale.teamtailor.com/jobs/8775719-stage-recherche-en-informatique-sciences-des-donnees-f-h) |
-| **Berenschot Groep** | Stagiair(e) Backend AI Developer | Utrecht, Netherlands | Internship | 20&nbsp;Nov | [Apply](https://berenschot.recruitee.com/o/stagiaire-backend-ai-developer) |
 | **Arago** | Software Engineer Intern | Paris, France | Internship | 20&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/arago/6b00541c-fdf2-4bfd-be7a-4ee74cc100c2) |
 | **SAP** | SAP iXp Intern - Customer Service and Support (ABAP Frontend Area) | Budapest, Hungary | Internship | 19&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000162460564) |
 | **Horizon Trading Solutions** | Développeur.se Java - Stage | Nantes, France | Internship | 19&nbsp;Nov | [Apply](https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011267101) |
 | **Deliveroo** | Software Engineering Summer Internship 2027 (London) | London, United Kingdom | Internship | 19&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/deliveroo/jobs/8398982) |
 | **Bosch** | Extracurricular Internship: Android Developer | Aveiro, Portugal | Internship | 19&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162493309) |
 | **Coface** | Stage - Ingénieur Informatique – Low-Code, Data & Support Citizen Developers | Bois-Colombes, France | Internship | 18&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Coface/744000162272479) |
+| **cbs Corporate Business Solutions** | Trainee SAP Transformation Consultant | Heidelberg, Germany | Graduate | 18&nbsp;Nov | [Apply](https://cbsconsulting.recruitee.com/o/trainee-sap-transformation-consultant-mwd) |
 | **Sopra Steria** | Stage - Développeur(se) Full Stack Java - Aeroline - Toulouse | Colomiers, France | Internship | 16&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000161764660) |
 | **Kader Group** | Stagiair IT E-learning | Zeist, Netherlands | Internship | 16&nbsp;Nov | [Apply](https://werkenbij.kader.nl/o/stagiair-it-e-learning) |
 | **Netatmo** | Internship - Android Software Engineer | Lyon, France | Internship | 13&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Netatmo/744000161526839) |
@@ -126,7 +125,6 @@
 | **CTO Balzuweit** | Praktikum im Bereich Web Development | Stuttgart, Germany | Internship | 10&nbsp;Nov | [Apply](https://cto-balzuweit-gmbh.jobs.personio.de/job/2883222) |
 | **Addepar** | Software Engineering Intern - Summer 2027 | Edinburgh, United Kingdom | Internship | 10&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8927507002) |
 | **SQLI** | Software Testing & QA Internship | Diepenbeek, Belgium | Internship | 10&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000160904189) |
-| **ee technik** | Werkstudent SPS-Programmierung | Norderstedt, Germany | Working student | 10&nbsp;Nov | [Apply](https://karriere.eetechnik.de/o/werkstudent-mwd-sps-programmierung) |
 | **Sopra Steria** | Stage - Développeur(se) Java/Angular - Services Publics - Toulouse | Colomiers, France | Internship | 09&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000160611110) |
 | **OTTO FUCHS KG** | Werkstudent IT Workplace Services | Meinerzhagen, Germany | Working student | 09&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/OTTOFUCHSKG/744000160566794) |
 | **Sopra Steria** | Stage - Concepteur(trice) / Développeur(se) GMAO Maximo - Business Line Solutions et… | Colomiers, France | Internship | 09&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000160611298) |
@@ -156,7 +154,6 @@
 | **Sopra Steria** | Stage - Développeur/se Java - BL Région - Montpellier | Montpellier, France | Internship | 26&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000157766926) |
 | **Sopra Steria** | Stage - Développeur/se d'applications de simulation C++/Qt - Défense & Sécurité - Toulon | Six-Fours-les-Plages, France | Internship | 26&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000157769738) |
 | **Sopra Steria** | Stage - Développeur/se Java - Biot | Biot (remote), France | Internship | 26&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000157769498) |
-| **Openclaims** | QA & Test Automation Internship | Amsterdam, Netherlands | Internship | 26&nbsp;Oct | [Apply](https://careers.openclaims.com/o/qa-test-automation-internship) |
 | **Sopra Steria** | Stage - Développeur/se Fullstack Java/Angular - Aéroline - Toulon | Six-Fours-les-Plages, France | Internship | 26&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000157769354) |
 | **Sopra Steria** | Stage - Développeur/euse Java - Aix-en-Provence | Aix-en-Provence, France | Internship | 26&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000157768239) |
 | **FIR e. V. an der RWTH Aachen** | Bachelor- oder Masterarbeit: Strukturiertes Projektmanagement für ERP-Projekte | Aachen, Germany | Thesis | 23&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/FIREVAnDerRWTHAachen/744000157408364) |
@@ -166,7 +163,6 @@
 | **BettercallPaul** | Praktikant:in in der Softwareentwicklung, ab 03/2027 | Stuttgart, Germany | Internship | 22&nbsp;Oct | [Apply](https://bettercallpaul.jobs.personio.de/job/2856076) |
 | **SQLI** | Développeur Java GMAO - Stage de fin d'études | Lyon, France | Internship | 22&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000157075399) |
 | **Bosch** | Praktikum Softwareentwicklung für Bosch eBike Systems ABS | Reutlingen, Germany | Internship | 22&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000157086850) |
-| **Gusti Leder** | Werkstudent IT Admin | Rostock, Germany | Working student | 21&nbsp;Oct | [Apply](https://gustileder.recruitee.com/o/werkstudent-it-admin-mwd-1) |
 | **AUMOVIO** | Praktikum - IT / Mitarbeit an Plattformen des Innovations- und Ideenmanagements | Regensburg, Germany | Internship | 20&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/Aumovio/744000156529079) |
 | **elunic** | Werkstudent:in - Forward Deployed Engineer \| eluna | München (remote), Germany | Working student | 19&nbsp;Oct | [Apply](https://jobs.elunic.com/jobs/8567049-werkstudent-in-forward-deployed-engineer-m-w-d-eluna) |
 | **Palantir** | Software Engineer, Internship - Query Engines | London, United Kingdom | Internship | 19&nbsp;Oct | [Apply](https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963) |

@@ -1,11 +1,12 @@
 # Tech internships and graduate jobs in Austria
 
-8 open roles, checked 1 January 2027. Newest first. [← Back to the full list](../README.md)
+9 open roles, checked 2 January 2027. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
+| **cbs Corporate Business Solutions** | Trainee SAP Consultant | Wien | Graduate | 26&nbsp;Nov | [Apply](https://cbsconsulting.recruitee.com/o/trainee-sap-consultant-mwd) |
 | **Bitmovin** | Software Engineer Intern - Summer 2027 (AI & Beyond Incubator) | Vienna | Internship | 26&nbsp;Oct | [Apply](https://bitmovin.com/careers/8916523002?gh_jid=8916523002) |
 
 ## Data, AI and machine learning

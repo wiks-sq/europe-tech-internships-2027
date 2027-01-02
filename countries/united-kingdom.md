@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in the United Kingdom
 
-93 open roles, checked 1 January 2027. Newest first. [← Back to the full list](../README.md)
+92 open roles, checked 2 January 2027. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -117,7 +117,6 @@
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
 | **Point72** | Quantitative Researcher Intern | London | Internship | 24&nbsp;Dec | [Apply](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) |
-| **Man Group** | 2027 Systematic Quant Researcher Internship (6-Month Off-Cycle) | London | Internship | 17&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101) |
 | **Winton** | Quantitative Developer/Researcher, Graduate | London | Graduate | 25&nbsp;Sep | [Apply](https://job-boards.eu.greenhouse.io/winton/jobs/4986765101) |
 | **Marshall Wace** | Quant Research Intern - London - 2027 | London | Internship | 02&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002) |
 | **Hudson River Trading** | Algorithm Development (Quant Research & Trading) Internship – Summer 2027 | London | Internship | 13&nbsp;Jul | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062) |

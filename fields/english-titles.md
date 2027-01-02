@@ -1,6 +1,6 @@
 # Roles advertised with an English title
 
-383 open roles, checked 1 January 2027. Newest first. An English title usually means an English ad, but check the language requirements before you apply. [← Back to the full list](../README.md)
+386 open roles, checked 2 January 2027. Newest first. An English title usually means an English ad, but check the language requirements before you apply. [← Back to the full list](../README.md)
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
@@ -14,7 +14,6 @@
 | **Teads** | Join our Software Engineer Intern & Assistant Network | Montpellier, France | Internship | 28&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/teads1/jobs/5089557101) |
 | **Bosch** | Extracurricular Internship: AI & Automation Developer, Procurement Quality | Aveiro, Portugal | Internship | 28&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000169109629) |
 | **Enpal** | Intern – Automation, AI & Data Analytics | Berlin, Germany | Internship | 28&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/enpal/0e6926db-1e7a-4503-9da2-5d0055793d4f) |
-| **Clera** | AI Engineering Intern | Munich, Germany | Internship | 25&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48) |
 | **KastGroup** | System Engineer / IT Support / IT Security Support 80 bis 100% | Wallisellen, Switzerland | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KastGroupGmbH/744000168877389) |
 | **Bosch** | Digital Projects & Analytics Intern | Beograd, Serbia | Internship | 24&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168893289) |
 | **Point72** | Quantitative Researcher Intern | London, United Kingdom | Internship | 24&nbsp;Dec | [Apply](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) |
@@ -60,7 +59,6 @@
 | **AVOLT** | Product Design & Technical Intern at AVOLT | Stockholm, Sweden | Internship | 18&nbsp;Dec | [Apply](https://avolt.teamtailor.com/jobs/8909618-product-design-technical-intern-at-avolt) |
 | **Viseven** | Intern Learning & Development (AI Research&Enablement / part-time) | Remote, Ukraine | Internship | 17&nbsp;Dec | [Apply](https://jobs.lever.co/viseven/fbc41b5c-44eb-4dcd-a826-1e462e278585) |
 | **Natixis in Portugal** | IT Intern \| Natixis Trainee Program 2027 S1 | Moscavide, Portugal +1 more | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/NatixisInPortugal/744000167610739) |
-| **Man Group** | 2027 Systematic Quant Researcher Internship (6-Month Off-Cycle) | London, United Kingdom | Internship | 17&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101) |
 | **PhysicsX** | Research Scientist Intern - Summer 2027 | London, United Kingdom | Internship | 17&nbsp;Dec | [Apply](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5082903101) |
 | **ALTEN** | V.I.E Engineer Robotics | Stade, Germany | Graduate | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000167627049) |
 | **Wavestone** | Cybersecurity - Consultant Internship 6 months | Brussels, Belgium | Internship | 17&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000167636264) |
@@ -92,6 +90,7 @@
 | **Almetra** | Robotics Engineering Intern | Berlin, Germany | Internship | 15&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/almetra/3d357392-b8b0-4cb2-9c81-82c877f09014) |
 | **Bosch** | Junior Managers Program (Trainee) - Start your Leadership Journey in R&D Semiconductors | Gerlingen, Germany | Graduate | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167201241) |
 | **O-I** | IT Project Manager Intern | Poznań (remote), Poland | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/O-I/744000167096659) |
+| **cbs Corporate Business Solutions** | Trainee SAP Data Transformation | Barcelona, Spain | Graduate | 15&nbsp;Dec | [Apply](https://cbsconsulting.recruitee.com/o/trainee-sap-data-transformation-fmd) |
 | **SAP** | SAP iXP Intern Developer in Cloud Lifecycle Engeneering | Sofia, Bulgaria | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167261173) |
 | **Syngenta Group** | Internship - Pipeline Data Science | Enkhuizen, Netherlands | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SyngentaGroup/744000167175266) |
 | **Cimcorp** | Software Test Engineer Summer Trainee | Ulvila, Finland | Internship | 15&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Cimcorp/744000167100649) |
@@ -138,6 +137,7 @@
 | **Institut Mines-Télécom** | Master's Thesis Internship (5 months) Does AI-generated music make us move as much? | Alès, France | Thesis | 03&nbsp;Dec | [Apply](https://institutminestelecom.recruitee.com/o/stage-master-2-la-musique-generee-par-ia-nous-fait-elle-vraiment-bouger) |
 | **Sopra Steria** | Graduate Program Cloud Computing | bundesweit, Germany | Graduate | 03&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000165039387) |
 | **Bliro GmbH** | Internship - AI Operations & Automation | Munich, Germany | Internship | 03&nbsp;Dec | [Apply](https://jobs.ashbyhq.com/bliro/cde341e1-8705-49d7-99cf-21bf0161bd1b) |
+| **cbs Corporate Business Solutions** | Trainee Process Mining Consultant (Signavio / Celonis) – Fokus Data & Process Analytics | Heidelberg, Germany | Graduate | 03&nbsp;Dec | [Apply](https://cbsconsulting.recruitee.com/o/trainee-process-mining-consultant-signavio-celonis-fokus-data-process-analytics-mwd) |
 | **Red Bull** | Internship Transactional Data & Process Development | Elsbethen, Austria | Internship | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164750379) |
 | **StepStone Group** | 2027 Product Management and Investor Relations Intern | Zurich, Switzerland | Internship | 02&nbsp;Dec | [Apply](https://www.stepstonegroup.com/current-opportunities/?gh_jid=8438276) |
 | **Bosch** | Data Engineer Intern | Šimanovci, Serbia | Internship | 02&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164734959) |
@@ -167,6 +167,7 @@
 | **Sia** | Final year internship - Marketing Data Scientist | Paris, France | Internship | 27&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Sia/744000164039714) |
 | **PQShield** | Internship - Hardware Engineer (Placement Year 2027) | Oxford preferred, United Kingdom | Internship | 26&nbsp;Nov | [Apply](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) |
 | **Celonis** | Intern Demo Experience & Applied AI | Madrid, Spain | Internship | 26&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) |
+| **cbs Corporate Business Solutions** | Trainee SAP Consultant | Wien, Austria | Graduate | 26&nbsp;Nov | [Apply](https://cbsconsulting.recruitee.com/o/trainee-sap-consultant-mwd) |
 | **Fiducial** | Internship - 3D Vision for Robotics | Delft (remote), Netherlands | Internship | 26&nbsp;Nov | [Apply](https://jobs.ashbyhq.com/Fiducial/50c7e0fd-6305-4876-8b22-ccd96bd94d40) |
 | **DEPT** | AI Engineer Traineeship | Netherlands | Graduate | 26&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/dept/jobs/8414501) |
 | **Playtech** | QA Engineer (Intern) | Kyiv, Ukraine | Internship | 26&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Playtech/744000163909889) |
@@ -187,7 +188,9 @@
 | **Metyis** | Business Intelligence Intern | Amsterdam, Netherlands | Internship | 19&nbsp;Nov | [Apply](https://metyisag.recruitee.com/o/data-visualization-intern-2) |
 | **Renesas Electronics** | Working Student: Technical Product Management Inductive Position Sensing (15h/week) | Graz, Austria | Working student | 19&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/renesaselectronics/744000162480896) |
 | **Bosch** | Extracurricular Internship: Android Developer | Aveiro, Portugal | Internship | 19&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162493309) |
+| **cbs Corporate Business Solutions** | Trainee SAP Business Intelligence (SAP BI) Consultant | Heidelberg, Germany | Graduate | 19&nbsp;Nov | [Apply](https://cbsconsulting.recruitee.com/o/trainee-sap-business-intelligence-sap-bi-consultant-mwd) |
 | **Reev** | Internship - Product Management | München, Germany | Internship | 18&nbsp;Nov | [Apply](https://reev.jobs.personio.de/job/2895130) |
+| **cbs Corporate Business Solutions** | Trainee SAP Transformation Consultant | Heidelberg, Germany | Graduate | 18&nbsp;Nov | [Apply](https://cbsconsulting.recruitee.com/o/trainee-sap-transformation-consultant-mwd) |
 | **Avaloq** | Working Student - Service Desk Agent | Berlin, Germany | Working student | 18&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Avaloq1/744000162336739) |
 | **Bosch** | Working Student Embedded ADAS Software | Cluj-Napoca, Romania | Working student | 13&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161438539) |
 | **Netatmo** | Internship - Android Software Engineer | Lyon, France | Internship | 13&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/Netatmo/744000161526839) |
@@ -255,7 +258,6 @@
 | **Bitmovin** | Software Engineer Intern - Summer 2027 (AI & Beyond Incubator) | Vienna, Austria | Internship | 26&nbsp;Oct | [Apply](https://bitmovin.com/careers/8916523002?gh_jid=8916523002) |
 | **Doctolib** | Machine Learning Engineer Intern | Paris (remote), France | Internship | 26&nbsp;Oct | [Apply](https://jobs.ashbyhq.com/doctolib/1a05fc07-99a5-4148-8b34-2b644d9ed030) |
 | **Commencis** | Commencis Cloud Camp 2027 | Istanbul (remote), Turkey | Internship | 26&nbsp;Oct | [Apply](https://jobs.lever.co/commencis/a034ff92-231b-4f01-9154-57614a7804e9) |
-| **Openclaims** | QA & Test Automation Internship | Amsterdam, Netherlands | Internship | 26&nbsp;Oct | [Apply](https://careers.openclaims.com/o/qa-test-automation-internship) |
 | **Breinstein detachering** | Traineeship Data Analytics & AI (hbo) | Amsterdam, Netherlands | Graduate | 26&nbsp;Oct | [Apply](https://breinstein.recruitee.com/o/traineeship-data-analytics-ai-hbo) |
 | **MongoDB** | 2027 - Summer Software Engineer Intern, Dublin | Dublin, Ireland | Internship | 23&nbsp;Oct | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8267099) |
 | **SAP** | SAP iXp Intern Concur – ABM and AI Specialist | Prague, Czechia | Internship | 22&nbsp;Oct | [Apply](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000157043870) |
@@ -342,6 +344,7 @@
 | **Fanvue** | Software Engineer (Intern) | London (remote), United Kingdom | Internship | 14&nbsp;Sep | [Apply](https://jobs.ashbyhq.com/fanvue.com/9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce) |
 | **TTP** | Graduate Consultant - Electronic Engineering - 2027 | Melbourn, United Kingdom | Graduate | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/TTP1/744000149034860) |
 | **TTP** | Graduate Consultant - Cyber / AI - 2027 | Melbourn, United Kingdom | Graduate | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/TTP1/744000149036450) |
+| **ON2IT** | Traineeship Cybersecurity | Zaltbommel, Netherlands | Graduate | 10&nbsp;Sep | [Apply](https://on2it.recruitee.com/o/04-traineeship-cybersecurity) |
 | **Artefact** | Intern Data Analyst - Paris | Paris, France | Internship | 10&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/artefactjobs/jobs/8795539002) |
 | **Qube Research & Technologies** | 2027 - Internship, Data Engineering | Paris, France | Internship | 09&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002) |
 | **Qube Research & Technologies** | 2027 – Internship, Infrastructure Engineer | London, United Kingdom | Internship | 08&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773447002) |

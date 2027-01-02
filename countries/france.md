@@ -1,6 +1,6 @@
 # Tech internships and graduate jobs in France
 
-286 open roles, checked 1 January 2027. Newest first. [← Back to the full list](../README.md)
+285 open roles, checked 2 January 2027. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
@@ -263,7 +263,6 @@
 | **ALTEN** | Stage Innovation: Ingénieur Réseaux 5G | Sèvres | Internship | 24&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/ALTEN/744000151640948) |
 | **Careers - ATEME** | Stage de fin d'études - Ingénieur(e) Systèmes & Réseaux | Rennes | Internship | 23&nbsp;Sep | [Apply](https://careers.ateme.com/jobs/8443384-stage-de-fin-d-etudes-ingenieur-e-systemes-reseaux) |
 | **Wavestone** | Consultant.e.s en Cybersécurité – Nantes - Stage de fin d'études | Nantes | Internship | 11&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000148988599) |
-| **Wavestone** | Stage - Consultant·e Cybersécurité & Confiance Numérique | Puteaux | Internship | 03&nbsp;Sep | [Apply](https://jobs.smartrecruiters.com/Wavestone1/744000147239559) |
 | **Dedale Intelligence** | \[Paris\] IT Support Intern (Jan 2027 start date) | Paris (remote) | Internship | 06&nbsp;Jul | [Apply](https://jobs.ashbyhq.com/dedale-intelligence/24a9c62f-4622-44ec-8730-b8c233e0be7a) |
 
 ## Hardware, embedded and robotics

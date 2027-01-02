@@ -1,23 +1,19 @@
 # Tech internships and graduate jobs in the Netherlands
 
-52 open roles, checked 1 January 2027. Newest first. [← Back to the full list](../README.md)
+49 open roles, checked 2 January 2027. Newest first. [← Back to the full list](../README.md)
 
 ## Software engineering
 
 | Company | Role | Location | Type | Posted | Link |
 |:--|:--|:--|:--|:--|:--|
-| **Openclaims** | Werkstudent (QA & Test Automation) | Amsterdam | Working student | 14&nbsp;Dec | [Apply](https://careers.openclaims.com/o/werkstudent-qa-test-automation) |
 | **Lely** | Internship: Develop an End-to-End Test Automation Framework for the Lely Astronaut | Maassluis | Internship | 10&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/Lely1/744000166505800) |
 | **P1 Travel** | Stage Backend Developer | Leiden | Internship | 02&nbsp;Dec | [Apply](https://p1travel.recruitee.com/o/stage-backend-developer) |
-| **Berenschot Groep** | Stagiair(e) Backend developer | Utrecht | Internship | 20&nbsp;Nov | [Apply](https://berenschot.recruitee.com/o/stagiaire-backend-developer-1) |
-| **Berenschot Groep** | Stagiair(e) Backend AI Developer | Utrecht | Internship | 20&nbsp;Nov | [Apply](https://berenschot.recruitee.com/o/stagiaire-backend-ai-developer) |
 | **Kader Group** | Stagiair IT E-learning | Zeist | Internship | 16&nbsp;Nov | [Apply](https://werkenbij.kader.nl/o/stagiair-it-e-learning) |
 | **SUPERP** | Trainee IT Security Consultant | De Meern | Graduate | 12&nbsp;Nov | [Apply](https://superp.recruitee.com/o/trainee-it-security-consultant) |
 | **Delta Electronics** | IT Intern | Hoofddorp | Internship | 05&nbsp;Nov | [Apply](https://jobs.smartrecruiters.com/DeltaElectronics/744000159827080) |
 | **Hunter Douglas** | IT Application Intern - February 2027 | Rotterdam | Internship | 02&nbsp;Nov | [Apply](https://job-boards.greenhouse.io/talentprograms/jobs/8073875003) |
 | **Qbuzz** | Stage IT Service Desk | Utrecht | Internship | 02&nbsp;Nov | [Apply](https://werkenbijqbuzz.nl/o/stage-it-service-desk) |
 | **OPEN.nl Software Group** | Stage bij Open.nl Software (Diverse opdrachten) | Amersfoort | Internship | 30&nbsp;Oct | [Apply](https://opennl.recruitee.com/o/stage) |
-| **Openclaims** | QA & Test Automation Internship | Amsterdam | Internship | 26&nbsp;Oct | [Apply](https://careers.openclaims.com/o/qa-test-automation-internship) |
 | **SUPERP** | Trainee Software Tester | De Meern | Graduate | 16&nbsp;Oct | [Apply](https://superp.recruitee.com/o/trainee-software-tester) |
 | **Headlands** | C++ Software Developer - New Grad | Amsterdam | Graduate | 16&nbsp;Sep | [Apply](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4336806009) |
 
@@ -56,6 +52,7 @@
 |:--|:--|:--|:--|:--|:--|
 | **ING** | Internship - Azure Devops CICD | Amsterdam | Internship | 31&nbsp;Dec | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/HBP-Amsterdam---Haarlerbergpark/Internship---Azure-Devops-CICD_REQ-10126768) |
 | **KPN** | ICT stagiair(e) bij KPN Onsite Servicedesk in Diemen | Diemen | Internship | 23&nbsp;Dec | [Apply](https://jobs.smartrecruiters.com/KPN/744000168719930) |
+| **ON2IT** | Traineeship Cybersecurity | Zaltbommel | Graduate | 10&nbsp;Sep | [Apply](https://on2it.recruitee.com/o/04-traineeship-cybersecurity) |
 
 ## Hardware, embedded and robotics
 
